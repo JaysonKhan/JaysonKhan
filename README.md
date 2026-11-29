@@ -169,8 +169,7 @@ the web client, the apps and the design are all mine to get wrong and fix.
 ## 🧩 Packages and Tools
 
 Written because the same problems kept coming back — on company projects and
-on my own. Three are Dio interceptors published on pub.dev; the fourth runs
-the builds.
+on my own. All three are Dio interceptors published on pub.dev.
 
 <table>
   <tr>
@@ -196,7 +195,7 @@ the builds.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/JaysonKhan/telegram_bot_crashlytics">📮 telegram_bot_crashlytics</a></h3>
       <p>Crash reporting without a dashboard — runtime errors, failed requests and device info go straight into a Telegram or Slack channel.</p>
       <p>Status codes can be ignored selectively, so an expected 401 does not wake anyone up at night.</p>
@@ -204,16 +203,6 @@ the builds.
         <a href="https://pub.dev/packages/telegram_bot_crashlytics"><img src="https://img.shields.io/pub/v/telegram_bot_crashlytics?style=flat-square&logo=dart&logoColor=white&labelColor=0D1117&color=0175C2" alt="pub version"/></a>
         <img src="https://img.shields.io/pub/likes/telegram_bot_crashlytics?style=flat-square&labelColor=0D1117&color=58A6FF" alt="pub likes"/>
         <img src="https://img.shields.io/pub/points/telegram_bot_crashlytics?style=flat-square&labelColor=0D1117&color=58A6FF" alt="pub points"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JaysonKhan/autobuilder">🤖 autobuilder</a></h3>
-      <p>A Telegram-driven build and audit service for Ubuntu, running as a systemd unit. APK builds, server health checks and site audits go through a job queue.</p>
-      <p>Each job gets an isolated workspace, a 30-minute and 5&nbsp;GB ceiling, automatic artifact cleanup, and secrets kept out of the logs.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/systemd-000000?style=flat-square&logo=linux&logoColor=white" alt="systemd"/>
-        <img src="https://img.shields.io/github/last-commit/JaysonKhan/autobuilder?style=flat-square&labelColor=0D1117&color=58A6FF" alt="Last commit"/>
       </p>
     </td>
   </tr>
@@ -224,27 +213,7 @@ the builds.
 ## 📦 Other Projects
 
 <p>Most of what I build day to day lives in private repositories, UzExam
-included. These are older public ones — Android architecture samples.</p>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/JaysonKhan/NewsAppCompose-MVI">📰 NewsAppCompose-MVI</a></h3>
-      <p>News client on Jetpack Compose with an MVI architecture.</p>
-      <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/JaysonKhan/EventAppCompose-MVI">🎟️ EventAppCompose-MVI</a></h3>
-      <p>Event browser — another take on Compose and MVI.</p>
-      <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/JaysonKhan/BookApp-MVVM">📚 BookApp-MVVM</a></h3>
-      <p>Book library app structured around MVVM.</p>
-      <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/></p>
-    </td>
-  </tr>
-</table>
+included.</p>
 
 <p align="center">
   <a href="https://github.com/JaysonKhan?tab=repositories&sort=stargazers">
