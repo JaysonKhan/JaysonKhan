@@ -1,0 +1,32 @@
+# Snapshot (rendered text) — https://www.bing.com/webmasters/help/url-submission-62f2860b
+# Captured: 2026-11-08 via Chrome (page is JS-rendered; plain fetch returns an empty shell). Method: visible text (get_page_text ≈ body.innerText).
+# Purpose: lets a future reviewer diff the exact sentences the KB quotes. Code samples abridged.
+
+URL submission
+
+Bing recommends using IndexNow for faster, automated URL submission across participating search engines. While URL and Content Submission remain supported, they may be deprecated in the future as IndexNow adoption expands. IndexNow offers the most efficient solution for keeping content fresh in search results.
+Manual URL Submission, URL Submission API, and Content Submission API remain supported for advanced or custom implementations requiring direct submission to Bing only. IndexNow enables URL submission to multiple participating search engines automatically.
+
+Bing URL submission Options
+- IndexNow (Strongly Recommended): automatically notifies Bing and participating search engines when URLs are added, updated, or deleted; integrated into many CMS platforms, CDNs, and content management tools; activity monitored in Bing Webmaster Tools under the IndexNow tab.
+- URL Submission API, and Content Submission API (still supported for now): for custom CMS / unique infrastructure, granular control, or if you do not want to adopt IndexNow.
+
+Manual URL Submission (Bing Webmaster Tools)
+- Submit up to 10,000 URLs per domain per day. Quota resets daily at midnight UTC. Quota applies at the domain level (not subdomains).
+- The most recent 1,000 submitted URLs can be viewed in the submission history. Additional quota can be requested via support.
+- Limitations: manual entry; no bulk upload or automation; not practical for frequent/large changes; repeated manual submissions do not accelerate indexing.
+- How: Sign in → select verified site → Submit URLs → one URL per line → Submit.
+
+URL submission API
+- Notify Bing when new URLs are published, content updated, or pages deleted. Up to 10,000 URLs per domain per day, quota resets daily at midnight UTC.
+- Limitations: must be automated at platform level; only submits to Bing; ongoing management; quota limits apply. May be deprecated in the future as Microsoft transitions toward broader IndexNow adoption.
+- Setup: OAuth 2.0 authentication required; batch submission up to 500 URLs per batch; see Bing Webmaster API documentation.
+- JSON sample: POST /webmaster/api.svc/json/SubmitUrlbatch?apikey=... Content-Type: application/json; body {"siteUrl": "...", "urlList": ["...", ...]}; response {"d": null}. (XML/POX sample also still shown on the page.)
+- FAQ: API key generated in Bing Webmaster Tools for verified sites; SLA 99.9 percent service-level availability; quota set on multiple parameters and may be revised; quota increase via support; submitting 404 URLs helps Bing deprecate dead links; Bing may choose not to index URLs not meeting selection criteria; small sites may also use the API.
+
+Content Submission API
+- Programmatic submission of both URLs and full page content directly to Bing; processed without waiting for traditional crawling; best for real-time publishing pipelines.
+- Limitations: more complex; only submits to Bing; quota limits based on content volume and daily API usage.
+- Setup: OAuth 2.0; JSON sample POST /webmaster/api.svc/json/SubmitContent with {"siteUrl", "url", "httpMessage" (base64 of the full HTTP message), "structuredData", "dynamicServing"}.
+- FAQ: reduces Bingbot crawl activity; complementary to standard SEO — continue submitting sitemaps (typically read once per day); content must meet Bing Webmaster Guidelines; images can be submitted (base64 the whole httpMessage); «Can I submit content disallowed by robots? Yes … Bing may leverage and index this content and will not honor the robots.txt disallow rule. However, for content with NOINDEX, Bing will honor the NOINDEX directive.»; max payload 10MB uncompressed (Gzip supported); wrong content → resubmit; no indexing guarantee; redirects (301/302) and dead links (404/410) can be submitted; «If you change thousands to millions of URLs at once, do not push them all at once. Throttle your submission to avoid being throttled by Bing.»
+- NOTE: quota increase for any URL Submission method via a support ticket.

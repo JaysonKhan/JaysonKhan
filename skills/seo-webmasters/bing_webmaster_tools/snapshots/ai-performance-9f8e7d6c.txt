@@ -1,0 +1,61 @@
+# Snapshot (rendered text) — https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c
+# Captured: 2026-11-08 via Chrome (page is JS-rendered; plain fetch returns an empty shell). Method: visible text (get_page_text ≈ body.innerText).
+# Purpose: lets a future reviewer diff the exact sentences the KB quotes (e.g. the FAQ answer «Do citations represent clicks or traffic? No.»). Abridged where lists repeat.
+
+AI Performance in Bing Webmaster Tools
+The AI Performance Report in Bing Webmaster Tools shows how your site's content is used in AI-generated answers across Microsoft Copilot and partner experiences by highlighting which pages are cited, how visibility trends change over time, and the grounding queries associated with your content.
+
+Which AI Experiences Are Included?
+AI Performance reflects grounding and citation activity across the following supported AI surfaces: Microsoft Copilot; AI-generated summaries in Bing; Select partner AI integrations.
+
+What Does AI Performance Measure?
+- Pages Cited in AI Answers — how often a specific URL from your site is visibly cited in an AI-generated answer.
+- Average Cited Pages — the average number of unique pages from your site cited per day in the selected date range.
+- Grounding Queries Your Content Appears In — the key phrases the AI used when retrieving content that was cited in its answer.
+- Page-Level Citation Activity — citation counts by specific URL; reflects how often pages are cited, not their importance, ranking, or role within a response.
+
+How Does AI Visibility Change Over Time?
+Timeline view of citation volume. Changes may reflect: changes in the volume or type of user questions; updates to your content; system or model updates across AI experiences.
+NOTE: These trends reflect aggregated citation activity only and cannot be attributed to a specific cause or event.
+Available time ranges: 7 days; 30 days; 3 months; Custom range (within available historical data).
+
+How are AI Performance Metrics Calculated?
+Total Citations — total number of times your content was visibly referenced or shown as a source in AI-generated answers during the selected date range.
+Cited pages — number of unique pages from your site cited on a given day.
+Average cited pages — average number of unique pages cited per day over the selected time range.
+NOTE: AI Performance does not measure rankings, authority, performance, or importance. It simply shows which content was cited.
+
+What Are Grounding Queries in the AI Performance Dashboard?
+Each row displays a short phrase. These phrases are grouped representations from your site that were retrieved and cited in AI-generated answers. They are not full user questions or prompts. The number per grounding query reflects how often content from your site was referenced in AI answers for that phrase during the selected time range. A single grounding query can be associated with multiple pages; a single page can appear under multiple grounding queries. Grounding queries may be determined differently across supported AI experiences and partners. Data is provided at a summary level and does not show individual AI answers, exact prompts, or why a specific page was referenced.
+
+Page-Level Citation Activity
+The Pages view shows which pages are most cited. Grounding Query – Page Mapping connects the Grounding Queries and Pages views: select a grounding query to view its cited pages, or select a page to view its associated grounding queries. One grounding query may be mapped to multiple pages and vice-versa.
+
+Data Availability and Refresh Cadence
+Data is refreshed daily, with a short processing delay. Historical data is available only for the time ranges shown in the dashboard.
+
+About the Data in AI Performance
+Aggregated and summarized; not a complete log. Not all citation activity may appear; very low or infrequent citation activity may not surface; totals may differ across views; the data shown represents a sample of overall citation activity. As with Bing search, AI Performance reflects only content that is eligible for indexing. Bing respects all content owner preferences expressed through robots.txt and other supported control mechanisms.
+
+Downloading AI Performance Data
+Grounding query data with citation counts; page-level citation data; time-series metrics across custom date ranges. CSV and Excel.
+
+Using AI Performance to Improve Your Visibility (best practices)
+Align content with user intent; Strengthen depth and expertise; Improve clarity and structure (descriptive headings, concise sections, tables, FAQ-style content); Support claims with evidence; Keep content fresh and accurate; Maintain consistency across formats. See «Optimizing your content for inclusion in AI search answers».
+
+FAQs
+Why do my citation counts change over time? — user demand, content freshness, model updates, partner refresh cycles, topic shifts.
+Do citations represent clicks or traffic? — No. A citation indicates that your content was visibly referenced or shown in an AI-generated answer. It does not represent traffic, clicks, or user engagement.
+Why are some of my pages never cited in AI Answers? — less relevant to common user questions, lacks clarity or depth, outdated, or outperformed by other sources.
+Why do grounding queries look short or vague? — grouped, generalized phrases; no individual user questions or long-tail queries.
+Do AI Performance metrics match traditional search metrics? — No.
+Why do I not see any grounding queries for my site? — limited aggregated citation activity in the selected date range; very sparse citations may not surface. This is expected and does not indicate a penalty or exclusion.
+Grounding Query – Pages Mapping: filter by only one (query or page) at a time; exports reflect the applied filter; counts for the same query/page pair may differ by filter direction because of sampling over slightly different windows — expected.
+
+AI Performance - Intents, Topics and Citation Share FAQ
+Four preview capabilities — Intents, Topics, Citation Share, and Compare.
+Intents — classify grounding queries by intent: Informational, Media, Navigational, Commercial, Learn and Solve, Research, Live Event, Local, Comparison, Planning, Utility, Creation, Conversational, Other. Assigned by AI/ML classifiers; may not perfectly match ambiguous or multi-intent queries.
+Topics — group related grounding queries into thematic clusters (e.g. Solar Energy). Filter by topic → export and filter. Assigned by AI/ML classifiers; precision expected to improve.
+Citation Share — percentage of citations attributed to your site out of all citations shown for a specific grounding query. Does not expose competitor domain names. Interpretation: high and stable / high but declining / low share on a core query / growing share. Reflects citation activity; not rankings, traffic, or a quality score. Can help observe change after content updates but does not establish a causal link.
+Compare — overlay a previous period on the same chart (solid line = current, dashed = comparison, day-aligned); previous period at various durations or custom ranges. Shows what changed, not why.
+Feedback — in-report feedback UI or standard Bing Webmaster Tools support channels.

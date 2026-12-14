@@ -1,0 +1,864 @@
+[
+ {
+  "url": "https://support.google.com/webmasters/answer/6211453",
+  "title": "Data anomalies in Search Console",
+  "topic_file": "data-freshness-and-anomalies.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f5d6c2383fead0ec21c23a3affa10be2f6d1ed552bb50086a0beb4d1c695c180",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/7576553",
+  "title": "Performance report (Search results)",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c310db5eacb1e5242d461f14d27591411d1295b76b8af35292c2d4f52f04ec25",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/17011165",
+  "title": "Performance report (Search results): Advanced filtering and comparison",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "624313664af91bcc1934a4875a38d757000dd9d351b5d9c1c3dbf40936f1a273",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/17011259",
+  "title": "Performance report (Search results): Dimensions and data groupings",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d666f69eade52ce02228a23a6967a3b1a4cecdc49704acbad819df83baccbeac",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/17011364",
+  "title": "Performance report (Search results): About the data",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "173b7bb8eba99c2c2205b04b11aabfa6e479532f3994d75bd40612aed9993665",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/17010575",
+  "title": "Performance report (Search results): Troubleshooting data discrepancies",
+  "topic_file": "data-freshness-and-anomalies.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a5bd41311efc08e8258759c36613de88e37664ed6b058fdb5c310aaa7005229b",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16530728",
+  "title": "Annotations in Performance reports",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a4bf68c01c9177d28b01a73068df3a1bf119d0bdff8dce31e80e28d04231b26f",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16984139",
+  "title": "Generative AI performance report (Search)",
+  "topic_file": "generative-ai-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "29d7233780a43000fbdb766b2acd666d2df039351620b97dde86ed967bad6092",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16983858",
+  "title": "Generative AI performance report (Discover)",
+  "topic_file": "generative-ai-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "926df6fd205ea06a292a2b9c4246ab131a6e9ace98d50faa99313eb5af8bdfa3",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16908024",
+  "title": "Search generative AI control",
+  "topic_file": "generative-ai-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8c9734f46d28032000b6ab9463fb07e5cce3706ea4ddf5bde1e2e74d3ea84c7d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/15107108",
+  "title": "Recommendations in Search Console",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6ad85de7a3be291c475ba71d3d541994ad841438377d8a968e0a2d82f78d0590",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16543604",
+  "title": "Achievements in Search Console",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b5bb861fbe385917f68f6263c3b192a1a92b7f24285e861ac291172689d5fe06",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16308503",
+  "title": "Insights report",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "0b1d8c6320310a308d58ba2556a5714b5d7519dcab6e61048e4464ae0d97d4ad",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9216516",
+  "title": "Performance report (Discover)",
+  "topic_file": "discover.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8fd52abd0e67b8b56237417d278644befc27a417cca155e2ec4fa0d4118e3a53",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/10268906",
+  "title": "How are you performing on Google?",
+  "topic_file": "discover.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6008a7dbd9052f71eeabbbb31dd1523267bb081b9bb9403a4ff832036b1cb637",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/7440203",
+  "title": "Page indexing report",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c1d3896bf98920d11a493141511d7f28dca18a123e9f5f317587bb74ecb04e32",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/7451001",
+  "title": "Sitemaps report",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "25c2b4754b07a0ad9602bdf92bdd07bbd965aa149b8806b07b7ea9f40497f3ec",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9689846",
+  "title": "Removals and SafeSearch reports tool",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "501d94b4133d7c39476bce6d5ff0ef1db114f6cccaad4bdeeb117db227927096",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9012289",
+  "title": "URL Inspection tool",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e6ca3b7b92b2fb69dd68c6a56fa3254e79a7dfb70d4279b222008a9958b36714",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9205520",
+  "title": "Core Web Vitals report",
+  "topic_file": "experience-and-enhancements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d690307bb4df12bfcd3c6fe86430c4a9fd6e52621e77ced5d909eef6f3946b1a",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/7552505",
+  "title": "Rich result status reports (overview)",
+  "topic_file": "experience-and-enhancements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "166941c74089171b1f811dee560bdb8fae71c07ef44ca01d81d7e01380fbde7b",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9049606",
+  "title": "Links report",
+  "topic_file": "links-security-manual-actions.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1ed5ebbed642fa2cc7749d7e756988273efd94909a8193dc0a9cfd2b13c01230",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9044101",
+  "title": "Security Issues report",
+  "topic_file": "links-security-manual-actions.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "bc7ce2a6369a7624f0af451c3c931dbec90c10b72f0f161d8ce224dc63d094d6",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9044175",
+  "title": "Manual Actions report",
+  "topic_file": "links-security-manual-actions.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "45208fed4cf1d9a6b81ba6cf456413e9a60aa6a7ef4d5d18eac7f594f894495e",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9133276",
+  "title": "Reports at a glance",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1146c42c32f8a50ada6476c0a7270f69b43a88ea3980cb705e2f95e8fdb48f21",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/12917675",
+  "title": "Start a new bulk data export",
+  "topic_file": "api-and-bigquery.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "0d05259c1b4c8d7a3a8d596eac6c4f3131bd7d90394c188f2f1cbf5818861015",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/12917991",
+  "title": "Bulk data export: table guidelines and reference",
+  "topic_file": "api-and-bigquery.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f663bbf24b5d710aab9f9a475db60be0de22ea203b172fcc1fb6421fcfce556a",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/12918484",
+  "title": "Bulk data export overview",
+  "topic_file": "api-and-bigquery.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9228de88e7a3b3fcba2033265875974a56ddafbc4d32e0d8ea18685f6c5318a7",
+  "read_depth": "partial",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/analytics/answer/13682862",
+  "title": "GA4: Search Console queries report",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d2f0f35b95ae8df0c7d20078576659f458bf024f891823eaa1f45a975e1306b9",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/webmaster-tools/limits",
+  "title": "Search Console API usage limits",
+  "topic_file": "api-and-bigquery.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ffb91c7581fefcf36d22a8979d5d515d27b0c9e559d001ab827a3503a096bb9d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+  "title": "Search Analytics: query",
+  "topic_file": "api-and-bigquery.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a85b407d3152b63e856c85877471128d9502df3ba020097d80089ececd71a14a",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+  "title": "Introducing Search Generative AI performance reports in Search Console",
+  "topic_file": "generative-ai-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6406fa97fc6e81156c14a7211d5cd48629dec7bcd478e0161b99eb0fa6554f4d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/12/ai-powered-configuration",
+  "title": "Streamline your Search Console analysis with the new AI-powered configuration",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a84a618c6b12461e1c76901ee5fd1e63061ef6647ae111eeb37ee620a9292c6e",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/06/search-console-insights",
+  "title": "The new Search Console Insights report is here",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "02383546f7542c8fae8b3f268908b8e5f93d469ae398fa63b532004ae3391931",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/10/search-console-query-groups",
+  "title": "Introducing Query groups in Search Console Insights",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c9ddc3dc3ddf8f8f653cb4cd938afa8127249956d29b174f243cc8065c3b3464",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/11/search-console-branded-filter",
+  "title": "Introducing the branded queries filter in Search Console",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3b27c34dc61bcf7c47c75b0503e709fb5e9c9086570ccb4b656b93a3fdf118c9",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/11/custom-chart-annotations",
+  "title": "Adding context to your Search Console data with custom annotations",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "dad2718ab3f5c83e30800d9a70feb95686d35e2493c9c55af2346c2105248328",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/12/weekly-monthly-views-search-console",
+  "title": "Introducing weekly and monthly views in Search Console",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "2305b57488e78fb00c9fb0b0477a8e5fe82d42b9aef2da04be34e8701b23e741",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/02/discover-core-update",
+  "title": "Google's February 2026 Discover Core Update",
+  "topic_file": "discover.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "84c866d760956a96da5935b2ee2c38cf64ed3db330c63d704cf34de93c7da78d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/07/search-console-social-video-platforms",
+  "title": "See how content from social and video platforms performs on Google Search",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b62da4b0e61a4413533d3e887c74465b6ad615bd75f6d3eb0eaecb190b49cf7d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/07/platform-properties-social-video-guide",
+  "title": "Platform properties roll out globally, plus a new social and video performance guide",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "5c3d461e53526aec8713d48edc7224dea46befc8f37903a682535c47809b1f74",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+  "title": "Update to the Site Reputation Policy",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "2dcb9b1d93625ff823b8fe1dc4e2dd5fcd11fa03581cb0e2c68a8baaf3425084",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/04/back-button-hijacking",
+  "title": "Introducing a new spam policy for back button hijacking",
+  "topic_file": "links-security-manual-actions.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "479a0dfd6ace0d180b60b56e9dd2fed510ac70f370652b8f4d2a3576453ea742",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
+  "title": "Announcing web multimodal Search performance reporting in Search Console",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "354a4cc43044a8f60d6c266b9fb8998bd5ec42c8283287abf411c6882b14c057",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog",
+  "title": "Search Central blog (archive index)",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "af80b3f840bb989b4b273cafe1d805265d6c5e1ccf970419ca05559e9d667f2f",
+  "read_depth": "index",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing",
+  "title": "A new resource for optimizing for generative AI in Google Search",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "7f2538792506839b2e931207b3b7519f4b205fe4eef7abae378100e5e53c2f58",
+  "read_depth": "search-snippet",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/12/social-channels-search-console",
+  "title": "Introducing social channels in Search Console",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "278dc970435a5c7e6c9dd05bb8b11082c72f8c64139eda911bc403aef14e017c",
+  "read_depth": "search-snippet",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2024/08/search-console-recommendations",
+  "title": "Introducing recommendations in Google Search Console",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ec8114f13202f4fbd6570184cb528a539e32389fc5467a61207df5ff0b0a3d00",
+  "read_depth": "search-snippet",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/updates",
+  "title": "Latest documentation updates (Search Central)",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "ae28083cbf6cd894f910755c4276adcf961f9db5e679acc0d8457604622f7233",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/updates/core-updates",
+  "title": "Google Search's core updates",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "0811d871e00b8cb97adbaa18f7f7c04973634fd2526e4f637026aaab7c260f37",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history",
+  "title": "Google Search Status Dashboard: ranking updates history",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "b30e88ff409a500a1803209120cff46934dec73f50b76a264a4597c4292857c4",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+  "title": "Spam policies for Google web search",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1f3940e1a3e25ddc3a22767de57258d19a507e4d129927d7928239fa89c35e9f",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+  "title": "Using generative AI content",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c5b590c6aebbaf25e1a85209e07bcd0f8269ea88d7ba38e69ef2bf529ec98c19",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+  "title": "Optimizing your website for generative AI features on Google Search",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "831c97d55027583c6fa0e5e4ee66ae667a0e8860e3326c957acb225d79a3e4b4",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/appearance/ai-features",
+  "title": "AI features and your website",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "7d5902e2e1a2ad882c7c64111b46ea8201692c34e3448a756e2664857741bf0b",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/appearance/google-discover",
+  "title": "Google Discover and your website",
+  "topic_file": "discover.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "892dbd682cb12dc55ab4d76e719c5def16f6648d4d6b2a8f894fab10e4e37fb9",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+  "title": "Breadcrumb (BreadcrumbList) structured data",
+  "topic_file": "experience-and-enhancements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "fa6dc5f81ba47a71677a7ba87d7b1986e7ee16c5f5d8aaa037c0d246cc5e5738",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+  "title": "Profile page (ProfilePage) structured data",
+  "topic_file": "experience-and-enhancements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3aadb6c6a1253215fc5b94d61eea8a06e4646902c8b7d200f21f9f079b5ee686",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
+  "title": "OpenAI: Publishers and developers FAQ",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "384ec141dc36d9ec528ea5d9a22e3f08e078c93812e0f81f7c442ba7b2db110b",
+  "read_depth": "search-snippet (403 on fetch)",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.seroundtable.com/google-fresh-index-reporting-42381.html",
+  "title": "SERoundtable: Google downplays fresh index reporting (Mueller)",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ffddeddd06ad90f453d319aaf96eb6d23380ac2c6d79dc92a7d58ce7315b88ca",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.seroundtable.com/google-page-indexing-report-delays-static-data-41769.html",
+  "title": "SERoundtable: Page indexing report delays, static data",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "dff2e9f0e631d4ede993f79af9a6396c3f322009cd16ec10c031080c12df3d1f",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.techwyse.com/news/reports-data/google-search-console-page-indexing-report-delayed-june-2026",
+  "title": "Techwyse: Page indexing report frozen since June 11 2026",
+  "topic_file": "indexing-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6986943ccfd3e880ce3a41f5cc1d5827a14e29f0cb331be960d2c6472c5df1c7",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.seroundtable.com/google-search-console-multimodal-search-type-filter-42156.html",
+  "title": "SERoundtable: Multimodal search type filter",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9edecc9f1b7c0a1db78453a69c35117cb201d834f59ab55f9dced52557483f7f",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://searchengineland.com/google-search-console-ai-powered-configuration-rolling-out-469349",
+  "title": "SEL: AI-powered configuration rolling out (Google LinkedIn: available to everyone)",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "77714b0a252a0fbc98e6f191a2a8cbc157be1fd9c9ae2df4566fcf61bda9796d",
+  "read_depth": "secondary (403 on fetch)",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.searchenginejournal.com/google-search-console-adds-achievements-report-to-track-milestones/556146/",
+  "title": "SEJ: Search Console adds Achievements report",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ab470f48c532a36741780d321b8e4349b49cd8348ca476b4ff9fe76338d54a0c",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.searchenginejournal.com/google-launches-new-24-hours-view-in-search-console/535182",
+  "title": "SEJ: 24 hours view in Search Console",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6b390a24f06c9a306cf9fa2bd300928aeab56c9fdbccd8764c968a1b7a778fdd",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://searchengineland.com/google-search-console-performance-report-24-hour-view-now-can-be-exported-450255",
+  "title": "SEL: 24-hour view export",
+  "topic_file": "performance-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "773cfdc01a2f04e2cedc3184d0d6b94bc5fe3f75ebaf3ede672db0371be75d6d",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.seerinteractive.com/insights/are-ai-sites-like-chatgpt-sending-your-website-traffic",
+  "title": "Seer: tracking ChatGPT/Claude traffic",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c51b6442f85acb4ff279a74ac3223aa317addaaad3704002da0130c399719af6",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.unite.ai/?p=498851",
+  "title": "Unite.AI: Google plans support for shared robots.txt AI training control",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "11e8838d8099edee1369bfb73a7fdee7e5b4d403c9f9498ee1a0e5f251be84a4",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.seroundtable.com/google-profile-page-discussion-forum-structured-data-search-console-reports-36457.html",
+  "title": "SERoundtable: Profile page & Discussion forum reports",
+  "topic_file": "experience-and-enhancements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "941c4144d7547f6d5bb6a0953fc09e82ed7eed44f8cccc1dfee6f056819530ea",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://searchengineland.com/?p=448631",
+  "title": "SEL: Search Console recommendations now fully live",
+  "topic_file": "recommendations-insights-achievements.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "781f6062cba43f013e90183b2ee155e547bee960fb3697938f8c3888a150d351",
+  "read_depth": "secondary",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2021/02/search-console-performance-discover-chrome",
+  "title": "Search Console: Discover data from Chrome",
+  "topic_file": "discover.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "88e54fa176a3099a4626a0dbfad4c1eb9ccdda56185c187c18968cf278109bb8",
+  "read_depth": "search-snippet",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/9679690",
+  "title": "Crawl Stats report",
+  "topic_file": "crawl-stats-and-robots-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e28d8f4bf75d78d78c0097b3c3f3bd4d8624b2210f1143ce6c793c9bbaa336e3",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/6062598",
+  "title": "robots.txt report",
+  "topic_file": "crawl-stats-and-robots-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "95fd1d56705de959e745bcf98a6a722e2c4f634b5af7062c51690052bc84126c",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot",
+  "title": "Verifying Googlebot and other Google crawlers",
+  "topic_file": "crawl-stats-and-robots-report.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f61e4625983c6294b155ebb5659724fe4a56e1f82a4f34bd4eb515d687defbf6",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/17148418",
+  "title": "About platform properties in Search Console",
+  "topic_file": "platform-properties.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3ae9ddb2807450727cffa80f9dab8f7e1f8f25019b4633af3c05694399737ec0",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/websearch/answer/14901683",
+  "title": "AI Overviews availability (countries, languages)",
+  "topic_file": "generative-ai-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "01843248401977c2a7f136dfcbccf09ed65dbb9fd0f903b139c9c2ff1f945c8c",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/websearch/answer/16011537",
+  "title": "AI Mode availability (countries, languages)",
+  "topic_file": "generative-ai-reports.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "daa07d31a9b93a946bf76ca4460c8219811c30d9c83b6b85d88932e8817b6bf3",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+  "title": "Supporting a shared AI training control for websites (2026-10-30)",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4b161d0f91c8a12e59167b71e3621e4ab52431468b138c89d13f5f415204ce84",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+  "title": "Google common crawlers (Google-Extended, __usage_ai-training note)",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "864d1045d1c83e92b19503a5c7cff4b68e2f07805fd331b5bf3465798fc7b968",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://searchengineland.com/why-google-search-console-impressions-dropped-interpret-data-463677",
+  "title": "Why GSC impressions dropped (&num=100, 2025-09)",
+  "topic_file": "data-freshness-and-anomalies.md",
+  "fetched_at": "2026-11-08",
+  "sha256": null,
+  "read_depth": "full",
+  "kind": "secondary",
+  "hash_of": "text",
+  "reason": "HTTPError: HTTP Error 403: Forbidden",
+  "note": "WebFetch orqali o'qildi (xulosa); oddiy fetch xato — sha256 yo'q"
+ },
+ {
+  "url": "https://www.nua.ie/why-your-google-search-console-impressions-dropped-after-september-11-and-what-it-really-means/",
+  "title": "GSC impressions drop after Sept 11 2025 (&num=100)",
+  "topic_file": "data-freshness-and-anomalies.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "199aec66f08c4f2a47bb4ecdc9d58e2d40d3ce7a8ae00571dac65f19a0a7e6b0",
+  "read_depth": "full",
+  "kind": "secondary",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+  "title": "Identify Google Search traffic in analytics or server logs (2026-11-12)",
+  "topic_file": "ai-traffic-attribution.md",
+  "fetched_at": "2026-11-16",
+  "sha256": null,
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
+  "title": "Moving to a CDN without overwhelming your origin (2026-11-11)",
+  "topic_file": "crawl-stats-and-robots-report.md",
+  "fetched_at": "2026-11-16",
+  "sha256": null,
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/ranking/principles-for-ranking-results",
+  "title": "Principles for ranking results",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "4c8b959c37d8995df374bb99ee7908a3474b1f131f41bfa436f5d6cfdb2df0c7",
+  "read_depth": "partial",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/ranking/submit-feedback",
+  "title": "Submit feedback about ranking changes",
+  "topic_file": "search-central-policies-2025-2026.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "60a15d0918a2d59d93e360a9c5fdb527aa006c86d20c8df3db3960ac85163593",
+  "read_depth": "partial",
+  "kind": "official",
+  "hash_of": "text"
+ }
+]

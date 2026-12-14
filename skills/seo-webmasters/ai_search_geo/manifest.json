@@ -1,0 +1,670 @@
+[
+ {
+  "url": "https://developers.google.com/search/docs/appearance/ai-features",
+  "title": "AI Features and Your Website | Google Search Central  |  Documentation  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ef5d3042d97d0515a2e4330fe6fe70eee2e712861d20f68c3a7be5486448542c",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+  "title": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1277fb1ca27c3b9716ee6a2e7433447c2acf0ca19b80a436fd89d7d540586194",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing",
+  "title": "A new resource for optimizing for generative AI in Google Search  |  Google Search Central Blog  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9e240a71dcac0ca048963957ca7ed5cc8b753a2739c64c0eab516469e998d56d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+  "title": "Introducing Search Generative AI performance reports in Search Console  |  Google Search Central Blog  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "eb82c08581e2011fbb2307a67de54f72db60cfe614d40cf86546d7108994d488",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
+  "title": "Announcing web multimodal Search performance reporting in Search Console  |  Google Search Central Blog  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "47d9776042a8d7d4d1ad6705253b4c19609667e8e48cffa15cac5df7c96da248",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+  "title": "Supporting a shared AI training control for websites  |  Google Search Central Blog  |  Google for Developers",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "58897c07ff1cc10e0a82c1232445f5e5f2f0cd050124f1c6b48fb97fa5a43d5b",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search",
+  "title": "Top ways to ensure your content performs well in Google's AI experiences on Search  |  Google Search Central Blog  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c8d66ef5f6260e4d8547fb967ac2b2f26d21cc638804ef3d9046fbf669ecb5e8",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/control-what-you-share",
+  "title": "Control the Content You Share on Search | Google Search Central  |  Documentation  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f4cfde1563399e665ffbf48aea2529b084ca2bee83fe357145885e634bd6740a",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+  "title": "Robots Meta Tags Specifications | Google Search Central  |  Documentation  |  Google for Developers",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3ecd15f4f9e5a8797cbe766b28901f3af709cc203f5031ff30052d67ff453800",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/appearance/snippet",
+  "title": "How to Write Meta Descriptions | Google Search Central  |  Documentation  |  Google for Developers",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ec16ef6303c5a11eb4828cadff8666fe7b6b2d6f097ac99726b08b3b8a09245f",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+  "title": "Google Crawler (User Agent) Overview | Google Crawling Infrastructure  |  Crawling infrastructure  |  Google for Developers",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "983ae39251f39610d1f69fd673b18505cc7117604a95e31ed16c2b0b1be1a3b8",
+  "read_depth": "full",
+  "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+  "title": "Google's common crawlers | Google Crawling Infrastructure  |  Crawling infrastructure  |  Google for Developers",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8be9bb89be8917a193ccd7e9c601785e03b5d676fb2bd843308b72661b8f1119",
+  "read_depth": "full",
+  "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/crawling-indexing/google-user-triggered-fetchers",
+  "title": "Google User-Triggered Fetchers | Google Crawling Infrastructure  |  Crawling infrastructure  |  Google for Developers",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ba3e90a638039b5a2de400d5c639f969eebb742c924b14fa70fc257db0d10055",
+  "read_depth": "full",
+  "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/updates",
+  "title": "Latest Google Search Documentation Updates | Google Search Central  |  What's new  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "27267aa002752e1fb6aeadc8c88be8f6c950e5af1b5494bdba70c0c91a3a9564",
+  "read_depth": "full",
+  "note": "long page; 2025–2026 entries read (chars 0–130000)",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/blog",
+  "title": "Search and SEO Blog | Google Search Central  |  Google Search Central Blog  |  Google for Developers",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "0e5e72a117ba18216982472abfbcb7cbf09e73d54867bea4f868fafca50d9b74",
+  "read_depth": "full",
+  "note": "index only (2026 post list)",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/7042828",
+  "title": "What are impressions, position, and clicks? - Search Console Help",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b96f214feeb4bca4d3a80847ee0f5874b47ae4e78ed4f25e05bac71f692a36b5",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16984139",
+  "title": "Generative AI performance report (Search) - Search Console Help",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4fccbe6da261bad836e8527c7a56e7b4952fb97a0210a95fa4a4ce048a6b1504",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/webmasters/answer/16908024",
+  "title": "Search generative AI control - Search Console Help",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "5a1ee0aaf03888601df593f019f51c92a075f0b529f1b90d527e598c788f4e49",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/websearch/answer/14901683",
+  "title": "Find information in faster & easier ways with AI Overviews in Google Search - Computer - Google Search Help",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f214a9e45db3443a9a6a471d0003d6e8bc057c5814568095c1c1ca86d41ced9d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/websearch/answer/16011537",
+  "title": "Get AI-powered responses with AI Mode in Google Search - Computer - Google Search Help",
+  "topic_file": "google-ai-features.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3229770a96ea086214c0f67710aebd4db74cc6e2ba382fa15e747dc3c7502442",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/analytics/answer/9756891",
+  "title": "Default channel group - Analytics Help",
+  "topic_file": "analytics-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9cab5babbecce6975510dea9b5d37c8e3bd29f950c74402878a2b8aa31ad12ad",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.google.com/analytics/answer/9164320",
+  "title": "What's new in Google Analytics - Analytics Help",
+  "topic_file": "analytics-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "45f7eff1e5232fb0aa3767ce000bf14b5dfa4ff882ff5a92ba5f648b7d56a428",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/bots",
+  "title": "Overview of OpenAI Crawlers",
+  "topic_file": "openai-chatgpt.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6d2549c138bd2f3c778ad32e8900f530361b64ffd424be3d11fd3e2b5329f250",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://docs.perplexity.ai/guides/bots",
+  "title": "Perplexity Crawlers - Perplexity",
+  "topic_file": "perplexity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "fae9e0dc4241d24f0107b6a04cc9669aa99ffbbb8b6e768b34a9ca2225874be1",
+  "read_depth": "full",
+  "final_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+  "title": "Does Anthropic crawl data from the web, and how can site owners block the crawler? | Claude Help Center",
+  "topic_file": "anthropic-claude.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4354a1ac7a106a533c724cab5a081dd9b8f3e43027834e941d76357e90641207",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://support.apple.com/en-us/119829",
+  "title": "About Applebot - Apple Support",
+  "topic_file": "other-ai-crawlers.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "03773c8207998b97488987a7afdc547ba9d150b7bedcfe5d6f9be9af62620e83",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://commoncrawl.org/ccbot",
+  "title": "Common Crawl - CCBot",
+  "topic_file": "other-ai-crawlers.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "be85c7578193965fe82b2a784110c63600943a32f15869749e45b83be6effe25",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://commoncrawl.org/faq",
+  "title": "Common Crawl - FAQ",
+  "topic_file": "other-ai-crawlers.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c00c438e47d3a41b3833903af2cdcdc1059c4acc2c4715f233191f7a04744242",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+  "title": "",
+  "topic_file": "other-ai-crawlers.md",
+  "fetched_at": "2026-11-08",
+  "sha256": null,
+  "read_depth": "webfetch",
+  "note": "plain fetch failed: HTTP Error 400: Bad Request; content read via WebFetch (no hash)",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developer.amazon.com/amazonbot",
+  "title": "Amazon Web Search crawlers | Amazonbot",
+  "topic_file": "other-ai-crawlers.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "80688746d5ed668e79e54d60cac517b9139920af6e074208a6cf848de358ffd4",
+  "read_depth": "full",
+  "final_url": "https://developer.amazon.com/docs/amazonbot/amazonbot.html",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://llmstxt.org/",
+  "title": "The /llms.txt file, v2 – llms-txt",
+  "topic_file": "llms-txt.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "847e58f08f51a87339dc9df58302b4f00a245ed6c978d2a1eebefe664ed33d1a",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://contentsignals.org/",
+  "title": "Content Signals",
+  "topic_file": "content-signals-aipref.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "65612a35752174e2574ac77bdf4908adc66c92717a17e7dfd0e6b4dcf187c4b3",
+  "read_depth": "full",
+  "note": "JS-only page; hash = prose strings extracted from /assets/index-DmI7GCMY.js",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blog.cloudflare.com/content-signals-policy/",
+  "title": "Giving users choice with Cloudflare’s new Content Signals Policy | Cloudflare Blog",
+  "topic_file": "content-signals-aipref.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "62b163dd03d4a930ace5eac1018e15b52ecbc6565a7ea88f10132ef9f07c49e0",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://datatracker.ietf.org/wg/aipref/documents/",
+  "title": "AI Preferences (aipref)",
+  "topic_file": "content-signals-aipref.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ee715b7ce80d29fd09dd2d56383be58d239838b75af36c4a1459b62878209e09",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://datatracker.ietf.org/doc/html/draft-ietf-aipref-vocab-08",
+  "title": "draft-ietf-aipref-vocab-08",
+  "topic_file": "content-signals-aipref.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d857dd5a817e4d100bfd8e76ca91edf069a360df1f9289566aa21badceed84fe",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://datatracker.ietf.org/doc/html/draft-ietf-aipref-attach-05",
+  "title": "draft-ietf-aipref-attach-05",
+  "topic_file": "content-signals-aipref.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "00d317c508ad4f316fd936dfab8c59b5bee5c13837ab1b768f1c67060c704140",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://datatracker.ietf.org/doc/html/draft-kelley-aipref-training-preference-signal-00",
+  "title": "draft-kelley-aipref-training-preference-signal-00",
+  "topic_file": "content-signals-aipref.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4e266703769dd7ff3b5b318c3d3731e090b3ca8dbca2d7d37ce19ba162db2b56",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://www.indexnow.org/documentation",
+  "title": "Documentation | IndexNow.org",
+  "topic_file": "structured-data-indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "be448b9ad78993acd980f0fea7f5553faf25b7f5f3d75700eaa25828c8b75852",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
+  "title": "Introducing AI Performance in Bing Webmaster Tools Public Preview |...",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "205c36e185fbfdcc8cfa3d6a6de7073cdc7775e7ab4ecf34b7689d853d6451cf",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/",
+  "title": "Introducing Topics Portfolio (Beta) in AI Performance | Bing...",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "33a38c977eef7fb069535dfeb073f1524099480325e713cbaeb8eb7bfa407242",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/10/Bing-Introduces-Support-for-the-data-nosnippet-HTML-Attribute/",
+  "title": "Bing Introduces Support for the data-nosnippet HTML Attribute |...",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "42b3438a30da2aa512dda73204f26db99cfd211f682f8b8a76a917af6607771d",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/11/How-AI-Search-Is-Changing%E2%80%AFthe%E2%80%AFWay%E2%80%AFConversions%E2%80%AFare-Measured/",
+  "title": "How AI Search Is Changing the Way Conversions are Measured | Bing...",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "651c954aed1ffb38b5b9adf3b807f308d262e3bc5cdd35fdda79e87b3d9af6f0",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/",
+  "title": "Keeping Content Discoverable with Sitemaps in AI Powered Search |...",
+  "topic_file": "structured-data-indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f3fbb7129e9886bc0c8a95e947b31986e775909d59e1f14cdc7ad46c7dae71e1",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/",
+  "title": "Webmaster - Bing Blog | This is a place devoted to giving you deeper insight...",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "02e9e729ef1ef839267a889d2a83186f99e72225a4476871fe8b9c6d4b14341d",
+  "read_depth": "full",
+  "note": "index only (2025–2026 post list)",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/clarity/insights/ai-channel-group",
+  "title": "AIPlatform and PaidAIPlatform | Microsoft Learn",
+  "topic_file": "analytics-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "17f01b0f7c7458d85cd68655bee4f5c15e67c7a4b2c303ccf88399d435ce0f9b",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/optimizing-your-content-for-inclusion-in-ai-search-answers",
+  "title": "Optimizing Your Content for Inclusion in AI Search Answers | Microsoft Advertising",
+  "topic_file": "structured-data-indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "28d9856214d3b357f27453504ffc5cf38b835418a0a3d187c2c2f7a1a5e8e606",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://yandex.ru/support/webmaster/ru/service/about.html",
+  "title": "Новые возможности Яндекс Вебмастера | Вебмастер",
+  "topic_file": "yandex-alice-ai.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3353ff66249993f8719b5da6242faa1764d221ec8ed179a23cefa637d0380f24",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://yandex.ru/support/webmaster/ru/service/alice-answers.md",
+  "title": "",
+  "topic_file": "yandex-alice-ai.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "5bec1064569a32cda47c812160b21a7d47bdcaecbebc7e0d33e20631619c7578",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://yandex.ru/support/webmaster/robot-workings/check-yandex-robots.html",
+  "title": "Как проверить, что робот принадлежит Яндексу | Вебмастер",
+  "topic_file": "yandex-alice-ai.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "adf707282e4d86f91171618e140f0583dba9e51a1a555eb0b8caf9947e347bd8",
+  "read_depth": "full",
+  "final_url": "https://yandex.ru/support/webmaster/ru/robot-workings/check-yandex-robots.html",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://yandex.ru/support/metrica/ru/general/sources-tracking.md",
+  "title": "",
+  "topic_file": "analytics-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "eadeb3cd884b11eb86871d6f70113dd80e42f37a312bccdfc21b331968a3650a",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://yandex.ru/support/metrica/ru/sources/sources-summary",
+  "title": "Источники, сводка",
+  "topic_file": "analytics-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1fc5bdb4d6079cb8c76066e517088acb523c0761b67550f560db9e70d7113442",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://b2b.yandex.ru/adv/news?tag=metrika",
+  "title": "Новости Яндекс Рекламы — digital-маркетинг и Яндекс Директ",
+  "topic_file": "analytics-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "014142763d35ea93a9e7430e4c4c71c99e6efcbef653c01f91a7e3a0879d2d72",
+  "read_depth": "full",
+  "note": "news index, page 1 of 15",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://uzexam.uz/robots.txt",
+  "title": "",
+  "topic_file": "our-sites-audit-weekly.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e373bf4c64bb5350e010858ba60325b1821fe268157270b9fa0558402d322bc0",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://uzexam.uz/llms.txt",
+  "title": "",
+  "topic_file": "our-sites-audit-weekly.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3563f92fbedbe8659c9a24475a8cf338c11929dbc4ec7c733bea027e224ddd3a",
+  "read_depth": "full",
+  "kind": "index",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://edustats.uz/robots.txt",
+  "title": "",
+  "topic_file": "our-sites-audit-weekly.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "40b35f3a767a11856400c00eb891fe997d8191ea94dc761e0a1e8e8ae2daa783",
+  "read_depth": "full",
+  "note": "3 035 lines (parametrized Allow/Disallow pairs); AI block at the end",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://edustats.uz/llms.txt",
+  "title": "",
+  "topic_file": "our-sites-audit-weekly.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "5c8094774b20aba213272c1616f90b098630d528c3c420e984401d0445d8c995",
+  "read_depth": "full",
+  "kind": "index",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://jaysonkhan.com/robots.txt",
+  "title": "",
+  "topic_file": "our-sites-audit-weekly.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b4cd14b105e1dc90b7fb2b3d60fbbdce7a398132ae2a649049e79c4b8c3d7b33",
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://jaysonkhan.com/llms.txt",
+  "title": "",
+  "topic_file": "our-sites-audit-weekly.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9028199255018b5bda6f5f66ce3b6a70fd5f6a550cfd3fff094fb68e435ad911",
+  "read_depth": "full",
+  "kind": "index",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+  "title": "Searching the web with ChatGPT | OpenAI Help Center",
+  "topic_file": "openai-chatgpt.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a2e0adbf9233c7b3a0017f4725490d30da08adf37b33b948d28b25e8bd09d818",
+  "read_depth": "chrome",
+  "note": "read in Chrome (Cloudflare JS challenge for plain fetch); hash = saved konspekt text",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+  "title": "Which Crawlers Does Bing Use? - Bing Webmaster Tools",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "20b16905ddd646dcb66d79336a17ebbb7e829b4017698dea2b8317df6d4c8f60",
+  "read_depth": "chrome",
+  "note": "JS-rendered help page read in Chrome; hash = saved text",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c",
+  "title": "AI Performance - Bing Webmaster Tools",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c1bfc901b3129e843820506b3c6b5db56669a61059c75944efbc605b8c29d6c2",
+  "read_depth": "chrome",
+  "note": "JS-rendered help page read in Chrome; hash = saved konspekt text",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/how-to-permanently-remove-a-url-or-page-from-bing-or-copilot-37c07477",
+  "title": "How To Permanently Remove a URL or Page from Bing or Copilot - Bing Webmaster Tools",
+  "topic_file": "microsoft-bing-copilot.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "7d3eb5b51c2a6f0532a9805035803f3e568b8a3f846093a085f0b85f8fc39ab0",
+  "read_depth": "chrome",
+  "note": "JS-rendered help page read in Chrome; hash = saved konspekt text",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ },
+ {
+  "url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
+  "title": "Publishers and developers FAQ (redirects to \"ChatGPT Atlas retirement\" on 2026-11-08)",
+  "topic_file": "openai-chatgpt.md",
+  "fetched_at": "2026-11-08",
+  "sha256": null,
+  "read_depth": "redirect",
+  "note": "utm_source=chatgpt.com statement only visible in search snippet; article no longer served",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+  "title": "Gen-AI controls",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "713eb62cb5a2ccfb569f24b4487e277ebf40e959478093016b01a1df52968ec2",
+  "read_depth": "partial",
+  "kind": "official",
+  "hash_of": "text"
+ },
+ {
+  "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+  "title": "Attribution and factuality",
+  "topic_file": "google-crawlers-controls.md",
+  "fetched_at": "2026-11-30",
+  "sha256": "d6d0d4b7994215bdc31c212ad8893fe7bcdb15a91990e5d34c11067b362680ed",
+  "read_depth": "partial",
+  "kind": "official",
+  "hash_of": "text"
+ }
+]

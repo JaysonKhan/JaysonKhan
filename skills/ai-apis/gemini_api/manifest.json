@@ -1,0 +1,2098 @@
+[
+ {
+  "url": "https://aistudio.google.com/api-reference",
+  "source_url": "https://aistudio.google.com/api-reference.md",
+  "title": "Gemini API reference",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a434927096f4c091448c9dfd21d6019a35ea3c91e925a804d218e06a4118cccf"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/agents",
+  "source_url": "https://aistudio.google.com/api-reference/agents.md",
+  "title": "Gemini Agents API",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7d2f4e0edbc0d307f279e3dbf08d16420c6372db7612f81aa71295bc5b7b7ed5"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/all-methods",
+  "source_url": "https://aistudio.google.com/api-reference/all-methods.md",
+  "title": "All methods",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bbe0018f9db6eec3ab247f9ea860a5500749fde268e6c7f8c25d6b9f973d65eb"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/api-versions",
+  "source_url": "https://aistudio.google.com/api-reference/api-versions.md",
+  "title": "API versions explained",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a640ee70cf6d11f141c6d14837810a1e7210036f4e66619afd2cbc65785c7774"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/batch-api",
+  "source_url": "https://aistudio.google.com/api-reference/batch-api.md",
+  "title": "Batch API",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d3e18af088ed302123da4f173e904bd8430535cad5b4c2e988aef6ae15c3d588"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/caching",
+  "source_url": "https://aistudio.google.com/api-reference/caching.md",
+  "title": "Caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "baae2bdd09bd03fc6d9e9aa0a8ca0104766f58d7c0be75263d6697aa97e9ec53"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/credentials",
+  "source_url": "https://aistudio.google.com/api-reference/credentials.md",
+  "title": "Gemini Credentials API",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a74e7ed51606eb272b30d385ea7266d30207139ce423f24b6b8d446e79b3abe5"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/decisions",
+  "source_url": "https://aistudio.google.com/api-reference/decisions.md",
+  "title": "Gemini Decisions API",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0d4bbd0532dd4cc789fa6794c22cce3ffe137c72ee67899f7412d719485f14fe"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/embeddings",
+  "source_url": "https://aistudio.google.com/api-reference/embeddings.md",
+  "title": "Embeddings",
+  "topic_file": "embeddings.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8b48e5fad441eb7c373f5973df2ce6d39c8696cb114797b21feaf1e79a8e1ed3"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/environments",
+  "source_url": "https://aistudio.google.com/api-reference/environments.md",
+  "title": "Gemini Environments API",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1850f1adf7b8b206750c94c2920095606067aa7b0ec096560b6ab375b648ba21"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/file-search/documents",
+  "source_url": "https://aistudio.google.com/api-reference/file-search/documents.md",
+  "title": "Documents",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fc0c3c28bd35ae22588639413bd3f9c2923c998cace33165a58969ee9b19b0a8"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/file-search/file-search-stores",
+  "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores.md",
+  "title": "File Search Stores",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8e03ad2c2fda0e6143dc382d421a3010127465120562c4195f90267135b7b06d"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/files",
+  "source_url": "https://aistudio.google.com/api-reference/files.md",
+  "title": "Using files",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "12938e9fdaf383ea55656d56c7fe202c8870c6cd8036686d41144482a55f235d"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/generate-content",
+  "source_url": "https://aistudio.google.com/api-reference/generate-content.md",
+  "title": "Generating content",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "21c544794d3b8e0f8938f17755346b2e0359fb4f61341330d2ad5d6f8afc552f"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/interactions-api",
+  "source_url": "https://aistudio.google.com/api-reference/interactions-api.md",
+  "title": "Gemini Interactions API",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "779f8137f394ca85d9c958b4bcbb915b88b90f4b3aedad1e1439b0b72d2115b3"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/interactions-api?api-version=v1",
+  "source_url": "https://aistudio.google.com/api-reference/interactions-api.md?api-version=v1",
+  "title": "Gemini Interactions API",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "918543460fd3d19449c9a6f635ab426eb4808590d4ac3021fc75ba46ca9b841d"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/live",
+  "source_url": "https://aistudio.google.com/api-reference/live.md",
+  "title": "Live API - WebSockets API reference",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7abbca6d2e88cda514ab7d9bbf8bcbe7d7d47c36471b8461d610c03f0ef3f6ce"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/live-music",
+  "source_url": "https://aistudio.google.com/api-reference/live-music.md",
+  "title": "Live Music API - WebSockets API reference",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "21fa98c24bd62a0a8a612aa502f0d17e1d67fa309f296617b68b5fc34e1f210f"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/models",
+  "source_url": "https://aistudio.google.com/api-reference/models.md",
+  "title": "Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5b73d2f248d6277f4878c3f1de9911075626131da7f330bf326af7126b92f604"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/tokens",
+  "source_url": "https://aistudio.google.com/api-reference/tokens.md",
+  "title": "Counting tokens",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b01818e9334a530d5aead4634526c146ce4b7eeea867da57fef76f84a484436d"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/triggers",
+  "source_url": "https://aistudio.google.com/api-reference/triggers.md",
+  "title": "Gemini Triggers API",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4d79aeb684f207e713964a6232af2d9c88f107ebfea3586c1e1e7f6c39c8bd68"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/voices",
+  "source_url": "https://aistudio.google.com/api-reference/voices.md",
+  "title": "Gemini Voices API",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a10dfe3cc10979289eb7661dc9c49934331df73b60c7f0c09d6287b8566c9194"
+ },
+ {
+  "url": "https://aistudio.google.com/api-reference/webhooks",
+  "source_url": "https://aistudio.google.com/api-reference/webhooks.md",
+  "title": "Gemini Webhooks API",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e17c3e1fced10a961612b567f5891852534a7d64808ab5ff3b29406a6911a30a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs",
+  "source_url": "https://aistudio.google.com/docs.md",
+  "title": "Gemini API",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "118afaad9f512aeacae1aa97f673a7c89424fe016a2ce2639a917f886c7a78ce"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/agent-credentials",
+  "source_url": "https://aistudio.google.com/docs/agent-credentials.md",
+  "title": "Credentials in managed agents",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ea3dfffed9123d30a0704136b1d8dabe1cf0c33771e312c20e0b04e37deb8cbd"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/agent-environment",
+  "source_url": "https://aistudio.google.com/docs/agent-environment.md",
+  "title": "Environments in managed agents",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bcda9bb5714bfa9d76ce042b9791c0218fcb0db190ed2117f5cabe24118c6fe1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/agent-hooks",
+  "source_url": "https://aistudio.google.com/docs/agent-hooks.md",
+  "title": "Hooks",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1af26025c372e303becb08e555a62e7eb3cb74e6d76c562b37d9815518589e55"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/agents",
+  "source_url": "https://aistudio.google.com/docs/agents.md",
+  "title": "Agents overview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f8a82bdc9061e6239a60bb9af9b1bc9268b8fb6d25fbac4f924b6c59c23b7b37"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/ai-studio-quickstart",
+  "source_url": "https://aistudio.google.com/docs/ai-studio-quickstart.md",
+  "title": "Google AI Studio quickstart",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ad661e709bf49b67b2d95140c4a954536136bcb48767c8db6c6acce9998430ed"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/aistudio-agents",
+  "source_url": "https://aistudio.google.com/docs/aistudio-agents.md",
+  "title": "Agents in AI Studio Playground",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "36a2d2ed62d2683b52df6a2e7050bf1843f4a8b5debc0430a2b7d4648f146734"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/aistudio-android",
+  "source_url": "https://aistudio.google.com/docs/aistudio-android.md",
+  "title": "Build Android Apps in Google AI Studio",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e9d18bad4e2f9d8043e4f077e5fe11265c9624f10cfcc17a15507b68e4f6341d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/aistudio-build-mode",
+  "source_url": "https://aistudio.google.com/docs/aistudio-build-mode.md",
+  "title": "Build apps in Google AI Studio",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4814cf19ac6106e9f8e6b52530c584ca1d800c12af40078dfb824f282d426afc"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/aistudio-custom-domains",
+  "source_url": "https://aistudio.google.com/docs/aistudio-custom-domains.md",
+  "title": "Custom domains in Google AI Studio",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d4cd2ed6c9a8d533559e23a3df24ef966379ee279bec8f5f831625fe106c80e1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/aistudio-deploying",
+  "source_url": "https://aistudio.google.com/docs/aistudio-deploying.md",
+  "title": "Deploying from Google AI Studio",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ae379f1442e1f7934a1a98acb484a04d1ace7afd5ba875cf1e45bf0b90a935e5"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/aistudio-fullstack",
+  "source_url": "https://aistudio.google.com/docs/aistudio-fullstack.md",
+  "title": "Develop Full-Stack Apps in Google AI Studio",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e335bbcf04414c4916c87a7740eb3a0fd58e8ab2b7c22eaffeaacf1158074f5c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/antigravity-agent",
+  "source_url": "https://aistudio.google.com/docs/antigravity-agent.md",
+  "title": "Antigravity agent",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "abaf4b9384fcabd823681693e9fc9717243c88deb9b0681436142b082d8ce7c1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/api-errors",
+  "source_url": "https://aistudio.google.com/docs/api-errors.md",
+  "title": "API errors",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3767652a4f4ba797be493926a0e4268dfbbb23d91e16b1efd0e5eb6b337337d7"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/api-errors?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/api-errors.md?generate-content=true",
+  "title": "API errors",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ddb90aa6cb584e849637c6f5341b4f06850e5dad63996bea632052c6d377e2a6"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/api-key",
+  "source_url": "https://aistudio.google.com/docs/api-key.md",
+  "title": "Using Gemini API keys",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "47b84d2746e8acc1986a7bf0a4230d0d229ae827ab5037a4c0353f7507191043"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/api-key?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/api-key.md?generate-content=true",
+  "title": "Using Gemini API keys",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ad51ae184e35adde199cf0d353e5ecb0ecd481f7778583df7c94208411f5eecd"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/audio",
+  "source_url": "https://aistudio.google.com/docs/audio.md",
+  "title": "Audio understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e0bd7ecd5444bb05358de0820cba0d175d4d5ceee610500897d8552da89a9f94"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/audio?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/audio.md?generate-content=true",
+  "title": "Audio understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9e197a907a6e0758e012fb713ba05e2b2aa9b5e04d285c17d546793cfb95437a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/available-regions",
+  "source_url": "https://aistudio.google.com/docs/available-regions.md",
+  "title": "Available regions for Google AI Studio and Gemini API",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c8e0952ba0eccd1121e659838c078b16682d5acf49f34078dd9f514d1a540d93"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/background-execution",
+  "source_url": "https://aistudio.google.com/docs/background-execution.md",
+  "title": "Background execution",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "075ae2026667276ff126b9c4e8874bde8ca56a086ec514e262faaa0beeacf516"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/batch-api",
+  "source_url": "https://aistudio.google.com/docs/batch-api.md",
+  "title": "Batch API",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "eb44b7b33dd07def08e7c6063bc4edbf53681dc394a5386982990dfd2e8db473"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/billing",
+  "source_url": "https://aistudio.google.com/docs/billing.md",
+  "title": "Billing",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0d94c72046f8d518d76fc7e499c5f4ea49c4ba668283243441d6cdf6fe54c9d5"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/caching",
+  "source_url": "https://aistudio.google.com/docs/caching.md",
+  "title": "Context caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "40f002d6ec0a37d17089b2ca0b3f2315952f6a7d678e6e2c1302ebe87baad541"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/caching?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/caching.md?generate-content=true",
+  "title": "Context caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1335bda818b71dd85d7830f941c189782ded460cf1fb1fccf11330ec5bf54bea"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/changelog",
+  "source_url": "https://aistudio.google.com/docs/changelog.md",
+  "title": "Release notes",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f4b9cb0985e3cefbe3323af185683fcbc280e34d7fbabb9904686aac9766c5a2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/cli",
+  "source_url": "https://aistudio.google.com/docs/cli.md",
+  "title": "Gemini API CLI",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2c2210aa875f09c5d012053b1d2a4337ff9e8b23798dfedf5c7f3b44d12ea10b"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/code-execution",
+  "source_url": "https://aistudio.google.com/docs/code-execution.md",
+  "title": "Code execution",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d58c7032003b8dddb20564cc2064f499f2700e745f2553d5f362195b616457aa"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/code-execution?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/code-execution.md?generate-content=true",
+  "title": "Code execution",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a6cf4fc1d2aeb1f517b9b8c44ddf3b6dc8c03ee15f8dcc34cb0d6b15a19e4d88"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/coding-agents",
+  "source_url": "https://aistudio.google.com/docs/coding-agents.md",
+  "title": "Coding agent setup &amp; developer resources",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "de9741bc2feef4322a2e2ca6bc9ca42e3cf1bfd5c2a4c98bc1bd824ba28ba282"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/computer-use",
+  "source_url": "https://aistudio.google.com/docs/computer-use.md",
+  "title": "Computer use",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "382df67e966c1fe57e7c8a561f1dca3d6b37bafcc3b618183e2f0b83ae20d383"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/computer-use?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/computer-use.md?generate-content=true",
+  "title": "Computer use",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b29678187749d3f2e287596adea8e247bc9181d4d86c8ff0282fadab6c734bc1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/crewai-example",
+  "source_url": "https://aistudio.google.com/docs/crewai-example.md",
+  "title": "Customer support analysis with Gemini and CrewAI",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "73d76797dae2d450c75e3930e853ed55f99a4b664cc11ef475dac7699df913a1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/custom-agents",
+  "source_url": "https://aistudio.google.com/docs/custom-agents.md",
+  "title": "Building managed agents",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f812aa189495e7d35646e442b23d2ed10dc5b665864d4b2dc46533ce32f360dd"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/decisions-api",
+  "source_url": "https://aistudio.google.com/docs/decisions-api.md",
+  "title": "Decisions API",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1dcafa4be81f0e928ef72e38577e515b7b3689a50a1fc9b4ab52acf563fabede"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/deep-research",
+  "source_url": "https://aistudio.google.com/docs/deep-research.md",
+  "title": "Gemini Deep Research agent",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b5d13ca5d1a9f33944596f5a97bd840ec02061903673956f7ed1845999058d74"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/deprecations",
+  "source_url": "https://aistudio.google.com/docs/deprecations.md",
+  "title": "Gemini deprecations",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9c0f7c056ead90b267f0abc481c6652f7e094faf594e95f494714cc947931699"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/document-processing",
+  "source_url": "https://aistudio.google.com/docs/document-processing.md",
+  "title": "Document understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "88bcc2f1ce2ece97f4ba2803bea71b0d8ebeb0af2392327c46d6a66216d07d9a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/document-processing?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/document-processing.md?generate-content=true",
+  "title": "Document understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a63d6270c142d00361b9a1ae2db0ad00244b07dc4cd2aed5a01c5049436dd5cd"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/embeddings",
+  "source_url": "https://aistudio.google.com/docs/embeddings.md",
+  "title": "Embeddings",
+  "topic_file": "embeddings.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b9e0c5bcedcecc6c43ffa50b5c0e596465ae2ed9415082061b8015a1352b2158"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/feedback-policies",
+  "source_url": "https://aistudio.google.com/docs/feedback-policies.md",
+  "title": "Feedback",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ccfb91a32cdd0614c72fdf49616a28304f977081cff85a2694b424bed11b448a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/file-input-methods",
+  "source_url": "https://aistudio.google.com/docs/file-input-methods.md",
+  "title": "File input methods",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ebdaaf50e0735a5f2338833c2041dc4eeb8bc0fa7a035689e341b2e306925279"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/file-input-methods?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/file-input-methods.md?generate-content=true",
+  "title": "File input methods",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "35291364572a933ac7d70972fd3ca78047a04ce415b73d09dd392ea3c444d9a2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/file-search",
+  "source_url": "https://aistudio.google.com/docs/file-search.md",
+  "title": "File search",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ef4f3d5a8f3772f529a787208febbee2d261854cf98293431bfffce6af2fcb2f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/file-search?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/file-search.md?generate-content=true",
+  "title": "File search",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "23036bbe0af6e99df656175afc174adf71fe7dca8711bcee32478e054be2fc17"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/files",
+  "source_url": "https://aistudio.google.com/docs/files.md",
+  "title": "Files API",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "06bfd486b5f638960f0d78183bda9db24e1e0bc460ed8973a46562b841d62212"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/files?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/files.md?generate-content=true",
+  "title": "Files API",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "78c970b8eeb65bb539c93cf7843b5f291414b7bda59e17937243b2658007353f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/flex-inference",
+  "source_url": "https://aistudio.google.com/docs/flex-inference.md",
+  "title": "Flex inference",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5906fe14d4fc47eedac111360aa07d2de781a696c70556e045a63f7766c23d18"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/flex-inference?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/flex-inference.md?generate-content=true",
+  "title": "Flex inference",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4a06dc488ba16b4878b47928ee83c79ef1a96de114c419e5762e4ffcad86a3ee"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/function-calling",
+  "source_url": "https://aistudio.google.com/docs/function-calling.md",
+  "title": "Function calling with the Gemini API",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d0d49ea6675d5fd24b46de547b5feea81469af10be0eaf7d22d71d94fad1a80f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/function-calling?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/function-calling.md?generate-content=true",
+  "title": "Function calling with the Gemini API",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "99134eb50bd125f7c998b2d16e4a6a8345f4813757bd3bb7c485d7602303de44"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/gemini-for-research",
+  "source_url": "https://aistudio.google.com/docs/gemini-for-research.md",
+  "title": "Accelerate discovery with Gemini for Research",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4771644fa618c87e34c9ce05d1d285bfdb81a392f084f0442721934f3fc44339"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/get-started",
+  "source_url": "https://aistudio.google.com/docs/get-started.md",
+  "title": "Getting started",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1b8852c6063fca790a66881fce13b9da3ba5837ed9031cde09e1a04da422085a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/get-started?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/get-started.md?generate-content=true",
+  "title": "Getting started",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "869babdec3958f82a07dceb92c11185c26b4e616b3d4f15f9264ab958c86a938"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/google-ai-plans",
+  "source_url": "https://aistudio.google.com/docs/google-ai-plans.md",
+  "title": "Google AI plans",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b86e8be1f2af41220cfecb8b32682a23a950bf2ae464d0f4e0e123d2d27b76d6"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/google-search",
+  "source_url": "https://aistudio.google.com/docs/google-search.md",
+  "title": "Grounding with Google Search",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3a95e026bd8bbb8a1b881f0807fd411309d80b5e286b68cbf3f73f63c8a97859"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/google-search?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/google-search.md?generate-content=true",
+  "title": "Grounding with Google Search",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ef913082f6811e3cb707911ffb13607fe72037c0fcb2183caf3ff1b57a6dee1f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/image-generation",
+  "source_url": "https://aistudio.google.com/docs/image-generation.md",
+  "title": "Nano Banana image generation",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "67975b6901d78df9960ad464f05f21ca30743c0c8428d2f99265418d17deec5e"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/image-generation?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/image-generation.md?generate-content=true",
+  "title": "Nano Banana image generation",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7ba4f4631c68e778414d73fb5e4d6819dc07c4a946cd1739c127ce518178fe21"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/image-understanding",
+  "source_url": "https://aistudio.google.com/docs/image-understanding.md",
+  "title": "Image understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ecd0087046be3b1651aac25b3d337dc1f5fedd33e34315f6d0e6d3f8a25cba54"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/image-understanding?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/image-understanding.md?generate-content=true",
+  "title": "Image understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "def3fed95eba2382ec3b31c58c969bf804d02eb0f459872218f010c3ed826bfb"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/imagen",
+  "source_url": "https://aistudio.google.com/docs/imagen.md",
+  "title": "Generate images using Imagen",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7943ffc20bed218db16a59eb388d86b87c44f58a8da0a32f0954818c49e655a2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/interactions-breaking-changes-may-2026",
+  "source_url": "https://aistudio.google.com/docs/interactions-breaking-changes-may-2026.md",
+  "title": "Interactions API: Breaking changes migration guide (May 2026)",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d0acc57acaf8a873cb9b88ac4af2c218b415dafad0fb527b8e5746396e79f71c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/interactions-overview",
+  "source_url": "https://aistudio.google.com/docs/interactions-overview.md",
+  "title": "Interactions API",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3e25670ab7984230605831abd43a3f132b597e4920a77a425b7f711ccf3c1959"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/langgraph-example",
+  "source_url": "https://aistudio.google.com/docs/langgraph-example.md",
+  "title": "ReAct agent from scratch with Gemini and LangGraph",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9aa72465021364c8b0ee2769ac3b316092a41de278c4341625e611bd43ece65d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/latest-model",
+  "source_url": "https://aistudio.google.com/docs/latest-model.md",
+  "title": "Gemini 3 developer guide",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f95ad0723cbd3c0b054e03e6bbb13d56fc3518e84bd73cf60f4451e01af05c18"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/latest-model?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/latest-model.md?generate-content=true",
+  "title": "What&#39;s new in Gemini 4 Argon",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5e348a0e762905213891b966e406c3f69733e21a5e40ae24dc7b2a64c541e56d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/learnlm",
+  "source_url": "https://aistudio.google.com/docs/learnlm.md",
+  "title": "LearnLM",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a76bb180dd561f74cdee051f04e79919eb70b3ff40ae5559a3a4d1e185cf8315"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/libraries",
+  "source_url": "https://aistudio.google.com/docs/libraries.md",
+  "title": "Gemini API libraries",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6a0e19d0ba3972a89657d2a83f98c186ba8cff1b0e749105838b61133fa39982"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api",
+  "source_url": "https://aistudio.google.com/docs/live-api.md",
+  "title": "Gemini Live API overview",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "54b1a8ddf1b6ef8c4ad352e5c3c3888bcec4938c6be123edc95d990647e4caab"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/best-practices",
+  "source_url": "https://aistudio.google.com/docs/live-api/best-practices.md",
+  "title": "Live API best practices",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "96461e7062219e83e47df4d1a81121a7e0240e5ce1f705fe77a87d23eb2744ca"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/capabilities",
+  "source_url": "https://aistudio.google.com/docs/live-api/capabilities.md",
+  "title": "Live API capabilities guide",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5ac83c6195cb4aad1211f7006f6b19a774225bcdf0b17a78b44d5b571e009541"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens",
+  "source_url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens.md",
+  "title": "Ephemeral tokens",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e7570380e32e1e6b97236ac3e97aad6f0fe2566697ee141b6c995175513c28f4"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/get-started-sdk",
+  "source_url": "https://aistudio.google.com/docs/live-api/get-started-sdk.md",
+  "title": "Get started with Gemini Live API using the Google GenAI SDK",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dd50e33856584014fd60392fd7d95eb17bda0ff2a2c88de7099a9c2533fca076"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/get-started-websocket",
+  "source_url": "https://aistudio.google.com/docs/live-api/get-started-websocket.md",
+  "title": "Get started with Gemini Live API using WebSockets",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "48bb1590642159b0aba3ef5376f830398993a749b2f39ee83a940bb4673d2425"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/live-transcribe",
+  "source_url": "https://aistudio.google.com/docs/live-api/live-transcribe.md",
+  "title": "Live transcription with Gemini Live API",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dc7cfbaa66d94f972edd2cd3f2dd332e5ec5ae1fcb120b59e3681ed3aa97c6ab"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/live-translate",
+  "source_url": "https://aistudio.google.com/docs/live-api/live-translate.md",
+  "title": "Live translation with Gemini Live API",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "afcbd863a9e66c065b738d4d9b362d72e3f607f018a0b03d3f81a866cea681f1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/session-management",
+  "source_url": "https://aistudio.google.com/docs/live-api/session-management.md",
+  "title": "Session management with Live API",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "67d3e446e7a8cb25441e208fb41b871a8f94ffe5bad3c62378d72acc66bd7843"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/thinking",
+  "source_url": "https://aistudio.google.com/docs/live-api/thinking.md",
+  "title": "Thinking in the Live API",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "206f63696654932a9f129766329fe4208116e37d856098256427a9709eccd8f4"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/live-api/tools",
+  "source_url": "https://aistudio.google.com/docs/live-api/tools.md",
+  "title": "Tool use with Live API",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cb34a27de26b0fdd4289db4bc7de9714672b9fb010fe488bf2c9757534e6b6bc"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/llama-index",
+  "source_url": "https://aistudio.google.com/docs/llama-index.md",
+  "title": "Research agent with Gemini and LlamaIndex",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "48113e37c79b8a43e7c2829ca8b664ee579b77a5215eefee493da1b459f50af3"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/logs-datasets",
+  "source_url": "https://aistudio.google.com/docs/logs-datasets.md",
+  "title": "Logs and datasets",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4c8badd9e9e12b75ec660bf30e4015f2882d0874d53f81cbbed70195ce9f0970"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/logs-policy",
+  "source_url": "https://aistudio.google.com/docs/logs-policy.md",
+  "title": "Data logging and sharing",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "13426687bd9630dc3a781c51ccc3a7aff57d6cdc31c9c27fa895a74fee1dcb4e"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/long-context",
+  "source_url": "https://aistudio.google.com/docs/long-context.md",
+  "title": "Long context",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "68ea1a8c6b78b0a8ecaefa1dfc2ac1fed1e4cc4427a7f6ea177dfda7891a2d21"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/long-decode",
+  "source_url": "https://aistudio.google.com/docs/long-decode.md",
+  "title": "Long decode",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "33fb2b1ed6977485cde9eec87a3ba11beb1d6a2ebbaf97d2655208b8e065e042"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/long-decode?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
+  "title": "Long decode",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "81559fb278bc45ac0573df91234f24e782192f7848615c747da016d8da5bfe91"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/lyria-prompt-guide",
+  "source_url": "https://aistudio.google.com/docs/lyria-prompt-guide.md",
+  "title": "Lyria prompt guide",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "79bfcf7eff88f3c775ae35b6c77cd671e462a763620a6a6a9983ec7e4770e1cf"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/managed-agents-quickstart",
+  "source_url": "https://aistudio.google.com/docs/managed-agents-quickstart.md",
+  "title": "Managed agents quickstart",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "594a0bb6b701908595bebee862aeea9905a7d95afb83a93eaaea642bf7eb8984"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/maps-grounding",
+  "source_url": "https://aistudio.google.com/docs/maps-grounding.md",
+  "title": "Grounding with Google Maps",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8e868a22587a1356f2543816d670107d7878a55ce9893b86ffa36c9408d8d43a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/maps-grounding?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/maps-grounding.md?generate-content=true",
+  "title": "Grounding with Google Maps",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c46bfc329a900769199eee996058a6a71a12c844ef11184010a246c7ab4d7afe"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/media-resolution",
+  "source_url": "https://aistudio.google.com/docs/media-resolution.md",
+  "title": "Media resolution",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0c8d7950ea7c0ced8b7f6a77926442971dea9beab063611d2c6fe65024f30200"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/media-resolution?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/media-resolution.md?generate-content=true",
+  "title": "Media resolution",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "730504b8f42944a0f85afa34b8fd6d998fbaf3477cb9a44c1aae4d722249db4f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/migrate",
+  "source_url": "https://aistudio.google.com/docs/migrate.md",
+  "title": "Migrate to the Google GenAI SDK",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3cecf45df7186429a7a6144fe699d21eb75b5b5f94099b0410020415404fe969"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/migrate-to-cloud",
+  "source_url": "https://aistudio.google.com/docs/migrate-to-cloud.md",
+  "title": "Gemini Developer API vs. Gemini platform",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "50aa4eeb52f4e49f3d417febbd28b5e02f64fcec82a009b32aacef08131ef62e"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/migrate-to-interactions",
+  "source_url": "https://aistudio.google.com/docs/migrate-to-interactions.md",
+  "title": "Migrating to the Interactions API",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "01acbc289bd5f3cf5746b71af8e52f4614a4a632c0ff3d9cda6488f75d56acad"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/model-tuning",
+  "source_url": "https://aistudio.google.com/docs/model-tuning.md",
+  "title": "Fine-tuning with the Gemini API",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ff0b2cef9ef0880dedb30e30bfc780179ef0a44caff5cbe38b4b97fe74ea57eb"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models",
+  "source_url": "https://aistudio.google.com/docs/models.md",
+  "title": "Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c13612738b5d8330e5f7df233e6f4496fcd555d2ff466de219226a34936cbfb1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/antigravity-preview-05-2026",
+  "source_url": "https://aistudio.google.com/docs/models/antigravity-preview-05-2026.md",
+  "title": "Antigravity preview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0691906d76d6166af9d316f58913865b79ab967cff063fdc22a20d55ec041127"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/antigravity-preview-09-2026",
+  "source_url": "https://aistudio.google.com/docs/models/antigravity-preview-09-2026.md",
+  "title": "Antigravity preview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "62f4dcb42010828cd20570f838f00a1c166c09a525784b987fdb8508f1c900ac"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/deep-research-max-preview-04-2026",
+  "source_url": "https://aistudio.google.com/docs/models/deep-research-max-preview-04-2026.md",
+  "title": "Deep Research Max preview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fdaa84deb61e3483c0783eba947b82dd33f82192039241b39a2f7213c2d718ae"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/deep-research-preview-04-2026",
+  "source_url": "https://aistudio.google.com/docs/models/deep-research-preview-04-2026.md",
+  "title": "Deep Research preview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "378b4f3843f4034fcd949f57a441e3848d1fa1a410b118e35bce9dbb34da2d52"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/deep-research-pro-preview-12-2025",
+  "source_url": "https://aistudio.google.com/docs/models/deep-research-pro-preview-12-2025.md",
+  "title": "Deep Research Pro preview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "931451c67f71d8dd218adf371b6c9534988d9737e2d5adad188ab9d9efd2409e"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.0-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.0-flash.md",
+  "title": "Gemini 2.0 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8974fc1509dc33c227e8b8d6555811582d95f0dad5e3d84edd9706bbdc0bfa7f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.0-flash-lite",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.0-flash-lite.md",
+  "title": "Gemini 2.0 Flash-Lite",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0b9626f46f5165ca7487a8cf0887526c1d6d93d529b4797618db398cbecce524"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-computer-use-preview-10-2025",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-computer-use-preview-10-2025.md",
+  "title": "Gemini 2.5 computer use model",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "510bad2eb364a3eaa9a4b0dbfb30958ffcc4cc547e74cf408c1213932fd59855"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash.md",
+  "title": "Gemini 2.5 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ebbac7c911885a35d6613da1d40ca8cb75864d6a7056fecb69b7f82251239eda"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-image",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-image.md",
+  "title": "Gemini 2.5 Flash image (Nano Banana)",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "74de80421698230f01f2401bb7bd292a4866722ea437b8cf9d89abc2289c0725"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite.md",
+  "title": "Gemini 2.5 Flash-Lite",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "685ff40fe6654c6f371c3fa10b5417f3e19245e1571d9a931429afe98ba1bc5c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite-preview-09-2025",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite-preview-09-2025.md",
+  "title": "Gemini 2.5 Flash-Lite preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "177ba81cbc74a7b372ab2afdaa086f2b5be5f9a2c3c80029e8e72edc34c9d7f9"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-native-audio-preview-12-2025",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md",
+  "title": "Gemini 2.5 Flash Live Preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d38866275f292935284416edcc2295318ba387bcd14e23d6acd43fe9cff8ec58"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-09-2025",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-09-2025.md",
+  "title": "Gemini 2.5 Flash Preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5683166cad278154804a1b26521bf5e5f7b2f8c9679f8f1e9240a37f1cf1a0f3"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts.md",
+  "title": "Gemini 2.5 Flash text-to-speech",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7df7663b66772bb3f2cb52e3c7b2f695f96cef67dc4440223a23f0fbbbe8afd9"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-pro",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro.md",
+  "title": "Gemini 2.5 Pro",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "85527f2946aff70a5f81da35afa67cbff6bfd14bdacae9986e20a2c2cdbaae13"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-2.5-pro-preview-tts",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro-preview-tts.md",
+  "title": "Gemini 2.5 Pro Text-to-Speech",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5e53b08f65921be9286430f282b31296e707c834f6fee853ad62ef338bf1a1f1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3-flash-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3-flash-preview.md",
+  "title": "Gemini 3 Flash preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2328e992de70001d17c83d148c2ed906b60b8ab87f8af16c5fde6a71e148a442"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3-pro-image",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3-pro-image.md",
+  "title": "Gemini 3 Pro image",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2e58b8f6bc74fe50098cbf89600f5f9b78aea7054e172707d3942a36a5fa8099"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3-pro-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3-pro-preview.md",
+  "title": "Gemini 3 Pro Preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "58d61d0989627d65cc090fa115e335317038852d051ac4887f2c00f9d7c0d3cb"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-image",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-image.md",
+  "title": "Gemini 3.1 Flash image",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c76b273b6ac9f82764b65a2e72affe3309b01a99b6e73f3ca15acf7c1a395726"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+  "title": "Gemini 3.1 Flash-Lite",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "00af860e4bd2e0846632fb4066e6be53bcef99d2bfafa589f4bbfc27b860f74c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image.md",
+  "title": "Gemini 3.1 Flash Lite image",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9bd7efd30d7f8de43efd35535d4157f3ed3f44cfc52dbfa5da70de262e281e08"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-preview.md",
+  "title": "Gemini 3.1 Flash-Lite preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "10c5f48aa2ec5cb2f71a3e86960b0f1e1cf80bbf9eebf8b47b94d2777cbfee13"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-live-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-live-preview.md",
+  "title": "Gemini 3.1 Flash live preview",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ecc59a9657ed8532fbc9a13ec29c93554aee27802622226aec4e398acacef5f2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-tts-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-tts-preview.md",
+  "title": "Gemini 3.1 Flash TTS (text-to-speech) preview",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cb6c1c52f97ad7c0b707e7ae7ce1619f35b24cb0748445df61f965c1f7dfcbbe"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
+  "title": "Gemini 3.1 Pro preview",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b1a48c6c0e421d3699829eca13850f8c24841e3fd63d5dfd05624e57725bdf6b"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash.md",
+  "title": "Gemini 3.5 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "01926e8ea786bbc5b5857c0538ebfdf511ab94666355dfc1eba488cf903bd5d1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md",
+  "title": "gemini-api/docs/models/gemini-3.5-flash-lite",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3e1d93265689c3de5e8d3c09a5bedc6e148180a0bf59ea94e8c3b52add4093c9"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.5-live-translate-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-live-translate-preview.md",
+  "title": "Gemini 3.5 Live translate",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0640f4763434629dd87cc9e785fa6d9ec06d8f0f5ce7ed71dc8bbfd102be59d3"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md",
+  "title": "Gemini 3.5 Transcribe",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2d6b3c450b5a4332d632d0e25e7eccad87e64e578018c3bef4ddc1e44fa56ea8"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.6-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.6-flash.md",
+  "title": "gemini-api/docs/models/gemini-3.6-flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2705ac744037c29c8d53e981d9b280179c7f9f72699517cbb649ffc81c1df013"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.7-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.7-flash.md",
+  "title": "Gemini 3.7 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "580c6577e018c4ecce13b77f2060d9ac229def01999e98e5f9329358c9a6c73d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash.md",
+  "title": "Gemini 3.8 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fa752d3c6321c82333ccb7e2211dce0475e52cfe72983142e4a5f9018f3fdc01"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md",
+  "title": "Gemini 3.8 Flash-Lite TTS",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "06110e7a44b8a9f4be6d02e965cacf8aa7f9c750d258f24bee37a76d3014338c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-tts",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md",
+  "title": "Gemini 3.8 Flash TTS",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9474f945b54ff78714d28522a52e93a78d19903cc477ac7b8e6e7059f2e5ae58"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.8-live",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-live.md",
+  "title": "Gemini 3.8 Live",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b4072fd8b1545e56130f28060d56c40ab98b11cf8e6a0d8dffbd0e3ae6f13d6d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md",
+  "title": "Gemini 3.8 Live Extended Thinking",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cd8431c00e6891f2ab6d295aa1c5ff59c5a3384943be3fd30fa5094e8318d074"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-4-argon",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-4-argon.md",
+  "title": "Gemini 4 Argon",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0cc58f26735c661847449fa8ca1d4bdc55db76d017ba9c01e7cd7716eabd0db0"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-4-carbon.md",
+  "title": "Gemini 4 Carbon",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6128933ff42f9c9c44dc1b762201f02695fe0b354c1e14d2df198fcb9eed14d0"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen.md",
+  "title": "Gemini 4 Hydrogen",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "002c19db4935bd76b98520133841a63df4696c7cfa8052a9001a3762a9e9b763"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-decision-1",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-decision-1.md",
+  "title": "Gemini Decision 1",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "194f8a01fbe6ce5a0cf35825a28e90a551a65a8ee3b808e239d6bcb0ea6571b7"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-embedding-001",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-001.md",
+  "title": "Gemini Embedding model",
+  "topic_file": "embeddings.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d527492e3634782f23b5a596a4f3302e0ad61bb6d5b7ee27683f0acedde9f9b7"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-embedding-2",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-2.md",
+  "title": "Gemini Embedding 2 model",
+  "topic_file": "embeddings.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "21a60891e847da06981b7d8f0dea79bd2ffa7629f9ee2f046300a7d679940a1a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-embedding-2-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-2-preview.md",
+  "title": "Gemini Embedding 2 Preview model",
+  "topic_file": "embeddings.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cde421c4b1cf25f6e5b4ad900a7d4f2e133d620e2b34f361fcec680eaaea2ddc"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md",
+  "title": "Gemini Nano Banana 2.1",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "52d61cd288bcb97e8802057ce45527b9cb613f30e85495aa7c0cf4ce2176baaa"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-omni-flash",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-omni-flash.md",
+  "title": "Gemini Omni Flash",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a5bd15085c10bfe1581d3a506ba031de7bec53257d47bc17e225fe5493f8e20d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-1.5-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-1.5-preview.md",
+  "title": "Gemini Robotics ER 1.5",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b2a1bc35e808548a0d244d66ee75ad6246719b1029ae1218e2182658a49429f7"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-1.6-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-1.6-preview.md",
+  "title": "Gemini Robotics ER 1.6",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ec6aed1b5b0e21317362f1b06280688c52833365a9f4ac4fbdd998960493058d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-preview.md",
+  "title": "Gemini Robotics ER 2 preview",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ac5331888871fc45fbac3be93f7d948b7c20362c6ebf134d1bed9a67b6bfe2d1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-streaming-preview",
+  "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-streaming-preview.md",
+  "title": "Gemini Robotics ER 2 streaming",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1bb30a45d12550d4ea900c1fba35b161f9cf6e7cf6432bdff8eaab59cf9f9af7"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/imagen",
+  "source_url": "https://aistudio.google.com/docs/models/imagen.md",
+  "title": "Imagen 4",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7fb8551fa37f1fa3013e638681146d1d920e2f7328f50915d62dcdbe39046a0c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/lyria-3-clip-preview",
+  "source_url": "https://aistudio.google.com/docs/models/lyria-3-clip-preview.md",
+  "title": "Lyria 3 Clip Preview",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "69375e39d3d4bf2ba6b0848d1ac45c3c6ed87fa36fb4dc30b07a91a466950d4c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/lyria-3-pro-preview",
+  "source_url": "https://aistudio.google.com/docs/models/lyria-3-pro-preview.md",
+  "title": "Lyria 3 Pro Preview",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3ef817af75655962c893d5f51471bb65f555b20f81d139f9c7a8fc4d324f27d4"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/lyria-3.5",
+  "source_url": "https://aistudio.google.com/docs/models/lyria-3.5.md",
+  "title": "Lyria 3.5 Pro preview",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9eba5ab1c71953053ee6479c4dd643a36b95d047eb904728afee063385d0024d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/lyria-realtime-exp",
+  "source_url": "https://aistudio.google.com/docs/models/lyria-realtime-exp.md",
+  "title": "Lyria RealTime experimental",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c3d899a6144a0ad6150fee2a672324fb20b5f7233c4411f7549635ce804de8a3"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/veo-2.0-generate-001",
+  "source_url": "https://aistudio.google.com/docs/models/veo-2.0-generate-001.md",
+  "title": "Veo 2.0",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fdc93c5c9756c2d5ab9c3047276b936d7bcc1154eb54d111ee94ca96fa297186"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/veo-3.1-generate-preview",
+  "source_url": "https://aistudio.google.com/docs/models/veo-3.1-generate-preview.md",
+  "title": "Veo 3.1",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6e6011bebe9d75e7604c217de2b5869df1413cff0cc2c81282781d79f2b0238c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/models/veo-3.1-lite-generate-preview",
+  "source_url": "https://aistudio.google.com/docs/models/veo-3.1-lite-generate-preview.md",
+  "title": "Veo 3.1 Lite preview",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d0e1b314e9c0adb276244d044701a37553c43a78774d075d29aaf454a91ec855"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/music-generation",
+  "source_url": "https://aistudio.google.com/docs/music-generation.md",
+  "title": "Generate music with Lyria 3.5",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b738bbb13d6f2982264dbce259ab47396867a4cd48cf6dd5d8b9a812c0838a10"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/music-generation?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/music-generation.md?generate-content=true",
+  "title": "Generate music with Lyria 3.5",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "84b6dfbf9546fcfb64d7e2d46d8a612741a850e2f32ab78d7fbf8792e122bcbf"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/oauth",
+  "source_url": "https://aistudio.google.com/docs/oauth.md",
+  "title": "Authentication with OAuth quickstart",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a5f67a2c6ccc661f80320a068fbe33a7881c6ba352e1ad812e6d1535dda57a1c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/omni",
+  "source_url": "https://aistudio.google.com/docs/omni.md",
+  "title": "Generate and edit videos with Gemini Omni Flash",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "791f93378aab10514751bda6688eb1c05395ad809cba0b62cda1c98d87bb7ec1"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/openai",
+  "source_url": "https://aistudio.google.com/docs/openai.md",
+  "title": "OpenAI compatibility",
+  "topic_file": "openai-compat.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7b92b6581da5a87dc9491288e53db9e7a15db8b337e315920a780e902127e6b6"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/optimization",
+  "source_url": "https://aistudio.google.com/docs/optimization.md",
+  "title": "Gemini API optimization and inference",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c7de6e962d9c52abdcad1f517655967eb87c5bd42909f531f774c897d3e710ab"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/partner-integration",
+  "source_url": "https://aistudio.google.com/docs/partner-integration.md",
+  "title": "Partner and library integrations",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "56ee79d93936d1e176b39dce5af0457786b45d629f54f31528ba6f7341cd1383"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/pricing",
+  "source_url": "https://aistudio.google.com/docs/pricing.md",
+  "title": "Gemini Developer API pricing",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "702a838ff6cf7b45e5bd6d69874fbb271821fd04e01111e6fd209c100b9bf397"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/priority-inference",
+  "source_url": "https://aistudio.google.com/docs/priority-inference.md",
+  "title": "Priority inference",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "670b3222120ce504894fecd06d8b09a1a7271f99a5253345467542fcbe256080"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/priority-inference?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/priority-inference.md?generate-content=true",
+  "title": "Priority inference",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e80875887835dffe674477fb29f6a622fb14abf7374e9c563b0b071a33a88bc9"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/prompting-strategies",
+  "source_url": "https://aistudio.google.com/docs/prompting-strategies.md",
+  "title": "Prompt design strategies",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b08e2f89e771fc3b443237feaeb882be6e13e30e3e4732f70ca3b3ae8d75f978"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/rate-limits",
+  "source_url": "https://aistudio.google.com/docs/rate-limits.md",
+  "title": "Rate limits",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "79ba91765f8140a4ed8a9e2034b4189646edff8d6e40bc7b4c71d0542a8d698e"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/realtime-music-generation",
+  "source_url": "https://aistudio.google.com/docs/realtime-music-generation.md",
+  "title": "Real-time music generation using Lyria RealTime",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e75053a3a24ccc63da76f62e7113949f0a83710f7d3283f30c9272df77de895f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-agentic",
+  "source_url": "https://aistudio.google.com/docs/robotics-agentic.md",
+  "title": "Agentic vision",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bf1f13baff80798a0ca3f469a4752681a32fe2fac0a7f64cb311c9a5a661ef35"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-agentic?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/robotics-agentic.md?generate-content=true",
+  "title": "Agentic vision capabilities",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a8ec11238e90c1a1930d553ada1935b2e2fec4bd4acd5f13c0112ac70ec53a71"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-orchestration",
+  "source_url": "https://aistudio.google.com/docs/robotics-orchestration.md",
+  "title": "Task orchestration",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f1423f8189445b7a732d732da0cf36fcd51d25eb6509e3ef719630a9526cafd2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-orchestration?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/robotics-orchestration.md?generate-content=true",
+  "title": "Task orchestration",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7f06becabd7e8a127503a8e3b94472d6398e1b29696353de5ed594d24effdd8d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-overview",
+  "source_url": "https://aistudio.google.com/docs/robotics-overview.md",
+  "title": "Gemini Robotics ER",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e84e5c2068831155e3256d449ce958ca7eb9e67130a86b509e2d069e3850e16d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-overview?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/robotics-overview.md?generate-content=true",
+  "title": "Gemini Robotics ER",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "de68803277fe9af855643c8276f46ed118cf49593c7c0b222140dd89defda78c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-spatial",
+  "source_url": "https://aistudio.google.com/docs/robotics-spatial.md",
+  "title": "Spatial reasoning",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7e4f4356274d03d113365e2a936a70a9f9ef9cb63c36317a3082d7c7906abead"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-spatial?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/robotics-spatial.md?generate-content=true",
+  "title": "Spatial reasoning",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5bb9855fe3cc6c18b7986e9ecba8a60829aadb75d0d0a1217b3e1494c9181c49"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-streaming",
+  "source_url": "https://aistudio.google.com/docs/robotics-streaming.md",
+  "title": "Robotics with streaming",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cb52a7cdb9b87b2da65151c909f2ea9daafcb890a359dba198f7034fa6acb605"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-video-progress",
+  "source_url": "https://aistudio.google.com/docs/robotics-video-progress.md",
+  "title": "Video understanding",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "60cfce3d0b16cf77227561ea8669a84510122b2e14f611527c98a60ab28d6514"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/robotics-video-progress?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/robotics-video-progress.md?generate-content=true",
+  "title": "Video understanding",
+  "topic_file": "agents-and-other.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2d41c62d7b7384d3069b31dd50b0f0c0e076f25fb994d6ae73c669eae37cee25"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/safety-guidance",
+  "source_url": "https://aistudio.google.com/docs/safety-guidance.md",
+  "title": "Safety and factuality guidance",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "69fb06b99193cb5f2fd06b4824c46d86eba88ea138c52cbc2565fd74e4a50791"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/safety-settings",
+  "source_url": "https://aistudio.google.com/docs/safety-settings.md",
+  "title": "Safety settings",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "425cfbd7ac20c33c6d331c3d41f827d781d8a813fd48294743d0b074d52ff590"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/safety-settings?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/safety-settings.md?generate-content=true",
+  "title": "Safety settings",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4551f91899520112e32ad3aeeb0b59f888781a4d3e855f68929a258bc93b05d8"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/speech-generation",
+  "source_url": "https://aistudio.google.com/docs/speech-generation.md",
+  "title": "Text-to-speech generation (TTS)",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e049cdd4d739a14b8a9e7fb7972043f3cddbb4921d06ee737ea1f687df7058e2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/speech-generation?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/speech-generation.md?generate-content=true",
+  "title": "Text-to-speech generation (TTS)",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e135b7144e06161cb14e5597bb647b1cb6bf09f589712307688177a070f34c2f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/streaming",
+  "source_url": "https://aistudio.google.com/docs/streaming.md",
+  "title": "Streaming interactions",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0fa46503edadb86033fd6c6fbb7ca5782ffe7a74e91ea166e669bbd5927c131b"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/structured-output",
+  "source_url": "https://aistudio.google.com/docs/structured-output.md",
+  "title": "Structured outputs",
+  "topic_file": "structured-output.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "558d051626ef1b3bdf1ddec1cc083a08bd628c6ea567d2af83c7d2b5c3f9a891"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/structured-output?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/structured-output.md?generate-content=true",
+  "title": "Structured outputs",
+  "topic_file": "structured-output.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b61a5d72e4c6d40ebb86093090bef0fc010148ff33a0ef0134d1c176571e0e90"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/temporal-example",
+  "source_url": "https://aistudio.google.com/docs/temporal-example.md",
+  "title": "Durable AI agent with Gemini and Temporal",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2219473b0660c311fdf5a195c1fddb67278b589db12106e94f0c8b18c07c8b00"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/text-generation",
+  "source_url": "https://aistudio.google.com/docs/text-generation.md",
+  "title": "Text generation",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6e66c151f733e5b94efedc11050d30dc9897dc0d660b3d1b992927b535a7bcc2"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/text-generation?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/text-generation.md?generate-content=true",
+  "title": "Text generation",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "92f23014ad90124c04b9474cccba152d0bf28b80a0ddc3344f5074fa75934046"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/thinking",
+  "source_url": "https://aistudio.google.com/docs/thinking.md",
+  "title": "Gemini thinking",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "54065fb96aa2f54ad037dc03fdac05aeef2348d5ceab5870648d651730d369e4"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/thinking?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/thinking.md?generate-content=true",
+  "title": "Gemini thinking",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5961d6d34402ee0cbba340c1f0f10034feed812bb4f3b38623327cc9b63bbbee"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/thought-signatures",
+  "source_url": "https://aistudio.google.com/docs/thought-signatures.md",
+  "title": "Thought Signatures",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b792bb67773e7cb290ab60e9ee91ebece5d604fd2844f326e3dc66abddea0886"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/thought-signatures?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/thought-signatures.md?generate-content=true",
+  "title": "Thought signatures",
+  "topic_file": "thinking.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9abf96ca921a73fe598fa00b371c3eee65a87b2ab8e79f5c3c98f3be86bb5426"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/tokens",
+  "source_url": "https://aistudio.google.com/docs/tokens.md",
+  "title": "Understand and count tokens",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c173da03599077bdb97fcb7e5431662673f6560b8912e752b7270a5c89d426c8"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/tokens?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/tokens.md?generate-content=true",
+  "title": "Understand and count tokens",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8f9fa6d2214b14628c4eeb4f7734d1f1d6e86c638f54f97fb1f3f845dc73bbaa"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/tool-combination",
+  "source_url": "https://aistudio.google.com/docs/tool-combination.md",
+  "title": "Combine built-in tools and function calling",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b476a787dbe1387bef013bf10e25c96fbf6db2be5117428205479613d658f601"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/tool-combination?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/tool-combination.md?generate-content=true",
+  "title": "Combine built-in tools and function calling",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "45f04cc6abdb6ec5f04bbde8d5066e00665a29c7514cdada8d2e74c6bc6d202d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/tools",
+  "source_url": "https://aistudio.google.com/docs/tools.md",
+  "title": "Using tools with Gemini API",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "83a3498a0b97c0ea4cd2590ad229ce19112f45f38b086ee9064f38230fc3019f"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/transcribe",
+  "source_url": "https://aistudio.google.com/docs/transcribe.md",
+  "title": "Audio transcription",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3334559dba76d55e640265666805a3a5f1160ee12fa92469f30ddb4e4a6a92c8"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/transcribe?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/transcribe.md?generate-content=true",
+  "title": "Audio transcription",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b18d3eb919197caacef3ab5001626d91f7b3d9c74d559ab4bd8d340825a6a8df"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/troubleshoot-ai-studio",
+  "source_url": "https://aistudio.google.com/docs/troubleshoot-ai-studio.md",
+  "title": "Troubleshoot Google AI Studio",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b5c5289a3ca8be8ac903a91e8c8adf45c39e39216db3fbf3f5ed8f267a846c11"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/troubleshooting",
+  "source_url": "https://aistudio.google.com/docs/troubleshooting.md",
+  "title": "Troubleshooting guide",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "858e8cbe8b256c475caba02e96e7e0f72c9cee0a2af80363d0cf9b8a5d89b65d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/url-context",
+  "source_url": "https://aistudio.google.com/docs/url-context.md",
+  "title": "URL context",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1ce871fcd071052854bfe9befb3c43c4af0fb11f50c82939c4944b799df0aa2d"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/url-context?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/url-context.md?generate-content=true",
+  "title": "URL context",
+  "topic_file": "tools-grounding.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3b9564bbe5366ee73dd1b29388d93985b3362b4d2a763fd19ce247a31a829b29"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/usage-policies",
+  "source_url": "https://aistudio.google.com/docs/usage-policies.md",
+  "title": "Abuse monitoring",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3c238948daed63545747b5b0b5815d7e175c7eeb17c541739021939ff194e1fd"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/veo",
+  "source_url": "https://aistudio.google.com/docs/veo.md",
+  "title": "Generate videos with Veo 3.1 in Gemini API",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "74bef8828846dbcb65bbe91c7b40371624d56d0955ac4bb9d735c6844740123b"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/vercel-ai-sdk-example",
+  "source_url": "https://aistudio.google.com/docs/vercel-ai-sdk-example.md",
+  "title": "Market research agent with Gemini and the AI SDK by Vercel",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "37c0d3069c16461212afce722691a8940cf945953771ef304b4c51d702fd6a52"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/verification",
+  "source_url": "https://aistudio.google.com/docs/verification.md",
+  "title": "Project and account verification",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "45e6b4969037753e0282f63f46469778a3210b9677fa1058f80b84e540a2d89c"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/video",
+  "source_url": "https://aistudio.google.com/docs/video.md",
+  "title": "Video generation in the Gemini API",
+  "topic_file": "image-generation.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8c6922eccd0eab644a32c0f57e9f56c8d93cad31ca95f0e8f9e92dec5a84f803"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/video-understanding",
+  "source_url": "https://aistudio.google.com/docs/video-understanding.md",
+  "title": "Video understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1f7079171ad5b4aeb8c13030685974c14bf7cb0ddd1877408ea3c4557656f4cc"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/video-understanding?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/video-understanding.md?generate-content=true",
+  "title": "Video understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3ac6a407eac98945ed99b15845cc8449e76be9dbcd77adf274cdf2840dda7548"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/voice-design",
+  "source_url": "https://aistudio.google.com/docs/voice-design.md",
+  "title": "Voice design",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5d481c4690267b471aeab8f2808619c843f3ba44f42eb402b9a9e79bb97ea5b9"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/voice-design?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/voice-design.md?generate-content=true",
+  "title": "Voice design",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9f25c62e91494bd3edd1134c8cdb91a9567ac5a6f417556cc7ee4378bc289992"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/voice-remixing",
+  "source_url": "https://aistudio.google.com/docs/voice-remixing.md",
+  "title": "Voice remixing",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "33693e3fbd43837b3d9c64ba0a8aa16ad18c865db60c9594b564fc68d88a24b7"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/voice-remixing?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/voice-remixing.md?generate-content=true",
+  "title": "Voice remixing (generateContent)",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9c628fa6997a36203dc28217677115dcc08f6b8cbbc45edd700066128751c663"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/voice-replication",
+  "source_url": "https://aistudio.google.com/docs/voice-replication.md",
+  "title": "Voice replication",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "882265a4b8aec8a632c5dd3e55d774de7c6082c4ac6e95b78a54509796269cca"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/voice-replication?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/voice-replication.md?generate-content=true",
+  "title": "Voice replication",
+  "topic_file": "audio-live.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "87bb8746da977bff47a921c80e62fff6883f1237ee2d61793f6e3c2f2458043a"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/webhooks",
+  "source_url": "https://aistudio.google.com/docs/webhooks.md",
+  "title": "Webhooks",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "caf742bad62daa2c3436f188bed2b681a4808a06606545ec6c45da76e5323ba0"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/webhooks?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/webhooks.md?generate-content=true",
+  "title": "Webhooks",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "519c6155be610ef9d5b2f0c28420a039d07913e76739db6ed1baf33ae6eef3ca"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.5",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.5.md",
+  "title": "What&#39;s new in Gemini 3.5 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "647d9622e4780e4d7d916eb8ef0571d6817a3433e18c68d93a4de55836124ae6"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.5?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.5.md?generate-content=true",
+  "title": "What&#39;s new in Gemini 3.5 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "657f9247b8daf2d0fe08c5db5a4a99ce287d4fbb1540f6f83e36dac3af16f6ea"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.6",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.6.md",
+  "title": "What&#39;s new in Gemini 3.6 Flash and 3.5 Flash-Lite",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "84783a0d8edf202d5263104bc8477ea04d3c9d4dcdfe9c80be209307580082a8"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.6?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.6.md?generate-content=true",
+  "title": "Gemini 3 developer guide",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ba4a263726d1f0b0130b8c6fe674595d2a090069bad59206eb1f52f90090609b"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.7",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.7.md",
+  "title": "What&#39;s new in Gemini 3.7 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "38e64d9565b08aaf0bfbb21bd468458fc7b54f6bd1a8d6712b6e51ab715d9200"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.7?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.7.md?generate-content=true",
+  "title": "What&#39;s new in Gemini 3.7 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ae75f4356fa0597a7278497b36178518f4a27fc89684918fa1308d821d3f0518"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.8",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.8.md",
+  "title": "What's new in Gemini 3.8 Flash",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dd86b0cee1356bf281551d8b8548e63fb6041955550b3f0aa98d83696a5801b8"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-3.8?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.8.md?generate-content=true",
+  "title": "What's new in Gemini 3.8 Flash (generateContent)",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "90562360a807d741a2a5d275b25beb467a18304e84b354b2027f27a8dc431869"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md",
+  "title": "What's new in Gemini 4 Argon",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0f32faeccaa4474a7e44a94e19d72b757c4af55feb385224bac6e149c41e5b48"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true",
+  "title": "What's new in Gemini 4 Argon (generateContent)",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "84e25593d6d39e4e646b39d7d1c6327aed6708fb6cd684f57ce1a41e2d8a8bbe"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md",
+  "title": "What's new in Gemini 4 Carbon",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3b89be001dc7773d28a81acbe158c12cad46c09d448e5c65bd1efa7dd788dc48"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true",
+  "title": "What's new in Gemini 4 Carbon (generateContent)",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b4107d6d9a2c0736dccdc250cd9478d66b1747404303998876087ee184683a14"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md",
+  "title": "What's new in Gemini 4 Hydrogen",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "eef76490acdfc629c0fea6deace6362b53e56ffddeb3e7f1ffc5e748e2843f33"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true",
+  "title": "What's new in Gemini 4 Hydrogen (generateContent)",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3b7942bd8a36e08fa306e3dcd90c554ac70737b4a9984d437d2d772294aac810"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/workspace",
+  "source_url": "https://aistudio.google.com/docs/workspace.md",
+  "title": "Access Google AI Studio with your Workspace account",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cb397e27049fbdd7c861d5e237ca989c4054fb9e69621e64f4abe3710c4b3fe0"
+ },
+ {
+  "url": "https://aistudio.google.com/docs/zdr",
+  "source_url": "https://aistudio.google.com/docs/zdr.md",
+  "title": "Zero data retention in the Gemini Developer API",
+  "topic_file": "safety-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3417463ac92f2514994eedfcfc2ea9e5ea48bc9bd801af2bf2caacac4aa3d488"
+ },
+ {
+  "url": "https://aistudio.google.com/docs?generate-content=true",
+  "source_url": "https://aistudio.google.com/docs.md?generate-content=true",
+  "title": "Gemini API",
+  "topic_file": "sdks-api-versions.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d4f9e061cc7508f072e040d8d83afac73358c5a13f3b7eb4b266e73ab34d14db"
+ },
+ {
+  "url": "https://aistudio.google.com/llms.txt",
+  "source_url": "https://aistudio.google.com/llms.txt",
+  "title": "Gemini API docs index (llms.txt)",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5e75d3faef8f68d1f1267220087c80efecc4409bae83210f0653ef7ab442dcb0"
+ }
+]

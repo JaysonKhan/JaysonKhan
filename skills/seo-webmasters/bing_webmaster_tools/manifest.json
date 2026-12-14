@@ -1,0 +1,1069 @@
+[
+ {
+  "url": "https://www.bing.com/webmasters/help/home-05a5a164",
+  "title": "Help Center — home / navigation",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "740bdfdc1d7f2c77af887381004ba16c7962d1e000fb029a098c7fb29ff8bac8",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+  "title": "Bing Webmaster Guidelines (2026 rewrite)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6f8f61b57410bb5485571732270c45ab6340d58181e7e04954617f5919d5b5f9",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+  "title": "Which Crawlers Does Bing Use?",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b21d4c8b3fc159637a30b8fd3e8a91b1f7745d3ea6a6133d0c9ab429a8f09155",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/how-to-verify-bingbot-3905dc26",
+  "title": "How to Verify Bingbot",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "674635bb6e3046016affddf688304445fa8c72666e5d9d52413890b8fd310ced",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/url-submission-62f2860b",
+  "title": "URL Submission (quota, URL/Content Submission API)",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "203b30c993842abee917a5c018692d460589697f78d33f63f446eaad6e6c16f2",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official",
+  "snapshot": "snapshots/url-submission-62f2860b.txt",
+  "snapshot_sha256": "52eb4ec3e28f0135b3ecdacfe94e0b1ed066c6cacd0c3a37452b4e8af1299a14"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c",
+  "title": "AI Performance (incl. Intents/Topics/Citation Share/Compare FAQ)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d692f42b882bb0b73ce815f7a53b11cce46b27bfc5b7c513ef0205ab99b1e726",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official",
+  "snapshot": "snapshots/ai-performance-9f8e7d6c.txt",
+  "snapshot_sha256": "ee99c7d3fe56e1a35479a226cfe53a8d489fbbe0198869330136cf1395b6e3bd"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/indexnow-0z209wby",
+  "title": "IndexNow (WMT report, Insights)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f4ca92e188d393c6801c767dbc5357aa772b5aaa5426f382e3b342ff7ce0eb3f",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/search-performance-c680da36",
+  "title": "Search Performance (sources: Web and Chat, News, Images, Videos, KP)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6886b5009e79b32e99db4a67ec244393836345570cb3e2610239fc0f168bbbd2",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/url-inspection-55a30305",
+  "title": "URL Inspection",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "0d021b7d9679efbafab60a91635ecfa459e42154281c571c876a4cda935e8b38",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/site-explorer-c680da37",
+  "title": "Site Explorer",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b550ce838ea8a8d4376aff8d86dab39ae52250aaa782a1e806c203cbe3eba769",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/sitemaps-3b5cf6ed",
+  "title": "Sitemaps",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "092badb5f2b84702a09d74e55e4aa941279c1cf60a44662400fd33bb6bc54cb3",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/backlinks-c3a334e8",
+  "title": "Backlinks (incl. Backlinks to any site / Similar sites)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "48a69eadbd8b22d3d88abed7f751aa6e036f0d0d569ff47466798a78cabbfb35",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/keyword-research-628070b6",
+  "title": "Keyword Research",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "7280cdfedb26d35e1c8176e45e8f2ce4092e27a973831c975b68eb36a2fa2391",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/recommendations-55a30304",
+  "title": "Recommendations in Bing Webmaster Tools",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b7bd24d28782cd90732afc0ecb59021ef320f74f1527421a75443cb953147bb7",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/site-scan-623520c9",
+  "title": "Site Scan",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "2ecc03f3bfca899a8492df6c04c3c98f29429689111a359eebebed3a1074dcdb",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/crawl-control-55a30303",
+  "title": "Crawl Control",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a5cf41ae04689f56d2d09c1f2a49aad697af3a90319926a305794629d92525dd",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/block-urls-264e560b",
+  "title": "Block URLs (temporary, 90 days)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ad4c38072db30312d409ec8a76e8ac67f76b2414f1135033168eeae2eba9e5bc",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/robotstxt-tester-623520ca",
+  "title": "Robots.txt tester (served as robots-txt-tester-623520ca)",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f62caaa62d5b2234b2b17ed0d621a06b9028b758aeb2126eb6cf88cf7c7a9b4d",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/microsoft-clarity-55a30306",
+  "title": "Microsoft Clarity (WMT integration)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "189852d6f55695530ddbe067baea6c79093b03a148765d5b590ccad857fbbb59",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/content-removal-cb6c294d",
+  "title": "How to Remove Content from Bing and Copilot",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "dcd0354aa21b6a2df68baf4f170a36c8243241d52b4f33cce528ac5d9756c75b",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/bing-news-pubhub-support-e85a0280",
+  "title": "Bing News PubHub Support (retirement notice)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a6febddf33e2c89d12de56f79da1218d6e39086e09aec024802d1a3e498f6f40",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/pubhub-publisher-guidelines-32ce5239",
+  "title": "PubHub Publisher Guidelines (retired notice)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "c90805367852c213b5e007baa9c9abab42cbc11413e3388ff4bc9c8101af2af6",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+  "title": "FAQ — New AI Preferences (AI Training / AI Grounding)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4d5eb669332ab1d7415e46d2b79cae27b604c5e751d0e065643ff79419d455de",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/how-to-permanently-remove-a-url-or-page-from-bing-or-copilot-37c07477",
+  "title": "How To Permanently Remove a URL or Page from Bing or Copilot",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ba6a9c5fcddff7b13c37fed601c99712db94f177fc9ad64796541764973eead4",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/help/soap-pox-api-deprecation-s0appox01",
+  "title": "SOAP/POX API Deprecation — migrate to JSON/REST (also at …-retirement-s0appox01)",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "5dae12fd237fe23ce298c13d356d44b2f62e3d3ca6b474a5b9fd5bab11518c70",
+  "hash_of": "body.innerText (Chrome, JS-rendered page)",
+  "read_depth": "full",
+  "kind": "official",
+  "snapshot": "snapshots/soap-pox-api-deprecation-s0appox01.txt",
+  "snapshot_sha256": "52ce049c9164a5b6a765309d8881f380cd73fd716f1449fd739000702002a6a4"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/",
+  "title": "Bing Webmaster Blog (index)",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "237949ab5711a69d855fb61984800e7d2e82a90f2d2f9ef2c32eb28a2720a5fd",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/",
+  "title": "Introducing Topics Portfolio (Beta) in AI Performance (2026-10-13)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "0a5ca3c209fbce37518bf379b9adf8d027cdf8085e44e1ae86c474f26761389e",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
+  "title": "Introducing AI Performance in Bing Webmaster Tools Public Preview (2026-02-10)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "63cc384a3b0c509a1ae1db5caba4f7c2171abeb298e62175e5122fe6b2d80844",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
+  "title": "New AI Visibility Insights: Intents, Topics, Citation Share, Compare (2026-06-16)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "938c79b691ac4b4749008033a29ad65259533026dde202df09d9c41367ddbf31",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+  "title": "Your content, your choice: clearer preferences for training and grounding (2026-10-30)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8f79d485bbc793c54381399480bacdcd2b928a53a5029084434a0b719729c4c3",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/search/June-2026/Announcing-Microsoft-Web-IQ",
+  "title": "Announcing Microsoft Web IQ (2026-06-02)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "841fb54947a8c4523936ab96531e45c9e7a1c3e3f8763055713cb150fe21cc49",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/12/Does-Duplicate-Content-Hurt-SEO-and-AI-Search-Visibility/",
+  "title": "Does Duplicate Content Hurt SEO and AI Search Visibility? (2025-12-19)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "149067c60511ed1c93b3f30b10f95c6be1a9f0cd24d5aad7537839f3297b8950",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/11/How-AI-Search-Is-Changing%E2%80%AFthe%E2%80%AFWay%E2%80%AFConversions%E2%80%AFare-Measured/",
+  "title": "How AI Search Is Changing the Way Conversions are Measured (2025-11-20)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "a6f8522a05ae891474c2b360592061b1cd2618c5c03f2dea005209925741685c",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/10/Bing-Introduces-Support-for-the-data-nosnippet-HTML-Attribute/",
+  "title": "Bing Introduces Support for the data-nosnippet HTML Attribute (2025-10-15)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "49ba4c1a5ebf39be9b46d220082ab61b4d5c6dd308a43da7723ac7e29e26ad87",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/",
+  "title": "Keeping Content Discoverable with Sitemaps in AI Powered Search (2025-07-31)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "71af8b10a3b67adfecf537d77c45f00af0924a65a24c036926585c01b72fe8d8",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/6/Start-Using-Bing-Webmaster-Tools-to-Improve-Your-Site-Visibility/",
+  "title": "Start Using Bing Webmaster Tools to Improve Your Site Visibility (2025-06-17)",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "fbdc4655b1631fa80c7864fceb92ac11f07ab3e829dfdd469abd0327db6e8a57",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/5/IndexNow-Drives-Smarter-and-Faster-Content-Discovery/",
+  "title": "IndexNow Drives Smarter and Faster Content Discovery (2025-05-19)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4963b2060607cb61aa8e1542d43f24b53b63067e51e828979020b50bb3bd5eea",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/5/IndexNow-Enables-Faster-and-More-Reliable-Updates-for-Shopping-and-Ads/",
+  "title": "IndexNow Enables Faster and More Reliable Updates for Shopping and Ads (2025-05-19)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f3761cfecca438d35690686e68703e01cae39e878ca2fff9a5dc56839d098b16",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/4/AI-Revolutionizes-Search-Key-Insights-from-Microsoft-Accelerate/",
+  "title": "AI Revolutionizes Search: Key Insights from Microsoft Accelerate (2025-04-02)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "873ba3a3cee32bc86f753dd2b837af01ad6a538839fa3a3c3ed1876dfb971801",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/3/Copilot-in-Bing-Webmaster-Tools-is-Now-Available-to-All-Users/",
+  "title": "Copilot in Bing Webmaster Tools is Now Available to All Users (2025-03-18)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "806b5d0fe29c8129f618a26560fda9f8d3487e0a54859c9e1a9c2b17c2cb1867",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2025/3/Supercharge-Your-Search-Performance-with-Bing-Webmaster-Tools/",
+  "title": "Supercharge Your Search Performance with Bing Webmaster Tools (2025-03-18)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e2f28da69e4a3ef2cfdbb6fdc30bd9b3c7c6982bf419b7eaa029f809cf0d0ca7",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/12/Look-How-Far-We-ve-Come-IIndexNow-Expands-Adoption-Across-Industries/",
+  "title": "IndexNow Expands Adoption Across Industries (2024-12-12)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "abcd1490f2d1e1ffd8a02d9e8c52d5802980956ee2323857471d4e2adcbfef02",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/10/Bing-Webmaster-Tools-Extends-Search-Performance-Data-to-16-Months/",
+  "title": "Bing Webmaster Tools Extends Search Performance Data to 16 Months (2024-10-16)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "eb9bf6f9261231bdd313bc20e59965fc26e6ce24d87b9edbf52c1d2551ff580b",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/10/Introducing-Recommendations-Bing-Webmaster-Tools-Next-Evolution-in-Analytics-and-SEO/",
+  "title": "Bing Webmaster Tools Introduces Recommendations (2024-10-16)",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "47ae4b3d14b57e7e7d930b9c0a7025ec8cb7a6556586450cdb216b407b1f2779",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/9/IndexNow-When-and-How-Websites-Should-Notify-Search-Engines/",
+  "title": "IndexNow: When and How Websites Should Notify Search Engines (2024-09-12)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3344b808a055c934705154d6a03877faf84bdba214a66804b340772b7eb697c4",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/8/Bing-Webmaster-Tools-or-Google-Search-Console-A-Comparison/",
+  "title": "Bing Webmaster Tools or Google Search Console: A Comparison (2024-08-20)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4e2ae241a088b3527ee18596a557f5598997cb40146a02940ebc2ebdaf6fb893",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/3/Evolving-SEO-Fresh-New-Features-and-Updates-for-Website-Owners-Announced-at-Pubcon/",
+  "title": "Evolving SEO: Fresh New Features and Updates Announced at Pubcon (2024-03-21)",
+  "topic_file": "recommendations-site-scan-inspection.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "68a7a0048e7d4e5b098bc5345bc8dcc3e6ba02dcc860609feef830828bb24aa2",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/2024/3/Optimize-your-Impact-with-IndexNow-Insights/",
+  "title": "Optimize your Impact with IndexNow Insights (2024-03-03)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "82f559c1b655348f4449fe797eddba24e2e088664aafc65fefa080c08b404f1d",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/june-2019/bingbot-Series-Introducing-Batch-mode-for-Adaptive-URL-submission-API",
+  "title": "bingbot Series: Batch mode for Adaptive URL submission API (2019-06; 2025-11 note)",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "81e80d63bc9f1dd7f24d7beab5e1ed05e25b719f57d6fb4663f8e68f7b9b818a",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/september-2023/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat",
+  "title": "New options to control usage of content in Bing Chat — NOCACHE/NOARCHIVE (2023-09-22)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "976fd8e0fbf60681d23a51308e83c5c3c21bf58973656f966e81415611e1700e",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://blogs.bing.com/webmaster/december-2020/Microsoft-Clarity-Bing-Webmaster-Tools",
+  "title": "Microsoft Clarity & Bing Webmaster Tools (2020-12-14)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "08ce457ee2250f972ed3639860d12c4aba6f9ec9c852abd88260b5a5a92be3cf",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web",
+  "title": "The AI Performance dashboard — grounding query/page mapping (Microsoft Advertising, 2026-03-23)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e2dc22c8a0e88ff4d90ab6bd38d5f7c12a298c11d66a91d17aac7574d4fa2610",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/optimizing-your-content-for-inclusion-in-ai-search-answers",
+  "title": "Optimizing Your Content for Inclusion in AI Search Answers (Microsoft Advertising, 2025-10-08)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f07359846cdcf0dade727c870e4d83f0396d773c32f4e9df1d7690fa30d22cc6",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.indexnow.org/documentation",
+  "title": "IndexNow — Documentation",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8ef0f6e0627b70fa1200727392df57efb5bb8735b927bf9d72a9fe583f9adbb7",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.indexnow.org/faq",
+  "title": "IndexNow — FAQ",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "beeb60096c85cfd9bc7a3e749d3b6b84e2761b103693e275830b4cf1caf45d87",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.indexnow.org/searchengines",
+  "title": "IndexNow — Search engines (participation requirements, 2024-03)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d69fac4f00c64cc2d45f3230d1ecada70092d1b5036473b64af378f4d41b8c41",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.indexnow.org/searchengines.json",
+  "title": "IndexNow — participating engines list (7 entries)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "42b10236904153af9fae46e09dc5ccc08f0241cf5e09cede8256d57b6c8bf8f6",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/indexnow",
+  "title": "Bing IndexNow landing",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ceafe27942e518f28d8964b88d633e482d0b790e4af6097388a4207f17283cd8",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/indexnow/getstarted",
+  "title": "Bing IndexNow — Get started",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "65d4d88a18cd59fe9b3c71b03392f94a97b6500bcf3e3709e52bb8c1b6ad395e",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.bing.com/toolbox/bingbot.json",
+  "title": "Bingbot IP ranges (JSON, creationTime 2024-01-03)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "3d6740f650dd2c771cf199a2d0b26d6b06ecae8c407520038fb9cd133780242d",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/bingwebmaster/",
+  "title": "Bing Webmaster API — overview (SOAP/POX retirement banner)",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1261fb008f1a09ff8936466913a67ff2e1c4f24093c069a073f4a2a24c6d6cb7",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/bingwebmaster/getting-access",
+  "title": "Getting Access to the Bing Webmaster Tools API",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8a876d9cb6d8348e085780e9b0020f575011d61397a14c5b8c15d893ae540518",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/bingwebmaster/oauth2",
+  "title": "Accessing Bing Webmaster APIs using OAuth 2.0",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "83da313861c2227ba682604bd9e3e5f4cb7dfd4d136df74b1a601388fb63c2e8",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/bingwebmaster/api-protocols",
+  "title": "Bing Webmaster Tools API Services — protocols",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "d81c24cf0b4d37a9b2af1edfaf56605048a7582ee319ead724f3118604feb1e5",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/bingwebmaster/getting-started",
+  "title": "Getting Started with Webmaster API",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e2f8e7d8d615ca1efcbfabef3b8a49c11ce3b8542007b4e6c0460797f8efa68b",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi?view=bing-webmaster-dotnet",
+  "title": "IWebmasterApi Interface — method list",
+  "topic_file": "url-submission-and-api.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "6dced9b5a9560e6eab00986e57c22d881b56baa86aeb79abad1040e34ef2edd1",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement",
+  "title": "Bing Search APIs Retiring on August 11, 2025",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "e60a0a2245487c4f68ade652715728e7307f0d841a9c7c0189628df2c4ad1d2d",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/clarity/insights/ai-channel-group",
+  "title": "Clarity — AIPlatform and PaidAIPlatform (2025-09-23)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9b32a9dec0a8f1238fe55d90ababff43c57dd7d5312e202916368b603907e6ac",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/ai-citations-overview",
+  "title": "Clarity — Citation Dashboard Overview (2026-09-12)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "908a8666afd576f8ca401186c7993b2cc3153455b2132e20103ae8a3858e3e83",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/citations-dashboard",
+  "title": "Clarity — Citation Dashboard metrics (2026-09-12)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f0c7b6d90ec835733cdd6e741bd2df60db75467f923a9c3b0a1ac0cd81d047c6",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/bot-activity-overview",
+  "title": "Clarity — Bot Activity overview (2026-06-09)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "8f33d14343f87f1d1a8726b54389a8523012db199be0b431f086d48459f6feef",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/clarity/faq",
+  "title": "Clarity — FAQ (AI Visibility section, 2026-10-16)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "f72b485e2a22f784681ff1788be6b3d067a54b3ba8a2efed202ad3c2898fe986",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.microsoft.com/en-us/webiq",
+  "title": "Microsoft Web IQ product page",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b13544ddfde806feb5cd4cbc91ead10b084461f0f47ff002b7c0fc9f3ee4fe2a",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://datatracker.ietf.org/wg/aipref/about/",
+  "title": "IETF AI Preferences (aipref) WG — about",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "20c45d273e903046c9d7fef4678c9acaf71414f76cf806a63709494319cfbcca",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/",
+  "title": "draft-kelley-aipref-training-preference-signal-00 (2026-10-30)",
+  "topic_file": "crawlers-and-ai-controls.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1aff003d7212a0748cd7af8b4746b89ef4d7980d72341e6845b825b74d1cd76e",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://clarity.microsoft.com/blog/ai-channel-groups/",
+  "title": "Clarity blog — AI Channel Groups (2025-08-29)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "1c1630c16e994a5b5b045231144f4b8982a87294dc7640d7710a67c97915a090",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "official"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-indexnow-batch-mode-38293.html",
+  "title": "SER — Bing IndexNow batch mode recommendation (2024-10-29)",
+  "topic_file": "indexnow.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b1348d272084f2b226be6d8d9b2ca993661b7925ce9fdb2e1fc9b3ddd3c616ae",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-webmaster-tools-new-ai-reporting-41227.html",
+  "title": "SER — BWT new AI reporting features previewed at SEO Week (2026-04-28)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "2dafd6a7936b126bddb0e490770b41db2fbe5d4b9b2c63224961e54d1ffdf7a5",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-webmaster-tools-ai-performance-more-41103.html",
+  "title": "SER — AI Performance adds grounding queries to pages (2026-03-24)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "cefa1feb7c97bc5f0cf2b6c45c6c81e4a7cbb6fd2eb524292b2fc4126bf47be1",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/topics-portfolio-bing-webmaster-tools-42288.html",
+  "title": "SER — Topics Portfolio in BWT AI reports (2026-10-13)",
+  "topic_file": "ai-performance.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ce4503204e82b1f366bf01012ae7e6f9d03275ac856e262477f545aa737c4ca8",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-pubhub-retired-39552.html",
+  "title": "SER — Microsoft is retiring Bing PubHub (2025-06-09)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "62d79d332a2d0eb2ddf86f2eed0e975a84dade9075964674abdd4dd7bf0f695b",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-webmaster-tools-http-and-https-41299.html",
+  "title": "SER — BWT does not distinguish http and https (2026-05-12)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "5e1c730244f0797dd201c86a9eea76dc99c9e1bf4872bda7382211ea8b860729",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-webmaster-tools-new-38246.html",
+  "title": "SER — 16 months data, Recommendations, Copilot (2024-10-17)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "9ea7337f27098b963181d62d72aea650e57ef0a5454a82e99f7815fcea06b7c3",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/bing-ai-search-seo-guidelines-39866.html",
+  "title": "SER — Bing: optimize for AI search by following SEO guidelines (2025-08-01)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "cba59c8d40bfcf1f8a27dfcfdf3661c276931e6ecdeb9d7faf021d2b7a4fd7f1",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/schema-llms-copilot-bing-microsoft-39093.html",
+  "title": "SER — Schema helps Microsoft's LLMs / Copilot (2025-03-20)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "2f15d7d364e12960d45675f330f0783161ae59737f7dad5ff2436342f60bb69d",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/microsoft-copilot-referrer-data-in-google-analytics-37133.html",
+  "title": "SER — Copilot referrer data in Google Analytics (2024-03-29)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "4c9d6d9789a5813cf370553701b7d36926c63d1750771bd0ccafe7207459580d",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.seroundtable.com/microsoft-ads-optimize-for-ai-search-answers-40241.html",
+  "title": "SER — Microsoft Ads posts on how to optimize for AI search answers (2025-10-10)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "b071c3e69663804abcc9036bd0639e19141b27cebaa932a28a781c9e2410db15",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.searchenginejournal.com/bing-adds-geo-to-official-guidelines-expands-ai-abuse-definitions/568442",
+  "title": "SEJ — Bing adds GEO to official guidelines (2026-02-27)",
+  "topic_file": "guidelines-geo-ai-content.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "cd0853bcac84776fe2196b5b3ae4cce61ae0fff1bf7e4d7486b6c1398cb297c2",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://searchenginejournal.com/microsoft-web-iq-gives-ai-agents-bing-grounding-apis/577736/",
+  "title": "SEJ — Microsoft Web IQ gives AI agents Bing grounding APIs (2026-06-02)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "26e091726e1ac3b05e83f0ad5434fae151901fba35090177c9d574a9a584d0ed",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://searchengineland.com/microsoft-releases-web-iq-powered-by-bing-but-designed-for-how-ai-agents-search-479194",
+  "title": "SEL — Microsoft releases Web IQ (2026-06)",
+  "topic_file": "web-iq-and-ecosystem.md",
+  "fetched_at": "2026-11-08",
+  "sha256": null,
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "summary",
+  "kind": "secondary",
+  "note": "scripted fetch failed (HTTPError: HTTP Error 403: Forbidden); read via WebFetch summary only"
+ },
+ {
+  "url": "https://www.searchenginejournal.com/microsoft-clarity-now-shows-grounding-queries-behind-ai-citations/575279/",
+  "title": "SEJ — Clarity now shows grounding queries behind AI citations (2026-05-21)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "7432a5bdb6d2bc4a4c9b894f234eadd4a34de62bbe2a6a2679dbd390e843a106",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://ppc.land/microsoft-clarity-citations-goes-ga-now-track-how-ai-answers-cite-your-site/",
+  "title": "ppc.land — Clarity Citations goes GA (2026-05-14)",
+  "topic_file": "keywords-backlinks-clarity.md",
+  "fetched_at": "2026-11-08",
+  "sha256": "ea9da042022599a2488a2e6abee89fa724e4baefb86a9070c48afbf9da57c999",
+  "hash_of": "tag-stripped HTML text (python urllib, browser UA)",
+  "read_depth": "full",
+  "kind": "secondary"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/home?siteUrl=https%3A%2F%2Fuzexam.uz%2F",
+  "title": "WMT home — uzexam.uz (Top Recommendations, 90-day clicks)",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/seoreports?siteUrl=https%3A%2F%2Fuzexam.uz%2F",
+  "title": "WMT Recommendations — uzexam.uz",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/aiperformance?siteUrl=https%3A%2F%2Fuzexam.uz%2F",
+  "title": "WMT AI Performance — uzexam.uz (incl. Topic Portfolio tab)",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/indexnow?siteUrl=https%3A%2F%2Fuzexam.uz%2F",
+  "title": "WMT IndexNow — uzexam.uz (incl. Insights)",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/searchperf?siteUrl=https%3A%2F%2Fuzexam.uz%2F",
+  "title": "WMT Search Performance — uzexam.uz",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/home?siteUrl=https%3A%2F%2Fedustats.uz%2F",
+  "title": "WMT home — edustats.uz",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/seoreports?siteUrl=https%3A%2F%2Fedustats.uz%2F",
+  "title": "WMT Recommendations — edustats.uz",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/aiperformance?siteUrl=https%3A%2F%2Fedustats.uz%2F",
+  "title": "WMT AI Performance — edustats.uz",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/indexnow?siteUrl=https%3A%2F%2Fedustats.uz%2F",
+  "title": "WMT IndexNow — edustats.uz",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/home?siteUrl=https%3A%2F%2Fjaysonkhan.com%2F",
+  "title": "WMT home — jaysonkhan.com",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/seoreports?siteUrl=https%3A%2F%2Fjaysonkhan.com%2F",
+  "title": "WMT Recommendations — jaysonkhan.com",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/aiperformance?siteUrl=https%3A%2F%2Fjaysonkhan.com%2F",
+  "title": "WMT AI Performance — jaysonkhan.com",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://www.bing.com/webmasters/indexnow?siteUrl=https%3A%2F%2Fjaysonkhan.com%2F",
+  "title": "WMT IndexNow — jaysonkhan.com (not set up)",
+  "topic_file": "weekly-checklist.md",
+  "fetched_at": "2026-11-06",
+  "sha256": null,
+  "hash_of": "text",
+  "read_depth": "live-report",
+  "kind": "our-data (logged-in WMT, not a doc)"
+ },
+ {
+  "url": "https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing",
+  "title": "Your choice: Turn AI answers on or off in Bing (2026-11-11)",
+  "topic_file": "search-performance-and-ai-attribution.md",
+  "fetched_at": "2026-11-16",
+  "sha256": null,
+  "read_depth": "full",
+  "kind": "official",
+  "hash_of": "body.innerText (Chrome)"
+ }
+]

@@ -1,0 +1,1970 @@
+[
+ {
+  "url": "https://developers.openai.com/api/docs/llms.txt",
+  "title": "OpenAI API docs",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a51210eb0b442debd9d6fffc7e7c020f21ce09bca7eec9a563881b1fa7f5d195"
+ },
+ {
+  "url": "https://developers.openai.com/api/llms.txt",
+  "title": "OpenAI API",
+  "topic_file": "README.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "670b0b2309bd0f5e2b8841563cdc8cc1b589a75150372f26d82278767ddd1d95"
+ },
+ {
+  "url": "https://developers.openai.com/api/reference/llms.txt",
+  "title": "OpenAI API reference",
+  "topic_file": "README.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "6fa3047769cc9662a0c46e9e289e0b64ddea32097d1457f11358ecc6bb83a5f7"
+ },
+ {
+  "url": "https://developers.openai.com/llms.txt",
+  "title": "OpenAI Developers",
+  "topic_file": "README.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "fe9c859f9151d87a5899bc65d2b888db65e967c6286ed3cd135d44a7dd1c9005"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/observability.md",
+  "title": "Observability and usage",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-18",
+  "sha256": "b8e2cf62b624b99fa72f0c565d9275d568f85e268922b233b6e7210af316a147"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/overview.md",
+  "title": "Agents API",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "eae118901a9770d93767e79183b75f95e10528fb51c6930a9270cf03497bc0b5"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions.md",
+  "title": "Run and continue sessions",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-18",
+  "sha256": "b3fcd2abe53d0b961f576c4336a228272b30f91902606035023e0bdcb5915609"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents.md",
+  "title": "Agents",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "1584fd5ef666f1c55e11ec378336cb2ed019cfcedb53399c9ac40f65a3566b54"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/define-agents.md",
+  "title": "Agent definitions",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "2698e09bd6749fd69a4f554af17bf3a81d08dfc431faade002388f89063b4fb7"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals.md",
+  "title": "Guardrails and human review",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "d0705ddc25fd9b3aa5576dc5bb6f6b08495edb1d371c18ced5b9719ee852df13"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/integrations-observability.md",
+  "title": "Integrations and observability",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "67411f3f1b49bd34ae62a7528c97e09105e15435a7a733b04be70506d361ffa0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/models.md",
+  "title": "Models and providers",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "e75c79581ba1c18240f8eb2eceed554c8c14dce7094b04d0c8ac73d9f66d09c2"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/orchestration.md",
+  "title": "Orchestration and handoffs",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "8cd834aba3213b57c0a541ded124f98280cdac5d83333554e5769999a5b0eedb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/quickstart.md",
+  "title": "Quickstart",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "d6ca136ca86b5c4e7a4f7e6627b22b7fe520f6269ab081b70c4f15341e648f06"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/results.md",
+  "title": "Results and state",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "322a9997aa718da434cde029541c6cd7d33ea6f220cb8f1f6369e4a5cc3f7c69"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/running-agents.md",
+  "title": "Running agents",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "ee975697768968d29aeab1b2483479e32c5425784fe4d7e616f40b644a03a3dc"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/sandboxes.md",
+  "title": "Sandbox Agents",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-18",
+  "sha256": "7a6b4af9a956fe74550b0b6f47dd5c9843604c1171677c983464cb64549a924b"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents/sdk.md",
+  "title": "Agents SDK",
+  "topic_file": "agents-sdk.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "a03d3b761c92fc37d9f5f920a09a3da8a7d089fd8ad1b633b1fae9be65fa89b5"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/background.md",
+  "title": "Background mode",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ec9ac74272b3f103b239f63eac155ccad54feb4ca5ca2ba08a7e57e357525748"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/batch.md",
+  "title": "Batch API",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a9b51eae0f420ff6d17ff37fd52ff2d687de18601c5a5926caa73050fb6c3e96"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/cost-optimization.md",
+  "title": "Cost optimization",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "0178ece263588fdd3762b3e21ae4132fea44a29ffebc1c3d61ac056afc8fdc2d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/fast-mode.md",
+  "title": "Fast mode",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a791bac52ca32dfef6d2f49db48f589eac0cf07c101fdc1ff79caab2a6ea83dd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/flex-processing.md",
+  "title": "Flex processing",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ed5e5d3a91d51b0ba1d27b515e9cf3a8e37a0e3a73921e989fde25252df56c5a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/priority-processing.md",
+  "title": "Fast mode",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a791bac52ca32dfef6d2f49db48f589eac0cf07c101fdc1ff79caab2a6ea83dd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/ultrafast-mode.md",
+  "title": "Ultrafast mode",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a53be14f405db4dc478f3841bc501cdd60789a05c4f55ebb9dde5c3b37f2afb9"
+ },
+ {
+  "url": "https://developers.openai.com/api/reference/resources/batches/methods/create.md",
+  "title": "ref:resources/batches/methods/create",
+  "topic_file": "batch-and-flex.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "cb884ecb0cbb6303e97bdbc064c7e396c386461796de32704a68c98ca171fd51"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/changelog.md",
+  "title": "Changelog",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a92849be60a1263eb4ed39cedb0590b36c9502dc6293c702f9a8dfeb1ce51e9e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/deprecations.md",
+  "title": "Deprecations",
+  "topic_file": "deprecations.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3f25d4d9516f254bb0a52dc45f73e339bfbb406e6abeacea46649e1e1c39c7bd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/decisions.md",
+  "title": "Decisions",
+  "topic_file": "embeddings-moderation.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "c7b8b6729008d17df7a0db5ce4ee29ad010e38cc9529b60e656bd521d616c843"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/embeddings.md",
+  "title": "Vector embeddings",
+  "topic_file": "embeddings-moderation.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "764a6fa9ac3aac115faaa0f98e72d66af5e949e2fced0739db2dd613e900bcdc"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/file-inputs.md",
+  "title": "File inputs",
+  "topic_file": "embeddings-moderation.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "a365defe68494d011bd4c291bbdce75bbf158e41d78784e2c135287ef5aea5c3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/moderation.md",
+  "title": "Moderation",
+  "topic_file": "embeddings-moderation.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "b57224e820a2f69b8936b021891d2fe35ae629e04baabf13f118e23908276297"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/retrieval.md",
+  "title": "Retrieval",
+  "topic_file": "embeddings-moderation.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "5f06c4aff8144177fcf9ef3f5d711e9137891358be44c739f9d7cc3f7d663e1a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/image-cost-calculator.md",
+  "title": "Image input token and cost calculator",
+  "topic_file": "images.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "3390dace8028f6fe2fe3548798b561ae8cabf9af2f00c8554b2b7f202e850619"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/image-generation.md",
+  "title": "Image generation",
+  "topic_file": "images.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0b1cbded5e653d2395b4a25b7e885904f9effe0014f38f2198ab079e2f524852"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/csam-classifier.md",
+  "title": "CSAM classifier",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9d302534b78437fb849b822fd7e28146c3925ca1149fa368b236d52d6a7c1edb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model.md",
+  "title": "Using GPT-6.2",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0fa30a3506119876482b376beaf3af2dfe53f4d5c3775e606739bdae7bcb04fb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md",
+  "title": "Using GPT-5.6",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "a50daf9b97d77d1dedcd2dddee15fb1d2fbdab9ad0f6c35725684fa9790aedeb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra.md",
+  "title": "Using GPT-6",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "4df75842141f83db5f04b0fe8a811e85e2908a51b2d7a0583f3398e29f33729a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra.md",
+  "title": "Using GPT-6.2",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0fa30a3506119876482b376beaf3af2dfe53f4d5c3775e606739bdae7bcb04fb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/model-selection.md",
+  "title": "Model selection",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0f50e9f338fbf014de1ff55118d3e8d68430faa796f0fb8401ddfcecf3f66e2e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models.md",
+  "title": "Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1637a3df80ea645903d1417644c69ea8e03b3a074162a91fdcd96d7a2578e5c6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/all.md",
+  "title": "All models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "d1d76147d4f4fd27e980b9179e33b495daed7ae3c9155f06d41f04f0cf535e42"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/compare.md",
+  "title": "Compare models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "ada1b527e4b62df8fb887a195e753a8d345df2c03d1c1576a8770e9ca66ca351"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-5.5.md",
+  "title": "GPT-5.5",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "f9f31ad4f71bb2a8998b4250d6ce5ae5384296b3cb4656ccc9f84caec4b06c83"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-5.6-luna.md",
+  "title": "GPT-5.6 Luna",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f0ea755f989c05ce3aad9d88fda884e8b39b86eb8ae3212ff529809588ca6173"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol.md",
+  "title": "GPT-5.6 Sol",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "622df66c573de0690388c8d0b0cd3baa3264af7189570ff3346679786ce4a5cf"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-5.6-terra.md",
+  "title": "GPT-5.6 Terra",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "116abbab86b4f0983d03fcc227d86ef92dda55ac99323a418627b4340aae5cef"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6-astra.md",
+  "title": "GPT-6 Astra",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c83de60a2bdfe9c807247e87c10ce3ebfb95e664f467a6ac6b2bb90eae7d63f0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6-cyber.md",
+  "title": "GPT-6 Cyber",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1306dc65cf35d53389241a7b1efb3c802878cd59fb6cdbf65cba59e1adf77314"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+  "title": "GPT-6 Luna",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e1c422913ee2e733e298173aa40f8cfe06fe7a8ea11c39b49d01febf3123bb82"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6-sol.md",
+  "title": "GPT-6 Sol",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b0b6ef02a5a2666ae201d5c128525507dd7dba7b125524f3382a5504afe470dc"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol.md",
+  "title": "GPT-6.1 Sol",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "57d43de5a8bda558bba5338066ffa77d251340903bccc5b09ea63648b110a0e5"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra.md",
+  "title": "GPT-6.1 Terra",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4501bfc25536757208540409d62c8eda7aae204214b3d670131e80469b16f432"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md",
+  "title": "GPT-6.2 Astra",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4b3fafba1a16c23622cbe68bbb7b0c22e98bbab8c96d360755a413c7dc13452d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md",
+  "title": "GPT-6.2 Sol",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "076553a404c57a90b4a9a197707e616d71ee6cf7595886fc1555babb87583b88"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare.md",
+  "title": "GPT-Image-2.5 Flare",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9dec98d336523dd5d6f41f7328009dafda87674fff01ec51ee93f547cf6a620b"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md",
+  "title": "GPT-Image-2.5 Sunburst",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7c05e241543febbe0a44853a71054c0a11d689c007d38091f2905466d042e0bb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare.md",
+  "title": "GPT-Image-2.6 Flare",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ada45d60f54ec3b94b8301df0285afa57a20ef63e2b0c02ecfc9bcb04d2350f3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst.md",
+  "title": "GPT-Image-2.6 Sunburst",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5f57ebe94c05d7a19d7128497c2c1e8d526e56f736ba43dc5b5682c9dd686273"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-image-2.md",
+  "title": "GPT-Image-2",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f4e121d22a8a78f546fcc29e982bb6b1ba092d348db1fd4e53647f5eed33fa1c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-live-1.md",
+  "title": "GPT-Live-1",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c3d5e083d1f36b9ef39aea3a6bc5d71fafa5a560b43d0a8acb39e5c43a85648f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md",
+  "title": "GPT-Realtime-2.1 mini",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a4e6f0d3fb20791322e4aa41b57a749c8b14148079c2ed8548144d57aa0d7604"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md",
+  "title": "GPT-Realtime-2.1",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fb300013df25922d860a102397238263bf8a5a9f2dec5e4b26415dc44199aec6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/gpt-transcribe.md",
+  "title": "GPT-Transcribe",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a2d50c880352a7574d1c34a49634de6ef855b9407150efdf7d6c4dd8858c1e6c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/omni-moderation-latest.md",
+  "title": "omni-moderation",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "51b8834542185f33a3eabca48f7c352aff2b5ab2b32d1256167e258de60d1d5c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/text-embedding-3-large.md",
+  "title": "text-embedding-3-large",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "cd1a1971ab40d5e067a1359f5d758d2c2d6ea07e4fb7f91b554498255d8fed93"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/models/text-embedding-3-small.md",
+  "title": "text-embedding-3-small",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "092919cf6f6ec89619435ddff5404b4ad3195c6dbc9973685239b3c953411730"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/pricing.md",
+  "title": "Pricing",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "00d82f3ab1b8b76d104003bf2f2754f06aae366077ca537b3dc8b8b32b9f8bea"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/deployment-checklist.md",
+  "title": "API deployment checklist",
+  "topic_file": "prompt-caching.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "8964e7455107a5c482a8014480cdd0e473ae7f0a003136ab55dda41a09454bad"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/keep-prefix-unchanged.md",
+  "title": "Keep the prefix unchanged",
+  "topic_file": "prompt-caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8432f5a4c10e79583fab98c6e5d9c54b2c516c77a74072b3ae73cc68aec0b6b4"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompt-caching.md",
+  "title": "Prompt caching",
+  "topic_file": "prompt-caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b2f36c14953abdd3403092066e9e143fc60348d82ae69749649d43af2a4e3c89"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompt-caching/diagnostics.md",
+  "title": "Prompt cache diagnostics",
+  "topic_file": "prompt-caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c777ad68808021bf9977c0f1c2149a2d3e19dfc7a70174043d6bf31f67297f12"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/upgrading-to-gpt-5p6-sol.md",
+  "title": "Upgrading to GPT-5.6 Sol",
+  "topic_file": "prompt-caching.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "25c1880da6b3853e5082f10310e7c9d49551ecb2b29c5f8ad1c5d84c32d2f663"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/your-data.md",
+  "title": "Data controls in the OpenAI platform",
+  "topic_file": "prompt-caching.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "47aa8984a224674d9e29f7a07d6de3887046bd5a25e0afeffc79af9efb798f42"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits.md",
+  "title": "API credits for ChatGPT subscribers",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "3dbc1dee009baab8bc105ff275b4826ecea9431f333e6fc69ea4365aaf6be3b8"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/error-codes.md",
+  "title": "Error codes",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "2d45d9838219de7c223a1168c961a03608b8d339df0cc0c35019de0dc0aaac96"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/rate-limits.md",
+  "title": "Rate limits",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "240f3ef315cde721fd6ef747e1a3522b21ab9b22bcbfb2f8a88978cace42b799"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/spend-limits.md",
+  "title": "Spend limits",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "88d3afd3c51ffed0143bc405bd367b97734de0f8446a63f5d8e320d2546f427d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/audio.md",
+  "title": "Audio and voice",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "e347fa78786a14d09274787776948d96a1946615bca4d6b3d17645f244d1628a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/live.md",
+  "title": "Getting started with GPT-Live",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "4d8df89094977e5fefde1015afdd325054af946f556465e4e2aa6c93f5665aaa"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime-conversations.md",
+  "title": "Realtime conversations",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "58cae8e8c56b921b7d92d47a33c6d30fc66edb280544c4af7db291c418e29192"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime-vad.md",
+  "title": "Voice activity detection (VAD)",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "6a42cb5dee3f1c034d3fd874993323c9a6baab7c2463c486e7be2c1eeefb99e2"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime.md",
+  "title": "Getting started with the Realtime API",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "14a6e0200584c05d618fab1aa239d1f9c1736527e2210e289bcd8c25eee3fc13"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/speech-to-text.md",
+  "title": "File transcription",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "f956279e44af6eac192babd614251103df4b107cf267b4fe7ba66ded7fea7371"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/text-to-speech.md",
+  "title": "Text to speech",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "d30cd90fa56edddfc5d356f093e17228ec69088b3e1e35eb3957d548126e2417"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/transcription.md",
+  "title": "Transcription",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "0514998401a86ed44849148c35295a9940617a8882eab150ed02bcfe377a4f68"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-latency-cost.md",
+  "title": "Cost optimization",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "ef73fc0226db187fc1ae6af959024dec545a16d4e23ecdcdfd3a5cb9f61dea39"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-webrtc.md",
+  "title": "WebRTC",
+  "topic_file": "realtime-voice.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "defb43a0412366e59e4a80810677766789b88281d0e4946f8d511220314aa8c4"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/reasoning.md",
+  "title": "Reasoning models",
+  "topic_file": "reasoning.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "882e6cc8dee08e4c3c26d88799468ec6fdab6da983c0530aaaa68d1696bad5d1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/compaction.md",
+  "title": "Compaction",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "8f43a2b72ee939aacb2fd8fd021ce01ce40197294deedf003ff7b529719350dd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/conversation-state.md",
+  "title": "Conversation state",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "1a066c7dd7b0c7d7b3f1ed25a1435a866eba9b2001b069ce3bb43f192c43989f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latency-optimization.md",
+  "title": "Latency optimization",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "8eb9e31bf3155bf6981816de2a7099281ec67bf8e16223407523d082f1b43425"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/migrate-to-responses.md",
+  "title": "Migrate to the Responses API",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1d441110bc9ae89a109d63ce4dc788437d44cf520a08de864ddf18dd3d5fbd93"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/production-best-practices.md",
+  "title": "Production best practices",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "1b665b8a419f8afe6b1ae15b4202e66431153206db0f6d15fb570df6bd4ea901"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/streaming-responses.md",
+  "title": "Streaming API responses",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "be0c0bcc04d918b391ee159358e4d7ce0de54f4f6aa881eb57e1bd84c80ef9d3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/token-counting.md",
+  "title": "Counting tokens",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "37095481459a1188ea3b249b0615f0d624d568136579c2a0e7f05b0a518bd799"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/websocket-mode.md",
+  "title": "WebSocket Mode",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "1fa924f1587154dab7e3d709b75031c7ed85bc2f0279f8bcf2bda689465a1d74"
+ },
+ {
+  "url": "https://developers.openai.com/api/reference/resources/chat.md",
+  "title": "Chat",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "e367e1181dcc5b4ca9e7f59f4809eba4ec8e64e7884690e91aa09c7f7e7a0947"
+ },
+ {
+  "url": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create.md",
+  "title": "ref:resources/chat/subresources/completions/methods/create",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "2ac37dfbf191b0b06acfa3ca9b6a567b7c216e4d85d229c18a59403278bbdf00"
+ },
+ {
+  "url": "https://developers.openai.com/api/reference/resources/responses/methods/create.md",
+  "title": "ref:resources/responses/methods/create",
+  "topic_file": "responses-api.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "98c9415cceb339eeeb2323782482cf00e3efb8b79c8e5c851a6b31c9f7945432"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/structured-outputs.md",
+  "title": "Structured model outputs",
+  "topic_file": "structured-outputs.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "b66c5fed8406838131d4b24fc76f31cbbf5a441ee4ee9f2c821cf05496ad535d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/function-calling.md",
+  "title": "Function calling",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "f52b3058b5d2e9df4d72c2e52a66c2e1e8f9d0e573252c0f9477d1a1bb7a9b60"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/images-vision.md",
+  "title": "Images and vision",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "f07cb04a2dab168ceb8039d620ba64560fa85dcd97549056d681c0ebcfa84703"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-code-interpreter.md",
+  "title": "Code Interpreter",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "91f2a16fcb68eb3ce8dcecf50acf3e35c1c15487d69b06578c1b397eb58027c1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use.md",
+  "title": "Computer use",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "4fd07e8d0f4b56fd45f52dc85ade4e9b8653471fb5f3577dfa2dbb514792f72c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp.md",
+  "title": "MCP servers",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "698d6b4d731a2f336785890f80931ed9a75192023c5bc8e080f1d46d1d0d8ad4"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-file-search.md",
+  "title": "File search",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "15b69ee6e1ae420323bb9d328afb7dc94792147112f4b19b79a2c1e4dbf63d16"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-image-generation.md",
+  "title": "Image generation",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "ee1d212eb3741d9ac4600ebd9ffc14fd6fc1d0eef545080a559a5674bb47697e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling.md",
+  "title": "Programmatic Tool Calling",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "4383174951130662d986f42beadb7c53e617da9a4e24aa04d21a4e6cfc6d950d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-shell.md",
+  "title": "Shell",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "5a6b5b66580100c78aaddaffd2a3abefcc3753f4f84182a6a0f7361ac12184d1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-skills.md",
+  "title": "Skills",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "07c21a75a60a605172eee967fecc0c4d60b17c5828736a4a3e2a4d32e0b58119"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-tool-search.md",
+  "title": "Tool search",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "b9ae6c50581e5837ed639e64609ec89fcff56aff2102ae254373c71e38607ff5"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-web-search.md",
+  "title": "Web search",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "038b552dc1e0700bae4c995ac32198456e38aaabc0843b1d20fef24e30e555a9"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools.md",
+  "title": "Using tools",
+  "topic_file": "tools.md",
+  "fetched_at": "2026-10-29",
+  "sha256": "ad75959e4c59b003da49f3ba459ded7f2661c260b455474014691a5986855670"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/actions-library.md",
+  "title": "GPT Actions library",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3deb6838e1d428b3ea71b5713eac9d3c8bd5ddf5c0f5994dc8892d17979bc6f6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/authentication.md",
+  "title": "GPT Action authentication",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "5ef801f80214077140aa166cf620e5901f2988e2ac82654f184e76e4b9010049"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/data-retrieval.md",
+  "title": "Data retrieval with GPT Actions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "55d7e45619a0e2c2805eab43681420057b5aa109eaffc24f1a898014f054cd4e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/getting-started.md",
+  "title": "Getting started with GPT Actions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1d52392e7609983647af90258fa2f4ede29db4d6fe511a658a4984c3d836ce49"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/introduction.md",
+  "title": "GPT Actions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "bde8df9547de9011316377c66012b60302e0ec68f01542b72bebfa2048ad43c4"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/production.md",
+  "title": "Production notes on GPT Actions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "07fdd3e2d41abfeac71635449e5f52f4c4723b53f234ff6b5986e051962623b1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/actions/sending-files.md",
+  "title": "Sending and returning files with GPT Actions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7523f30663aaae856b5b007f271374df2b39e96570b63b4a63069d885d805604"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/assistants/migration.md",
+  "title": "Assistants migration guide",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "57a8808001581fdca7c30d0483937f91ade229235d06043cfb2532c1b59fcf08"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/bots.md",
+  "title": "Overview of OpenAI Crawlers",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "a56772c4d36570c1d2e499f66d566c1f10cb2118f72ca88c32d9dce51913c342"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/concepts.md",
+  "title": "Key concepts",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f9866db40f39eb8996b26f205bbe5b7c9c2371ce5055e268a26153e28f1b1525"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/gpts/release-notes.md",
+  "title": "GPT Release Notes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "e761937267045fbf3ef9fd00eda9cbc3fe927803d47bdd34db15ce479bfc8e2d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/admin-apis.md",
+  "title": "Admin APIs",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "ab8aced7d4be7f79457e42d36571c4d566dc2c763415ca2a70e738e5dfcdd4a7"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/advanced-usage.md",
+  "title": "Advanced usage",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c085cd560f7c5e6925f0ae61cc29dc7401d79c42fe1143899dc2e547354ba906"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agent-builder-safety.md",
+  "title": "Safety in building agents",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f9b8be94ef4a431f80ba79335d9a43554f48380b992580c4ca8931bef742ad11"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agent-builder.md",
+  "title": "Agent Builder",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "fb95fb33e39253fe5898073279831738f76be00bdf6c036c0075ab156f536f41"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder.md",
+  "title": "Migrate from Agent Builder",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "600c33395fcc2a69013038b7b1c895bb14f14b24500344d04af3e835b810294c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agent-evals.md",
+  "title": "Evaluate agent workflows",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "91b04521673acdfa22a3929dabb0a0f1698af119cef7b9e0e14eb3343d73f992"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/architecture.md",
+  "title": "Architecture",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "4ea49951d43f0fc1358ceba7d6a7320f029211e6beb93aa3a1601d5c5840cdb6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/bedrock-managed-agents.md",
+  "title": "Bedrock Managed Agents",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "10a9490bad7251f00a9fb8642e7899bcb2f20d6c236f7c64a4cbfd143a51d9b2"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/configuration.md",
+  "title": "Configuring Agents",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "fae37587d985f0506809b8b7d1633aed88638988985566bace497ffae19b1fa1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/files.md",
+  "title": "Files and artifacts",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "d8902ac1527e7b64769cfc6abbec0831b248b860cae6e694f85baaff69f0d7a0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle.md",
+  "title": "Sandbox lifecycle",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "4da7e3efac9c3154316d9750a49c792a7d986df016501318dc4ff1e771e28d38"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted.md",
+  "title": "OpenAI-hosted sandboxes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "71fd60ae6e97075233b6561bfa037a8c38395121195b41fbdf679ca60f8e4f0f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed.md",
+  "title": "Pre-warm sandboxes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0e2f0151f8283c970e25462872d820f56165065c124b49ea275c9a28ce6bedb0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/aws.md",
+  "title": "AWS Lambda MicroVMs",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "951acf09893a8373b80c47b28506839bb3b8568a79c2dd4ee86371b2542b84d0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/blaxel.md",
+  "title": "Blaxel",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "069970a2764d6a9402b11e768af38125b34bdeaa8f31360dbafb56242a0218f1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/cloudflare.md",
+  "title": "Cloudflare",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "da001fdd4989cbdbe9c8b8e0fe01928b08da2a0b5ff4b48abf3cfbfd7d0a2116"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/databricks.md",
+  "title": "Databricks Sandbox",
+  "topic_file": null,
+  "fetched_at": "2026-11-17",
+  "sha256": "2ff9410c62a62b54051b193ad7b30ff85386c3ad773a589ff5bf1c9a8a37df4d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/daytona.md",
+  "title": "Daytona",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "ae065fe56d6d6f0c43ddeb57ef9a10dedf31022411f732d7d66e083b4432662e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/digitalocean.md",
+  "title": "DigitalOcean",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "ce6d35a9dd84b97e58c6fd81fb09d3dfee9f760e64bbecdcf28fcc0dae51ff2a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/e2b.md",
+  "title": "E2B",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7402544a10dd463eb64949c6c884e92c244d2a092c3092e1292a459ad5d1a6ad"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/modal.md",
+  "title": "Modal",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c10b205743b4387b129ab988ca6e4a6deb45064a49be0adf6f833e6dffe4abd4"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/oci.md",
+  "title": "Oracle Cloud Infrastructure (OCI)",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3ae27aea17507214c1e4130e0799a8c0d397e69bc36098742e562418a2ec4a62"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/vercel.md",
+  "title": "Vercel",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1ae19f29eb6d0f57773a7879e495a99836654dfa05bef1b5d2a34983d1e4bf32"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/security.md",
+  "title": "Sandbox security",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "75dd82f74ba0cd8a0c73afcfaa60d982c9b6ca161ddf7a0b8db02ebae72b8237"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted.md",
+  "title": "Self-hosted sandboxes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0ca997868db5b785457df17f2310fe2e4824813597fffdb5a75f253add48bcba"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/errors.md",
+  "title": "Errors and recovery",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "344ac71c94946d270dd14d3281d6b3e31be569a6b5f7c2f4e4cf1588b6c1bfca"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/multi-agent.md",
+  "title": "Multi-agent",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "8b0c1a5a8d50e895c7c9f3e3cb56ba8947a97b01aaf550c7e4792d1a95f1403e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/quickstart.md",
+  "title": "Agents API quickstart",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "dc92666d584e80dd53f029aad4c161f5d7bfd1e1aaddcb0e77a97621d864f230"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals.md",
+  "title": "Automatic review",
+  "topic_file": null,
+  "fetched_at": "2026-11-17",
+  "sha256": "db5953484a79ffcbadb5e6e7d6d24971c79d8f711b3c265f51e54be51980fb21"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations.md",
+  "title": null,
+  "topic_file": null,
+  "fetched_at": "2026-10-29",
+  "sha256": null,
+  "reason": "o'qilmadi: agents-api (2026-10-29 yangilash doirasidan tashqari)"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/events.md",
+  "title": "Events and items",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "fc05615457769f9d7a228c1b7a28eb37fb603879d13b914393f0b9bbdde87aaa"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/manage.md",
+  "title": "Manage sessions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "b9859951d0d277ec4c9e3cbfa0457cf31c54ea1d699ae6c194f2efd53a5fa78d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/webhooks.md",
+  "title": "Session webhooks",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c21d3a04c11d386324e11a3a0a08c7d9aa1ae33bb23c3e7cda58119eac89b86d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use.md",
+  "title": "Computer use",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "a5941343363d140bc19d80d6618c3e230987d91d0e920794b3c0757126066d4d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/functions.md",
+  "title": "Functions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "d777cf29c98c2874f8950a34ac1a9db09486fe8aee1c6f3b713891c7280ecc4f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp.md",
+  "title": "MCP connections",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "a93ce8fb0f4b77a5ed5e3ec8a28189a23af194f7fd584f1a4432755ddb373662"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/plugins.md",
+  "title": "Plugins",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "686233c9d0cbd2c5f65cb21fb57743e9cf7f81a27c89ed354450ef149ff28d58"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/vaults.md",
+  "title": "Vaults",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1e5f7d4efc3e03f77c9d54722e406b4aaa7b1e59a5d14618fa4de240c1094dfc"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/web-search.md",
+  "title": "Web search",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3505b25cd55ee8372b617988cb0fc69a260801424013ddae0f8ea1eeebc3b8ad"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/tracing.md",
+  "title": "Tracing",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f22363b6b82e0bc821de141f0d42e1877d57f989c89a70d4464932596c72bbb1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/amazon-bedrock.md",
+  "title": "OpenAI on Amazon Bedrock",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "40bcd7967b7e8e0e614b8f75f0e91305c746d8a05cc5c4b95dfbbff82d892a58"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/api-keys.md",
+  "title": "API keys and service accounts",
+  "topic_file": null,
+  "fetched_at": "2026-11-17",
+  "sha256": "b99bc6c022ff5457f075a4f842a673a71ac9d449cfaf5d7c5ffb7e50bcf59f0d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/asymmetric-keys.md",
+  "title": "Set up asymmetric keys",
+  "topic_file": null,
+  "fetched_at": "2026-10-29",
+  "sha256": "77dee224b746fb91b5c92a53aadfdddb408304d41bbcf9098ef98d69a87631a0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/async-tool-calling.md",
+  "title": "Async tool calling",
+  "topic_file": null,
+  "fetched_at": "2026-10-29",
+  "sha256": "dfe4c4d6fc519fb505d2233d18268a161a5cfdac8c7a09ff446c2e87f72ce314"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/audio-chat-completions.md",
+  "title": "Audio in Chat Completions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c8facb69ce9c036934cf8ae50bc074c5b5c2b0fb35cdcc4e1cd378b536b33b6e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/chatkit-actions.md",
+  "title": "Actions in ChatKit",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "2315b8e8da383632959a662e6ba63a79f516ea59c5175dbc3ed0caf131258433"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/chatkit-themes.md",
+  "title": "Theming and customization in ChatKit",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "a39610c78cb0ffd7fc57a4ef39fdf3727e591f255b57ebc94bcab516ad91b805"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/chatkit-widgets.md",
+  "title": "ChatKit widgets",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "194a25c0948eb8763d98704f332dae6864ae714e8780f0f989e9918d3028cc9c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/chatkit.md",
+  "title": "ChatKit",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "a1d752acbcd9f50dc03c8396ff4107a783404bc6806568e72f5a2fc524a6c417"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/citation-formatting.md",
+  "title": "Citation Formatting",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7d25dccd037a75b147fedfc1af1c8937164f2138bd7cc5b05b7cec87f5dc1e93"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/code-generation.md",
+  "title": "Code generation",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3da5fce6f20c3e6b361a42d7a545a43a607fee6343bce638e50c9b1c64353396"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/completions.md",
+  "title": "Completions API",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "a637cefa86e597b927d31d7f10bc0f87f401f510fb25b2d867c0b41c5fac5d5a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/content-provenance.md",
+  "title": "Content provenance",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "608eda89ce55ec12a1c2cefae0fe13051a676f4b2b6c7de643557ea44866eda6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/csam-guidance.md",
+  "title": "CSAM guidance",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7420bd67fbf29a61952671aeb72efe724986c926f41be78810e78259afa13ae0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/custom-chatkit.md",
+  "title": "Advanced integrations with ChatKit",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "8a702341f2e434e849d7c775a05bb7b2498e88cbda0c48ed89267e46d1c71375"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server.md",
+  "title": "Add custom MCP server",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "e6d4aa0225cc7daac045371301e75062464e7d0a009ea8678b3f972a1901129e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/custom-voices.md",
+  "title": "Custom voices",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0e57a101b5a413ee2362b8abcac7c6fde4d77692f1f2ac8dc87ddeb804e6eb1f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/data-residency.md",
+  "title": "Data residency",
+  "topic_file": null,
+  "fetched_at": "2026-11-17",
+  "sha256": "2daccfc3c5c8236e6e28f188c5ac08fa75fb702aa0001653b5ad0c20e48b29c6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/daybreak.md",
+  "title": "Use Daybreak in the Responses API",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "078a10f130338e84b07be8901aa9fe9cd28ba889a7a9fdb0539f977aa714b2ea"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/decisions-voice.md",
+  "title": "Connect voice to Decisions",
+  "topic_file": null,
+  "fetched_at": "2026-10-29",
+  "sha256": "5646c45de8cc14b6fa36404a1419032f909e759e71212c9e91e973afde06eac9"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/direct-preference-optimization.md",
+  "title": "Direct preference optimization",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "5864bc66e35ff9b5ab4ed4ba6f726016b3b27efde64df1140222d58c8de4c3bd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/evals.md",
+  "title": "Working with evals",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "83a21673c9cc9d7032d38ab73cb79f15b4d1be9b35262cead3ba1a84e3455026"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices.md",
+  "title": "Evaluation best practices",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "30b9b23c5c754b052c357641a6c886e96fd233824bc7da3c92f3a4662f6cc562"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/evaluation-getting-started.md",
+  "title": "Getting started with datasets",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3c729e719c22f479c3ef83327474c70942b8d26a139af37e3b3a9666a7107e84"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/external-models.md",
+  "title": "Evaluate external models",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "e73d7c3ce256956bc81f6d6e22596aece8fad0a615f03eb6091e46c68807fee9"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices.md",
+  "title": "Fine-tuning best practices",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "ac9a0f0ee28c0a20af8e5780c546780a74025d9b28ff22b0f3bf6001cc1a9320"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/frontend-prompt.md",
+  "title": "Frontend prompt instructions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0d1a693feb6e35514467cb511da68695fc78feaa71bc1345db56c36d056dac9d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/google-cloud.md",
+  "title": "OpenAI on Google Cloud",
+  "topic_file": null,
+  "fetched_at": "2026-11-17",
+  "sha256": "c4c1bae1e4d2da886e08aaa037edf7fe9488b4672ac823e9cc466fa38b0336ba"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/graders.md",
+  "title": "Graders",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "67c0f7ab52526efd1bd06f726e1e44cf33e19d5d8a7355474bc71548d402bf1c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/image-prompting.md",
+  "title": "Image prompting",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "fecfd86090619dd9b694587a6dd3d2f52c7ecccc67c6e010ef1d29c829588bab"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/ip-addresses.md",
+  "title": "IP egress ranges",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0b58a696d5b8aa089bf13fbbcc476fc478e09ca828641e8725cc94b0a226dc71"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/ip-allowlist.md",
+  "title": "IP allowlist",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "677f0f7df85bf1020a94918df131b9c864bb8017ba221feefec5905f02604b11"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-4.1.md",
+  "title": "Using GPT-4.1",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "66c43da80becd90119d951a66b1c80d0bb2254a23bbe30fa1089a192de824f9e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.1.md",
+  "title": "Using GPT-5.1",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "5d9bea543748d3990ddd087f4c2c8bba71474e15957abd16031dc5adfd7cfa10"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.2.md",
+  "title": "Using GPT-5.2",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "2059b4ab26ccc62c59fefb17c63717a739538c5f6094777a9ce56f90cb6c621f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.3-codex.md",
+  "title": "Using GPT-5.3-Codex",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7a93e8252995ce7b94a44299b4a78ac4384a6c3eeb97f1ba3e4d2da508a96660"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.4.md",
+  "title": "Using GPT-5.4",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "d660e047d4688bb8ed493a98b196bd650a370d1248f37e274fba70ee6afcbe0c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.5.md",
+  "title": "Using GPT-5.5",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f21b34d51afd03c7bcf88208f14a5e2deb4132e32436499fe5ec92d69ebc3a54"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.md",
+  "title": "Using GPT-5",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "11961b19476a7d612a40bd5036d11cb6df8c76170bd528c09873b76457b09e15"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/live-conversations.md",
+  "title": "Managing GPT-Live sessions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "6da72b01da815f79530c48fd1bfa7a168d6147e119d0ff844cb859bbc077dc8a"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/live-delegation.md",
+  "title": "Delegation and tools in GPT-Live",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f34309b5d99351c391b993db3913fa39dd2b781abce2103f3346c24036de06de"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/live-migration.md",
+  "title": "Migrate to GPT-Live",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "2b1c0c21b2f9815deb1284583eae9aefdbed82e7bc955eaee80fc7ed1f9c6b24"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/live-partner-integrations.md",
+  "title": "GPT-Live partner integrations",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1525e32fb147b2de400d6b107de69e653b0c472aabf17ea2455a09145e759ecd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/live-prompting.md",
+  "title": "Prompting GPT-Live",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "73431f5805018dc98a219524724cfe4889b75bc7f940c615b04a913b027e95d7"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/model-optimization.md",
+  "title": "Model optimization",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "8368c92e61637c791026c1bad51aca37279179469ead5f11caa475fdb62f19d3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/mutual-tls.md",
+  "title": "Mutual TLS",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "d37708e8f9ae333dd463d3a7ee0a9acb824746434ccb4d4dafcfe8a0db24890e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/node-reference.md",
+  "title": "Node reference",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "40c73dc7b1f19e09a980552173bfa0defd26b3ad6e983879755589e02f4d45ca"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy.md",
+  "title": "Optimizing LLM Accuracy",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "b86aa387a04b25f9a5301669e3ad62e8bc52fa1c44df5140896dd8ab93b20c58"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/organization-blocking.md",
+  "title": "API organization blocking",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "dd458edcbffd68bed9572fc373f716f554aa04204cfd5bcc8629810da472e9b1"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/predicted-outputs.md",
+  "title": "Predicted Outputs",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "5a9983204c712387986b06c67379b13e0c186cd5ee6313dd69d5fec70e261528"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/private-link.md",
+  "title": "Private Link",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "dd16901eeb18e79e81b3f06e43ce5b3685b50e5d8f39469c8b8ae22a93cea0fd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/private-safety-processing.md",
+  "title": "ZDR with Private Safety Processing",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "94c77229d7fb816000ad0676e655da83e1e1fc9902a51b2cc13e5f451f45cc84"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompt-engineering.md",
+  "title": "Prompt engineering",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f4e96377a56bc067a310f2c6e1ca37f5889b076b404385bf6c56d1dc05491453"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompt-generation.md",
+  "title": "Prompt generation",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "141890b980beb3081357bc21b9c4ad5c12408579920c6968dd30f7a198451bb6"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompt-guidance-gpt-5p6.md",
+  "title": "Prompting guidance for GPT-5.6 Sol",
+  "topic_file": null,
+  "fetched_at": "2026-10-29",
+  "sha256": "d8d66d87401c9aaccce236220d76363c74ff8e31b6d82642ff3ce096e5eb7321"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompt-optimizer.md",
+  "title": "Prompt optimizer",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "36a92588c326a3d8343a722973c16b3a1732e4923d21ea2fc7cebf7684e09466"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/promptfoo-codex.md",
+  "title": "Get started with Promptfoo",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f22fdaf7c7c204cdb92882413be7de6abfc4cbce2872f3c31ea94c4dc3aed40e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompting.md",
+  "title": "Prompting",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "dfbde6319dbf2e356cc77677cdf2f3320b150f0eed85696e3326eb391bc8e1fd"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object.md",
+  "title": "Migrate from prompt objects",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "665144d2488af651be4fba8f5b4a2b79dd98ffb5c77c5d40b6db9c5b41ed7578"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/psp-decryption.md",
+  "title": "Decrypt PSP records",
+  "topic_file": null,
+  "fetched_at": "2026-10-29",
+  "sha256": "20079791f5ecb98a1679a5e6b20538f432c8885962d21f5d39d50e088fee77f3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/rbac.md",
+  "title": "Manage permissions in the OpenAI platform",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1713b09b4241823d1e41a4fde9e386deb806b5741050d3e1810ab39711d372cc"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime-mcp.md",
+  "title": "Realtime with tools",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f6f466958c446f88067d899d5dd088bb153a5c26101b68938b5cfed4df0a5f38"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime-transcription.md",
+  "title": "Realtime transcription",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "22f291cda570a2070488e37a5998d55a8fca5397751762e5e2966e4d75fccea2"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime-translation.md",
+  "title": "Realtime translation",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1248d0afba587ed6732d56a900c237e61e39d9eda5b53fd18e1d817ac288ded9"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/realtime-webrtc-warp.md",
+  "title": "WebRTC with WARP",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "44a0479dac79c7565854fb8fa125ce9cd2c6b7e5b119dd59ee3805acdfa002f9"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices.md",
+  "title": "Reasoning best practices",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1d11c6880da3275e547cdb45f85d45107f4bfdf8f5e5ea703c5620b93df8184c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/red-teaming.md",
+  "title": "Red teaming",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "8b67a68fd0f05cfb6a54757f65e3ce40a401f0958850b8a99d1b796570453643"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/responses-multi-agent.md",
+  "title": "Multi-agent",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7883b70177ffe9b69bd7c336d6179d8f742a44e446d8d8967d56fad4efe4fb34"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/safety-best-practices.md",
+  "title": "Safety best practices",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "fcd17109debbfc2e51e41fe1c20d67b8ff95eb50845cc31758150390db19bcc3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/safety-checks.md",
+  "title": "Safety classifiers",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "76745f28621ff4d103e82910204ccf62107756627ea7d791278050417ca6c499"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/safety-checks/cybersecurity.md",
+  "title": "Cybersecurity checks",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c3dae5f5d036c0183cbe7e09f67c45dfe43913d8613983cf6ee7b4035a8437ed"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/safety-checks/misalignment-monitoring.md",
+  "title": "Misalignment monitoring",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "21c671f9293a5f3551b376318bc4fee74b13594757e50c0f51f5e61eee525497"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance.md",
+  "title": "Under-18 guidance",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "b39a5775221fb833145ad85c8cd9758c3d82c42475b96b105907c23912c7c107"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/safety-enforcement.md",
+  "title": "Safety enforcement notifications",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "9c7a8261e0000309743be20ce5d984b0fce4744b310c337122906c716717d3eb"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/secure-mcp-tunnels.md",
+  "title": "Secure MCP Tunnel",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "6b91c785926655de015b00040e2335529d5bd5bc3c64fd48d087d46b47d28f38"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/steering.md",
+  "title": "Mid-turn steering",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "373bf5ec175f44b06866e6858764dd0019d6bcb0dc7df2a643722f2770fd827d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning.md",
+  "title": "Supervised fine-tuning",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "206e7fa564faac72b1ca6cb4f2234b9824d6c8d439cffe4ef0d5a288cdf6b01c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/terraform.md",
+  "title": "Terraform provider",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "568a9b91b5805cfdc2b198e2a5f9b2b43d0d08a59af078a953e1b3b5cb07f56e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/terraform/import-and-reconcile.md",
+  "title": "Import and reconcile OpenAI resources",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "1d0b8aa3a2f66902ca66379f75a69ac661de0e7e5f99df31bb5d4a4c57074f51"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/terraform/project-controls.md",
+  "title": "Model, tool, and data controls with Terraform",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "9085f51b42fe365c8f282b476c9a6a2c66fba7f28b7f4e8c9f7364bdfbeecf73"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/terraform/projects-and-access.md",
+  "title": "Manage projects and access with Terraform",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7e7f797b453fba9ed6bfb5341c6defe005f111c40dd84083fee7bfca40fe9157"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/terraform/rate-limits-and-spend.md",
+  "title": "Rate limits and spend with Terraform",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "48d2d053ae54c0491b643438734fba5813a0c5b1f8ab029695b671c34b8dd384"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/terraform/service-accounts.md",
+  "title": "Manage service accounts with Terraform",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7ab18fc9b30b53fb3831cc5c85c39919be3a36364ab343d2abe212afb349e582"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/text.md",
+  "title": "Text generation",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "e152c4a86840c741f5679d6ccbe1d34be290cd74f2bdb3b45f1cbba8fe0e2852"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-apply-patch.md",
+  "title": "Apply Patch",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "ccc2ce5e1a18797de7ef203fd25359104723dceb960d71683edb284f8811872d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md",
+  "title": "Computer use integration recipes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "29a76ddb3e29b5cd38f99deff90165640cb5d29be8b9c625b6c9f51bbd15c8e0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/tools-computer-use-sdk-drivers.md",
+  "title": "Browser and desktop drivers",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c56a05348b55477c8accf1222f041e9b28dee1d57a3c6ffc81c0756c77eb8d00"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/trace-grading.md",
+  "title": "Trace grading",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "34d328a9964a0f1ee6a69498f59f314cd5b23bb602a7897ceecc6ff40f150743"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/upgrading-to-gpt-5p4.md",
+  "title": "Upgrading to GPT-5.4",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "50bee4d791285d98358f537eed545d8378f358c413fd6bb4531341ddd3e31c50"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/upgrading-to-gpt-5p5.md",
+  "title": "Upgrading to GPT-5.5",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "74d3d102c806ee7a93e0a10027593e19d3cad4e0acd726474156320f5ccde728"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/vision-fine-tuning.md",
+  "title": "Vision fine-tuning",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "95495856b8746676c92e2516a29295ad73abbb0bf80a275ab118a6b1d9ca148f"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-agents.md",
+  "title": "Voice agents",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "cb9e1db89b461a233c0919a07794bfc59a1f4957d84141f12601c0f2eb5bf792"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-prompting.md",
+  "title": "Prompting Realtime models",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "86abe36ea57d32256e0f911101f61210c33b6b1a8d2fb4c4a22ce5f086a34a29"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-server-controls.md",
+  "title": "Server-side controls",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "673990f1882096a99862b63192286858bf8dfb1fb400c29900436d3c4a131241"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-sip.md",
+  "title": "Telephony and SIP",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "7ab33863ce2f78f623203d38f02ea8e807ff98c8d3dc1a7c4a80bdda0247b815"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/voice-websockets.md",
+  "title": "WebSockets",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0e92922557ac3e5e0b2e292905413c6cc01477b7524e9872979390decdf1531c"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/webhooks.md",
+  "title": "Webhooks",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f98911f0c0f8d0812bcf3fa29f8fb3335a8e1b6f6622fe3ec947d61904f80c54"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation.md",
+  "title": "Workload identity federation",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "c2420cf230f9c85163f1ca4f5f9200b570bb60e03cb5019e1352c843608e9e44"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/aws.md",
+  "title": "Configuring workload identity federation for AWS",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "99800d9191aeb52dce773967b93422033776c4ccc6cf5e312a1947ea2a5a1772"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/federation-rules.md",
+  "title": "Codex federation rule reference",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3d9ea9f4055b2f7496d9b3a9d9e7197b4a6c5e1aaa4aa57c72b00e304acf4784"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/github-actions.md",
+  "title": "Configuring workload identity federation for GitHub Actions",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0ed650ed1b4a891c80becbbbe4e422c31a86bbafe66da32c73db4f0d826c8745"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/google-cloud.md",
+  "title": "Configuring workload identity federation for Google Cloud",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "bc677acc44f17e875f37c6fd904c87b7fff40c78ff88f91ad2721f7072a2c237"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/idira.md",
+  "title": "Configuring workload identity federation for Idira",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "3b26476ec4beb09fbf2ab269f0f4a891947a0c0435db50bbfa4cd74ecd9dfd21"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/kubernetes.md",
+  "title": "Configuring workload identity federation for Kubernetes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "480713a0be9d143cbdd5c62761acbcfaacd8f2f1a85eea4c00096019f19eb3db"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/microsoft-azure.md",
+  "title": "Configuring workload identity federation for Microsoft Azure",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "d189c615abd7b4dff27205951aa6d1fee84b0bcdad02b9641a3eb43140f00ac3"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/oracle-cloud.md",
+  "title": "Configuring workload identity federation for Oracle Cloud Infrastructure",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f65a9e82448e8d6849698f16165240fb8c6780e1ef3406c44fc806a5ea59d28e"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/spiffe.md",
+  "title": "Configuring workload identity federation for SPIFFE",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "788c29147c2551be18e3e85b599867a0b7b8a30ee31190170f2bd35fdc72766d"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/guides/workload-identity-federation/x509.md",
+  "title": "Configure workload identity federation with X.509 certificates",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "ea7db2cd227dcdee1c4d7c42259e2c5addf2dd7fa4f834ba86b43ce472e41276"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/libraries.md",
+  "title": "SDKs and CLI",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "d01a33752457039352e1a7264bdbc9ab5b810847e78ca3413549b41dcf0720c0"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/libraries/openai-cli.md",
+  "title": "OpenAI CLI",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "b5156ec7c38a746d1c714c2d2680bba916af024727c62fe91df3f1fea42ec569"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/mcp.md",
+  "title": "Building MCP servers for plugins and API integrations",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f63a5133edc02235fa10cb9402fcd38e4d423d0103dac3aef03dfc22e3861a34"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/quickstart.md",
+  "title": "Developer quickstart",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "cf734db1ce4d48b9962118f5f372a999e9b51b8f0bbdae9c2f421654b885eff4"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/supported-countries.md",
+  "title": "Supported countries and territories",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "f5c42488c1b5fd8a789d6a350f64121b37d252ba16f307734cd3cb5cadbc03f2"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/tutorials/meeting-minutes.md",
+  "title": "Meeting minutes",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "0ac9e148ac9d2be3c038d7213b6913d579b0bc13910f7bf2e780d403281b2146"
+ },
+ {
+  "url": "https://developers.openai.com/api/docs/tutorials/web-qa-embeddings.md",
+  "title": "Web QA with embeddings",
+  "topic_file": null,
+  "fetched_at": "2026-10-18",
+  "sha256": "db806a0c0df2fcf98efa1e8b50894c7bbdfb5633ab3e164f4319ebb79fcd06f6"
+ }
+]

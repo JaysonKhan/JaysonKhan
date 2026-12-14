@@ -1,0 +1,59 @@
+# url	title	topic_file	kind
+https://support.google.com/analytics/answer/9164320	What's new in Google Analytics (2026)	whats-new-2025-2026.md	official
+https://support.google.com/analytics/answer/13420269	What's new archive (2019-2025)	whats-new-2025-2026.md	official
+https://support.google.com/analytics/answer/9756891	[GA4] Default channel group	channel-grouping-and-ai-traffic.md	official
+https://support.google.com/analytics/answer/13051316	[GA4] Custom channel groups	channel-grouping-and-ai-traffic.md	official
+https://storage.googleapis.com/support-kms-prod/qn1xhBu8MVcZPIZ2WZMNdI40FtZXFPGYxj2K	GA4 Source Categories (PDF, sources & categories list)	channel-grouping-and-ai-traffic.md	official
+https://support.google.com/analytics/answer/15612152	[GA4] Traffic sources: campaign and traffic source dimensions	channel-grouping-and-ai-traffic.md	official
+https://support.google.com/analytics/answer/15567068	[GA4] Traffic-source dimensions	channel-grouping-and-ai-traffic.md	official
+https://support.google.com/analytics/answer/13504892	[GA4] (not set) in reports	channel-grouping-and-ai-traffic.md	official
+https://support.google.com/analytics/answer/15258820	[GA4] Understanding (direct)/(none) traffic	channel-grouping-and-ai-traffic.md	official
+https://support.google.com/analytics/answer/11242841	[GA4] How campaigns and traffic sources are processed	utm-and-campaign-tagging.md	official
+https://support.google.com/analytics/answer/10917952	[GA4] Collect campaign data with custom URLs	utm-and-campaign-tagging.md	official
+https://ga-dev-tools.google/ga4/campaign-url-builder/	GA4 Campaign URL Builder	utm-and-campaign-tagging.md	official
+https://developers.google.com/analytics/devguides/collection/ga4/reference/config	gtag.js GA4 config parameters	utm-and-campaign-tagging.md	official
+https://help.openai.com/en/articles/12627856-publishers-and-developers-faq	OpenAI: Publishers and Developers FAQ (utm_source=chatgpt.com)	utm-and-campaign-tagging.md	official
+https://support.google.com/analytics/answer/10071811	[GA4] Set up cross-domain measurement	cross-domain-and-referral-exclusions.md	official
+https://support.google.com/analytics/answer/10327750	[GA4] Identify unwanted referrals	cross-domain-and-referral-exclusions.md	official
+https://support.google.com/analytics/answer/10108813	[GA4] Data filters	internal-and-developer-traffic-filters.md	official
+https://support.google.com/analytics/answer/10104470	[GA4] Filter out internal traffic	internal-and-developer-traffic-filters.md	official
+https://support.google.com/analytics/answer/13296761	[GA4] Filter out developer traffic	internal-and-developer-traffic-filters.md	official
+https://support.google.com/analytics/answer/16608575	[GA4] Filter out web hostname traffic	internal-and-developer-traffic-filters.md	official
+https://support.google.com/analytics/answer/10737381	[GA4] Search Console integration	search-console-linking.md	official
+https://developers.google.com/tag-platform/security/guides/consent	Consent mode (web) – tag platform	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/9976101	[GA4] Consent mode in Google Analytics	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/14275483	[GA4] Verify and update consent settings	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/11161109	[GA4] Behavioral modeling for consent mode	consent-privacy-retention-signals.md	official
+https://www.google.com/about/company/user-consent-policy/	Google EU User Consent Policy	consent-privacy-retention-signals.md	official
+https://developers.google.com/tag-platform/security/guides/privacy	Privacy controls (allow_google_signals, allow_ad_personalization_signals, rdp)	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/9445345	[GA4] Activate Google signals	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/10976610	[GA4] Reporting identity	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/7667196	[GA4] Data retention	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/2763052	IP masking in Google Analytics (GA4 note)	consent-privacy-retention-signals.md	official
+https://support.google.com/analytics/answer/9267568	[GA4] Key events	key-events-and-attribution.md	official
+https://support.google.com/analytics/answer/13128484	[GA4] Mark events as key events	key-events-and-attribution.md	official
+https://support.google.com/analytics/answer/12844695	[GA4] Create and modify events	key-events-and-attribution.md	official
+https://support.google.com/analytics/answer/12229528	[GA4] Configuration limits	key-events-and-attribution.md	official
+https://support.google.com/analytics/answer/10597962	[GA4] Attribution settings	key-events-and-attribution.md	official
+https://support.google.com/analytics/answer/11080067	[GA4] Scopes of traffic-source dimensions	key-events-and-attribution.md	official
+https://support.google.com/analytics/answer/7579450	[GA4] Get started with Explorations	reports-explorations-and-ai-features.md	official
+https://support.google.com/analytics/answer/17217303	[GA4] Dashboards	reports-explorations-and-ai-features.md	official
+https://support.google.com/analytics/answer/9443595	[GA4] Analytics Insights	reports-explorations-and-ai-features.md	official
+https://support.google.com/analytics/answer/15598263	[GA4] AI overviews (generated insights)	reports-explorations-and-ai-features.md	official
+https://support.google.com/analytics/answer/16675569	Ask Advisor in Google Analytics (Beta)	reports-explorations-and-ai-features.md	official
+https://support.google.com/analytics/answer/16888318	Configure your Google Analytics settings using Task Assistant	reports-explorations-and-ai-features.md	official
+https://support.google.com/analytics/answer/18107176	Data Manager in Google Analytics (beta)	reports-explorations-and-ai-features.md	official
+https://developers.google.com/analytics/devguides/collection/protocol/ga4	Measurement Protocol (GA4) overview	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events	Measurement Protocol: send events	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/collection/protocol/ga4/reference	Measurement Protocol reference	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/collection/protocol/ga4/validating-events	Measurement Protocol: validate events	measurement-protocol-and-apis.md	official
+https://support.google.com/analytics/answer/9267744	[GA4] Event collection limits	measurement-protocol-and-apis.md	official
+https://developers.google.com/data-manager/api/devguides/events/analytics/measurement-protocol/upgrade	Data Manager API: upgrade from Measurement Protocol	measurement-protocol-and-apis.md	official
+https://developers.google.com/data-manager/api/devguides/events/analytics/recommended-custom-events	Data Manager API: GA recommended & custom events	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/config/admin/v1	Admin API v1 overview	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/config/admin/v1/changelog	Admin API changelog	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/reporting/data/v1/changelog	Data API changelog	measurement-protocol-and-apis.md	official
+https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema	Data API dimensions & metrics schema	measurement-protocol-and-apis.md	official
+https://developers.google.com/tag-platform/gtagjs/reference	gtag.js API reference (get/config/consent)	measurement-protocol-and-apis.md	official
+https://metricfixer.com/publications/analytics-conversion-tracking/ga4-medium-values-ai-assistant-default-channel-rules	GA4 medium values & AI Assistant rules (secondary)	channel-grouping-and-ai-traffic.md	secondary
+https://seresa.io/blog/ai-data-readiness/why-chatgpt-traffic-shows-as-referral-organic-and-direct-in-ga4	Why ChatGPT traffic shows as Referral/Organic/Direct (secondary)	channel-grouping-and-ai-traffic.md	secondary

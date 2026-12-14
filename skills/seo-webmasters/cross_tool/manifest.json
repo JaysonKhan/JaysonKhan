@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/bot-activity-overview",
+    "title": "Clarity Bot Activity overview (CDN ro'yxati)",
+    "topic_file": "../bing_webmaster_tools/keywords-backlinks-clarity.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "b3877486d86e6537876ffe3bacaa365bfbddee11ee8a3fad447b8604fe3457ba",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://support.google.com/webmasters/answer/9679690",
+    "title": "Crawl Stats report",
+    "topic_file": "../google_search_console/crawl-stats-and-robots-report.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "e28d8f4bf75d78d78c0097b3c3f3bd4d8624b2210f1143ce6c793c9bbaa336e3",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://support.google.com/webmasters/answer/9205520",
+    "title": "Core Web Vitals report",
+    "topic_file": "../google_search_console/experience-and-enhancements.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "f1b2426e8c1a762615ef264ae0c0b50b980104c063c66c39b0e1068b354aa0d5",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot",
+    "title": "Verifying Googlebot",
+    "topic_file": "../google_search_console/crawl-stats-and-robots-report.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "f61e4625983c6294b155ebb5659724fe4a56e1f82a4f34bd4eb515d687defbf6",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://core.telegram.org/bots/webapps",
+    "title": "Telegram Mini Apps (startapp / tgWebAppStartParam / openLink)",
+    "topic_file": "telegram-attribution.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "d65625ea3a1b7d7adb52e44f215b3222b1c7f8ebba551147b65fa37b50fecdff",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://support.google.com/analytics/answer/9756891",
+    "title": "[GA4] Default channel group",
+    "topic_file": "utm-standard.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "50cc1234ca47608833486d3aedfb86f19cbb3814a8a7117eef19c6b498c1abf0",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://support.google.com/analytics/answer/10917952",
+    "title": "[GA4] Collect campaign data with custom URLs",
+    "topic_file": "utm-standard.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "21b0b51ba814d0d306335a3787fa1cc78046a82891c5e063dc15c341faa559a0",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://support.google.com/analytics/answer/15258820",
+    "title": "[GA4] (direct)/(none)",
+    "topic_file": "telegram-attribution.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "49e0f240e7ad79ff1cdeeec11bccf88a8c6285434e6b9883a5ff5c7efef060de",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/metrica/ru/general/source-tags.md",
+    "title": "Metrika: метки",
+    "topic_file": "utm-standard.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "3971e9789a62881db92c7eab72bbef9902f5104483e7d2b17f3c19f1c02a3a98",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/metrica/ru/sources/messenger.md",
+    "title": "Metrika: Мессенджеры",
+    "topic_file": "utm-standard.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "39605ae953d386e4d6267fddd5979f6d940c0531b6b379be233c207e84470a97",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/metrica/ru/general/confidential-data.md",
+    "title": "Metrika: конфиденциальные данные",
+    "topic_file": "utm-standard.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "bf4b710b6eb4a6e84148f4263768eb56edccf0e2a478bfa39481eeeb68bdb48e",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/webmaster/ru/service/notifications",
+    "title": "Вебмастер: Уведомления",
+    "topic_file": "ownership-and-notifications.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "c7d34e3104fb7251d32014a5b436981949eb6ae799b18821c0a1d1e2bf6e1fee",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/webmaster/ru/service/rights",
+    "title": "Вебмастер: Подтверждение прав",
+    "topic_file": "ownership-and-notifications.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "2025e443321e02d0b3321693805cc6b8da1612d9863c85ea9ea5bc9c93905fc1",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/metrica/ru/reports/timing.md",
+    "title": "Metrika: Время загрузки страниц",
+    "topic_file": "../yandex_metrika/monitoring-reports.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "aef13f74346b89a98c9d11c590c00a8c4c09b94a6a8ab7a6dde25f315fafb807",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  },
+  {
+    "url": "https://yandex.ru/support/webmaster/ru/service/site-indexing",
+    "title": "Вебмастер: Статистика обхода",
+    "topic_file": "../yandex_webmaster/README.md",
+    "fetched_at": "2026-11-08",
+    "sha256": "a758301ad33d06e9b0f0b6a7c5cbfd8f6c3920ad5188cb72d4f57c78f7c1c6c4",
+    "read_depth": "full",
+    "kind": "official",
+    "hash_of": "text"
+  }
+]

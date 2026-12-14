@@ -1,0 +1,26 @@
+# OS / tool junk
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+*.log
+.ruff_cache/
+*.icloud
+
+# Secrets never go in this public repo
+.env
+.env.*
+*.pem
+*.key
+
+# Private: stays in iCloud only, never published
+skills/seo-webmasters/audits/
+skills/ai-apis/USAGE-AUDIT.md
+resume/source/
+resume/verification/
+resume/archive/
+resume/.qa/
+resume/Desktop Images/
+resume/tg_image_*
+resume/*.private.md

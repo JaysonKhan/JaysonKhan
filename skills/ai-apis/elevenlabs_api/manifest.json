@@ -1,0 +1,191 @@
+[
+ {
+  "url": "https://elevenlabs.io/docs/overview/models",
+  "title": "Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b33195ff92f68e5a95d65cfb168c4e8fe93380c11c679e69ea8f1fed7b5d88fc"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech",
+  "title": "Text to Speech",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9d64466fc657e49aad327d0bbcb138d733e4c13341abb2764773f6285f7699d2"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4",
+  "title": "Eleven v4",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4e86812ee29831dda058e014945c90319d452e2fab2acdc0e74cf9f42ae18a41"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices",
+  "title": "Best practices",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "55f827dc477a0317468f68625a739a2cec6c5bafe62cb328f6193bdf4e9eccdf"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/capabilities/speech-to-text",
+  "title": "Transcription",
+  "topic_file": "speech-to-text.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8a86d6002279d4f2e2ce7b72803518cc34329aa949f688d21fca833803dfdf08"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/administration/billing",
+  "title": "Billing",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8ab61713b336256b56e8d4d50384bee2f2037ffa2e79aebe82945303811b249a"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/administration/pay-as-you-go",
+  "title": "Pay As You Go",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a45f642cff389f3dd2ed12d52f238d949fbb15a6008460c1084d71dfa5dd1d7d"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/api-reference/text-to-speech/stream",
+  "title": "Stream speech",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ce7c58d93d58f614efead43dbdce8dc629d53a9d309aafad22c2b76e393e58fe"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/api-reference/streaming",
+  "title": "Streaming",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "04898a45559f8f04769e6bd80e7c28730f96d0ba153dec56655bc8bdf9e5b72c"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/api-reference/speech-to-text/convert",
+  "title": "Create transcript",
+  "topic_file": "speech-to-text.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "45ac656b7bc67a81e07f9ac627caaeca112c4dd819353aa7938e8b3f8b07e244"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/eleven-api/concepts/latency-methodology",
+  "title": "How latency figures are measured",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "afa1c055fab87b390c2227169ba32506fa49282a3267e52970d1c77deaa431d5"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/websockets/tts-vs-ttd-websockets",
+  "title": "TTS vs TTD WebSockets",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "465d7977391a07bc5b83cef4d7ced06db6cd3fcc2cc10e83bf7e5aa393c6cc67"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/best-practices/latency-optimization",
+  "title": "Latency optimization",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fabf6840d0c0befea55573e4708309f00ce74d09560405c5a4bd46dbd8ce8696"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/eleven-api/resources/errors",
+  "title": "Errors",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "da5e66c785b6b93bfd4211933ad1e84be329db7ca1b23ef43b8e45b4029ea35e"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/what-is-eleven-v4",
+  "title": "What is Eleven v4?",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8f45603d1db20e3fa01e8339a3490ba44c5fd58db14d318c7cd1e8924ebca474"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/how-do-audio-tags-work-with-eleven-v3-and-v4",
+  "title": "Audio tags with v3 and v4",
+  "topic_file": "text-to-speech.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d628cf68917a704bf03af46b53546e39b789c0a1afa6e07f68e53cd9b4e28833"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/11/16",
+  "title": "Changelog 2026-11-16",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3a1d98db12594a6c4126b3eed9fd61ba677584f42094d10a779cf55cbb11cb32"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/11/9",
+  "title": "Changelog 2026-11-9",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "218eca4a856c8d20bf230db825f21ce79e1b18058c2f1c928f62b6d6033f18f4"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/11/2",
+  "title": "Changelog 2026-11-2",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b41d699e6a0993d91778d0371d42861c70f838a1a37fd43a8978ad05917e41d3"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/10/26",
+  "title": "Changelog 2026-10-26",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7d6faf8bf45471e26c9e4b128dc8288b310e6aec1b18225b7e2b2b0238768167"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/10/19",
+  "title": "Changelog 2026-10-19",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1832684f44a32c99f4b16498c07a4b0353225c13e5d8ea8afd1b5ef0746bb136"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/10/12",
+  "title": "Changelog 2026-10-12",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "63dbc29bf540f21220e96c71b6e1bc6dbcd368bcf3cf07b11391230ea93a08de"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/2026/10/5",
+  "title": "Changelog 2026-10-5",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "07381e10607f779104af09ddae5000cdade3cd908c7080ea47e52f6a79da5c73"
+ },
+ {
+  "url": "https://elevenlabs.io/pricing/api",
+  "title": "API pricing",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b11b3c1ba8b229ea119802d3661330d05600935503bbc000f419677f816157cf"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/llms.txt",
+  "title": "Docs index of indexes",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b362b404a944c5fd561c9fc74d87a81115db56c1aa42b501f2cd4d4bd82b1a7a"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/overview/llms.txt",
+  "title": "Overview index",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7c7f4663f9e650287d68e1bc2c46d0d8a3fbe7b399cabf46f63b0467ad5f215d"
+ },
+ {
+  "url": "https://elevenlabs.io/docs/changelog/llms.txt",
+  "title": "Changelog index",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "99682a3eac77a9b53f484c1fe52f0f457629cf1a32efd9c153b1aed12b0b8e72"
+ }
+]

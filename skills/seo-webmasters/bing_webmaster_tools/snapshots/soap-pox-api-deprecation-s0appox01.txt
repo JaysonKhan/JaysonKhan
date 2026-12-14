@@ -1,0 +1,48 @@
+# Snapshot (rendered text) — https://www.bing.com/webmasters/help/soap-pox-api-deprecation-s0appox01
+# Captured: 2026-11-08 via Chrome (page is JS-rendered; plain fetch returns an empty shell). Method: visible text (get_page_text ≈ body.innerText).
+# Purpose: lets a future reviewer diff the exact sentences the KB quotes. Not a verbatim republication for other use.
+
+SOAP and POX API Endpoints Retirement — Migrate to JSON/REST
+
+Notice: The SOAP and POX/HTTP APIs will be retired on August 31, 2026. After this date, requests to these endpoints will no longer be served. Migrate to the JSON/HTTP (REST) API before August 31, 2026 to avoid service interruption.
+
+What Is Changing
+Bing Webmaster Tools currently supports three API protocols: SOAP, POX/HTTP, and JSON/HTTP. As part of ongoing modernization, we are consolidating on the JSON/HTTP (REST) protocol and retiring the legacy SOAP and POX/HTTP protocols.
+
+What Is Not Changing
+- All API methods remain fully available over JSON/HTTP with identical functionality.
+- Your API key remains the same — no re-issuance required.
+- Quotas, rate limits, and permissions are unchanged.
+- JSON/HTTP endpoints continue to be supported and actively developed.
+
+Who Is Impacted
+You are impacted if your integration calls URLs matching either of these patterns:
+  https://ssl.bing.com/webmaster/api.svc/pox/...
+  https://ssl.bing.com/webmaster/api.svc/soap/...
+You are not impacted if your integration already uses https://ssl.bing.com/webmaster/api.svc/json/...
+
+Summary of Changes (SOAP/POX deprecated → JSON/REST)
+- Endpoint URL: .../api.svc/soap or .../api.svc/pox/{Operation} → .../api.svc/json/{Operation}
+- Content-Type: application/xml (POX) or SOAP envelope → application/json
+- Request body (POST): XML with namespace wrappers → flat JSON object with parameter names as keys
+- Request params (GET): no change — parameters remain in the query string
+- Response wrapper: raw XML → wrapped in {"d": ...}
+- Type metadata: XML namespaces → "__type" property on objects (informational)
+- DateTime format: ISO 8601 → Microsoft /Date(ticks)/ format
+- Enum values: no change — integers
+- Error responses: XML <ApiFault> → {"ErrorCode": 2, "Message": "..."} (no {"d":...} wrapper)
+- Forward slashes: unescaped → escaped in JSON strings (http:\/\/example.com\/)
+- WSDL: available → no longer available; use REST calls directly
+
+Migration Guide
+Step 1: Update the Endpoint URL — /pox/ → /json, /soap/ → /json; method names, parameters, authentication unchanged.
+  SOAP (deprecated): https://ssl.bing.com/webmaster/api.svc/soap
+  POX (deprecated):  https://ssl.bing.com/webmaster/api.svc/pox/METHOD_NAME?apikey=API_KEY&param1=VALUE...
+  JSON/REST:         https://ssl.bing.com/webmaster/api.svc/json/METHOD_NAME?apikey=API_KEY&param1=VALUE...
+Step 2: Content-Type: application/json; charset=utf-8
+Step 3: Convert POST request bodies from XML to JSON (GET: no body changes).
+Step 4: Parse JSON responses instead of XML.
+
+Migration Examples (abridged): GetUserSites (GET) — response wrapped in {"d": [...]}; AddSite (POST) — body {"siteUrl": "..."}, response {"d": null}; SubmitUrlBatch (POST) — body {"siteUrl": "...", "urlList": ["...", "..."]}; XML arrays with namespace prefixes become simple JSON arrays.
+
+Getting Help: Bing Webmaster Tools documentation or the Bing Webmaster Tools support page.

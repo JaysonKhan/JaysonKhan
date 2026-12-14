@@ -1,0 +1,496 @@
+[
+ {
+  "url": "https://api-docs.deepseek.com/api/create-chat-completion",
+  "title": "Chat Completions API",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "36408209abc01de1e16735e7fc97cc686aeba933382096acd6f03962cdd7602d"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/create-completion",
+  "title": "FIM Completion API (Beta)",
+  "topic_file": "fim-and-prefix.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "446ce993db6e1ed2d8560345ed1f98cdfe9863f9f464a812b299d546ea5e3d0f"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/create-file",
+  "title": "Upload File",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "261b102b4e14a5ff8d21b1429b9ab0549880aac46d0ea9d4e806ac2255fab960"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/create-response",
+  "title": "Responses API",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4acd868430372e8ac8b17e65c4a9559cd822035b39560cce23baeffc4b1d121b"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/delete-file",
+  "title": "Delete File",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a38ff1d9323b9c5a5eaf11176f1d72b9f411db4d43c07c186df9968f165b7a8d"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/fetch",
+  "title": "Fetch",
+  "topic_file": "search-fetch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ca13bce66553a124e639b71f4e0fcf986461627db7230bdbcaa3ee76ad63050a"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/get-user-balance",
+  "title": "Get User Balance",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "be74a474fe67dd298f42823d7ad701417ea4f97e56e3398674faba125b4f44bf"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/list-files",
+  "title": "List Files",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "27985e5bbab9242f24096b3a1ed5de99bedd6432ce99cb0c82b43a527c737148"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/list-models",
+  "title": "Lists Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7da6ffa8aaf231ab1f197125c5f542c5a31a049451badc7e06f5b2861a96b006"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/retrieve-file",
+  "title": "Retrieve File",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "db444d5de6d034e9583a94a5d023fc1c742f094bccd59e5438204de222921edd"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/anthropic_api",
+  "title": "Using the Anthropic API",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2067bbe178c3416511d33b91f62a4f2aa0852e80f1307a34ff513cba04c368a1"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/chat_prefix_completion",
+  "title": "Chat Prefix Completion (Beta)",
+  "topic_file": "fim-and-prefix.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c94ae695bdba74d0c79bd09cf735b04b07bb0331d3cae39722fdd4f99a0402f0"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/files_api",
+  "title": "Files API",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c029c6e3d6c3715644b7ff09308bd4587aad28647181b14c1bfd59db03108ac2"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/fim_completion",
+  "title": "FIM Completion (Beta)",
+  "topic_file": "fim-and-prefix.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a12a9da5cdd5e0b6f064fb3becfafb4ffb0e4544501daed2d729e6493b8beccc"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/json_mode",
+  "title": "JSON Output",
+  "topic_file": "json-and-tools.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6f4a6aa5ac5bdbcb62222061bf6fc5992a5b2765ce6953922538090792040a79"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/kv_cache",
+  "title": "Context Caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "83ddf856a887ec0703a6e6dbe9ac51b2ebf550e928986123893388f13b5e5e55"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/multi_round_chat",
+  "title": "Multi-round Conversation",
+  "topic_file": "reasoning.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "eded099e1780db445649f01414229bcf3346a451683512758988c6b2262bce7d"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/responses_api",
+  "title": "Using the Responses API",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ca8c6ed524aaf032167a156a77592e7eb4dc68b8d34ee9a03ed7f97416a02d3a"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/thinking_mode",
+  "title": "Thinking Mode",
+  "topic_file": "reasoning.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "64bd1bfc91420d637ccea735fa4f48a87916f947e41c267004dd19a1ffb45886"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/tool_calls",
+  "title": "Tool Calls",
+  "topic_file": "json-and-tools.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "58f17dc412db7ae12d5bea72ecd1bebd9744fc327610e59e71cea14327241bfa"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/vision",
+  "title": "Vision",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cdb870013648b1697c2890d566a48a75d97d1233b896077c082151df0338fd51"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news0725",
+  "title": "DeepSeek API Upgrade",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "68d0ab912db832418f532cde19bb89f45d824a6fd67a32ad649638eab54998fb"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news0802",
+  "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "64bbf172376558109d10a444dc53a3f7b05ec73d0bde19dea8614c131df63c63"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news0905",
+  "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "74d491ca8ce16da39aa16e2d0cdb4edd35ff813a1aada57c5c9deb8cfed901bb"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news1120",
+  "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fe3defe638a370e88be6433b1c2cb873666817567d15577d75436fcc2e5ab527"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news1210",
+  "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d3aa75a934edddb1fbb48d5e5050ca393812e470ba531d52e6202e3b363c8be5"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news1226",
+  "title": "🚀 Introducing DeepSeek-V3",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fc460466ad14b944e8bdbeda30f9fda18abd847bc9ae13810c8a04882e5b06dd"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250115",
+  "title": "Introducing DeepSeek App",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4aed7197f7ec488515d61daf8152a6b39e6de5490e7ee9b7645d65517a1baede"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250120",
+  "title": "DeepSeek-R1 Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9d1e4e2b7054f666ec062fe7cf3ba9346ddd37f352807c99113ff2a8820fa06a",
+  "note": "URL serves the \"Your First API Call\" page content (original R1 news not rendered)"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250325",
+  "title": "DeepSeek-V3-0324 Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dd6d9cb47c7ba75e367029859a3e0a5d071d620fa6ff9b1daf5bbc2003f73afe"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250528",
+  "title": "DeepSeek-R1-0528 Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b762d8319a0a47cc541962b347f01664c3d522a7312a1fbb81ee3d17190a5e40"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250821",
+  "title": "DeepSeek-V3.1 Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4629e771b885a0d56738e788b2c0facad9c7de00e722574f8a69e32e74b8d77e"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250922",
+  "title": "DeepSeek-V3.1-Terminus",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e89a0c2d8bd2f0d3fe14744c8660b70f07ac10820542341d68d17601afce6d04"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news250929",
+  "title": "Introducing DeepSeek-V3.2-Exp",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1836c405efb2133670d2702b9abb51d3861c3acfaa97080571d928843035a5f4"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news251201",
+  "title": "DeepSeek-V3.2 Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0b341161eee2cba65ccfe7f4cb18932913ba973e590f7ff825d8ac48c4a8c247"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news260424",
+  "title": "DeepSeek V4 Preview Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e6cad4da1b248c5ee4576c72f856cad42e9a2b0f87da6b357a534e96cf26e072"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news260813",
+  "title": "DeepSeek-V4-Pro GA Release",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e77a7271c30e552a8c1b795854af2496195429f35aa13f927fd451935ea9de05"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news260821",
+  "title": "DeepSeek-V4-Flash-Vision-Exp Release: Multimodal API Now Live",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "59f1c21355f85011a73200678ef87dd9a1b2630c74d93293063e75bb73e33b00"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news260910",
+  "title": "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d90717f009cdb59fe44e67325301923c1010abdf02d8436f3d865b02d583be36"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news261017",
+  "title": "DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "426d256c5c99191a137716b04e6c0e993c2263c3a59f65100d5d45764c0e469a"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code",
+  "title": "Integrate with Claude Code",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "66398963aea39b4f5701f6d659b9ed55dab5a715310cd3c6da6f6d144101add7"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex",
+  "title": "Integrate with Codex",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d848f897a22128d02ba4f116dec3b0ce9325f2e5082504ade28c571a70c15b00"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/hermes",
+  "title": "Integrate with Hermes Agent",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "775a367fe422a0cdfeafc79ce77a6dc9035604d9d23d0fa7913caa1d2462d9ca"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/openclaw",
+  "title": "Integrate with OpenClaw",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0f31dae16ee5815793173c50f992b0587bfe3de2e2118f03202309cc94ef286e"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/opencode",
+  "title": "Integrate with OpenCode",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b0c2656ac7faeb340673c5f59280458100f788f700406e3c63db1a211caabd6a"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/qoder",
+  "title": "Integrate with Qoder",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "131898a2d751e97fad6ff8726b4f0891c742ec930e889d41fdbca7fdfc3cd2d8"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/reasonix",
+  "title": "Integrate with Reasonix",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "651febbddf68a37bc589255d159857e6630fcf3a4dea0b71f787995e4f73fe1c"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/workbuddy",
+  "title": "Integrate with WorkBuddy/CodeBuddy",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ca419c8ec7589ed22d5b5fbfc445222409564a7997461826937a606f94b65c1e"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/error_codes",
+  "title": "Error Codes",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fb44d69053ed5ed5e3c422440e90d56ba70ef723aaae2c62899523bcf47b5514"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/pricing",
+  "title": "Models & Pricing",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "654cbf130f7e2e554f344e5fc0feeb8251932d8bc4c4b7099c0fbaa3851948d0",
+  "note": "2026-10-29: slashsiz URL 'Your First API Call' sahifasini qaytaradi (canonical = bosh sahifa); sha256 '/quick_start/pricing/' (oxirida '/') matnidan — 10-18 bilan bir xil"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/rate_limit",
+  "title": "Rate Limit & Isolation",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a19ea1e70c420f102c2ccba1220aa66be449d4353061354ff92a71754cafaa1b"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/quick_start/token_usage",
+  "title": "Token & Token Usage",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "18f6efbe88033e05304d1a2b4ff46985545b081008db9da7dcc979acf7c76a57"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/updates",
+  "title": "Change Log",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "648983821797fa783c1ed115586ca70a38de8abbb0fd1e26fd7c413d791baff4"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/",
+  "title": "Your First API Call",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "60fb69e36f702ecfcd3ed0a01d186d856f639b03255f59b561e5c4e4cdac84f3"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/search",
+  "title": "Search & Fetch",
+  "topic_file": "search-fetch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cbaee948519b5a568f57cd4d79f1b42fac5f6c667c1bbe0c725d261cb92eab31",
+  "note": "not in sitemap.xml; linked from site header"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/search/",
+  "title": "Search",
+  "topic_file": "search-fetch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7d495bedbb8f31b3133a203b7ac958864fb0439e5f407675a3ccb1d546cbd5c0",
+  "note": "not in sitemap.xml; /api/search 302-redirects here"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/news/news261113",
+  "title": "The full DeepSeek App experience, now via API",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7dfaf934e51de04ca920a471264e4ad75b29d80340c16d7c6de17d66e084d4fb"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/build_a_chatbot",
+  "title": "Build a Chatbot",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a8d8b729bdd95381e9f5d501d1892d36ce72858fad7220fd0c4cfade45fee09c"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/asr",
+  "title": "Speech to Text",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "097516721af48ae0eb313ea8d460b2a7a2f8e0f7047bb75c14d6a48a88d871e6"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/create-message",
+  "title": "Messages API",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "97f4cc2def7329be046c84ce55299399b45b40579702437f54e5a15279d61bb9"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/ocr",
+  "title": "OCR",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "08d83569db91774a41cfd8d8409a5c9320dfd601f513068445f27ac3435a44b6"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/api/tts",
+  "title": "Text to Speech",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dcf2dd0bc79173766e6c20d5b5c94a66d9dae10bead0180847882692c2b0e147"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/asr",
+  "title": "Speech to Text",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9923108556f18c9d124f11117cf77093d77ca154cb1c98448d1ac26f3fe251c0"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/conversation_title",
+  "title": "Conversation Title",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e86a36ed6382589032ae5d0b4d159690625324bd71d67b54d0c8254bda62ceba"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/document_parsing",
+  "title": "File Parsing",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1e38f151cfb115335b14d853d3853d196d1b5f4b7c58647324a6772a7a1ad4b4"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/latest_reminder",
+  "title": "User Metadata Marker",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6158baca5ccb1a4173d943465177d61c5c1baba9401805e34469e366ff5b3155"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/ocr",
+  "title": "OCR",
+  "topic_file": "vision-and-files.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0f9d4b33d1e49a6d0496952793629a7968a0a1f54081172c4061fb10d2ea6e59"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/safety",
+  "title": "Model Content Safety",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a5e9544ae844205f3e090b2b42ca3a804a9d215e3f5da69f9cb7673297f56f46"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/tts",
+  "title": "Text to Speech",
+  "topic_file": "app-features.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e39275811ec3b0e59609e3cadcc55e594b090689a9fad49a0104bc6b8716947c"
+ },
+ {
+  "url": "https://api-docs.deepseek.com/guides/web_tools",
+  "title": "Web Tools",
+  "topic_file": "search-fetch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dbf075db27b63c189c58776a14735e71f2b8b2c2db63f01a720ebdd53ccc9ddd"
+ }
+]

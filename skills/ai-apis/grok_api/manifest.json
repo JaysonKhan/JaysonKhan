@@ -1,0 +1,843 @@
+[
+ {
+  "url": "https://docs.x.ai/llms.txt",
+  "title": "SpaceXSI API Documentation",
+  "topic_file": "README.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0a4a694af8eec8df195a040eff0b2536a213519f7693bb185ad0ba688c6b1a07"
+ },
+ {
+  "url": "https://docs.x.ai/developers/quickstart.md",
+  "title": "Quickstart",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "27c7e623c4c58130d6d84efbe9a8d0c98a0661eee42cc075630342c04f7036c6"
+ },
+ {
+  "url": "https://docs.x.ai/overview.md",
+  "title": "Get started",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ab1eb0d824883eb7220a61e5d42ae845bab16ba54be6f39560b6467336aaa08d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/grok-4-7.md",
+  "title": "Grok 4.7",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a95f24a88feacc2aa84e3ef522c76690e6ee2e71e49a8797fc832ce8a79c5931"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models.md",
+  "title": "Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bee19957960e29624b60a1a2d5d0c909959650964cc39c3b3b593aae1037a997"
+ },
+ {
+  "url": "https://docs.x.ai/developers/pricing.md",
+  "title": "Pricing",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "90958a8539df88167bf7f601687e6b55ae52ce13b7536b1ca56cc097009b377b"
+ },
+ {
+  "url": "https://docs.x.ai/developers/release-notes.md",
+  "title": "Release Notes",
+  "topic_file": "changelog.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f64b74ba32bd84927e52176c123a14f5a0c41ee6a3710e81856215b96e852ba1"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/generate-text.md",
+  "title": "Generate Text",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4972b06680bc00e65917b1991e2a0d453a1e491bd8bc929793e10c31adf47682"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/streaming.md",
+  "title": "Streaming",
+  "topic_file": "latency-and-advanced.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6ae409a3058417f36bc3ca682ce213d8442d6a746484f313765595b419a8023d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/reasoning.md",
+  "title": "Reasoning",
+  "topic_file": "reasoning.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c668513b99ad67fc6ea36a2a0700e1a195957b0a34bbd941feef2456591ae737"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/structured-outputs.md",
+  "title": "Structured Outputs",
+  "topic_file": "structured-output.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a43107ba55f4b125e98066e1726c9d44c697b0f9f373c8ec516fc8f341a77458"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/images/understanding.md",
+  "title": "Image Understanding",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9ce62f5efd277400b06f00e0dfc3c3f773a69ec335ed0cd9d374258b08aba789"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/multi-agent.md",
+  "title": "Multi Agent",
+  "topic_file": "latency-and-advanced.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "03103b53204cc9dbbd20f1f2592e2e70b1b6da2db6babe669a30e62bc24be333"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/best-practices.md",
+  "title": "Best Practices Guide",
+  "topic_file": "reasoning.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9e3e096894bfaef0eb91663b84ed7300c9ae149ce102992210f4514c7d85a0d8"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/imagine.md",
+  "title": "Imagine Overview",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bb12d8aee455ddda645bf84809c0299494d832f30a79f7c7ab7316f1713dec9e"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/images/generation.md",
+  "title": "Image Generation",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "acfc1717d54c28c4f99b36fca8fd0f404e50e0eaaaf9b62dee89430e5172918c"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/images/editing.md",
+  "title": "Image Editing",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d57c717fe2904cdfa4927f1c9115e67bd0fe1c10407d1a54194c5664fd73e1b7"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/images/multi-image-editing.md",
+  "title": "Multi-Image Editing",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "649856e73525a0af70948412a9f6675e8ae4fe9e0c521b30e7ea097596cda6f7"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/images/prompting-guide.md",
+  "title": "Image Prompting Guide",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "01f1882807cc4c591266e22303bc3a56b13a76211634c8ba5dc76ffa3573662b"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/video/generation.md",
+  "title": "Video Generation",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2a707febfe8b60e469c1927d03b71330c4bb990a64899d36c4231c01eb6ddec6"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/video/overview.md",
+  "title": "Video Overview",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b77765d4212b59fb1b8cf2987c06dabf1b7c410ff06eb44011918d9482e88aac"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/video/image-to-video.md",
+  "title": "Image-to-Video",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "006a856198b639350a07b93c5c976ad282a21cfeb6711ededce1f6b264a27cbc"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/video/reference-to-video.md",
+  "title": "Reference-to-Video",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "da3d0965a6c0b4fd8f12dac41bde68e732d4d0817345d3a67bc56e8ef6635a0a"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/video/editing.md",
+  "title": "Video Editing",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "76ecd2b5544696d11db2ebcc12ae08454279d640f5da7422ae0c323ba79a56bf"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/video/extension.md",
+  "title": "Video Extension",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "79cb5bfa7f041f7e99c2add32e3977f12602126bf0c87133f50fe560c63c2a98"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/voice.md",
+  "title": "Voice Overview",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6f99afddf5d811bef1da6a0b7156b560080b5b6abda5d63513ffa46529b2ec0d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech.md",
+  "title": "Speech to Speech",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b51b34283b079c96814ce443b3ee0ee5e1f70a7bbd8752723728457cfee83460"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech/sip.md",
+  "title": "SIP Phone Calls",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e7d9de4236de2822f43f02a39cc1fca483f6ca86bb3c74fcd77556ee25dcb7e0"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech/prompting-guide.md",
+  "title": "Prompting Guide",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "363f54849ab7879303c3f31e54b336a7b456345a5623240c16b702d5076b263d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md",
+  "title": "Text to Speech",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5af3e1b9a26f15a981a7d4e649b8fc1b2ed768d6f5720bb4041ecee630eeb4ac"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md",
+  "title": "Speech to Text",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a7d0e04d44989cf4a12b3ac39419d4d1e0522345335a98805fcfa317d63bb651"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/custom-voices.md",
+  "title": "Custom Voices",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a19dce0c85f2126dbe936e60229a1f4e49cc201fcf1c060589e00cc26bf66077"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/audio/ephemeral-tokens.md",
+  "title": "Ephemeral Tokens",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0a9ef2c60121a1a6c7c82aadd1f192841e8ef0e20b77cbe77a8cf7c4d715419d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/files.md",
+  "title": "Files",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d11c022b6cbdee9dd5ca709c5eb1e6a65bfbb67357483d176ad03188e321fca1"
+ },
+ {
+  "url": "https://docs.x.ai/developers/files/managing-files.md",
+  "title": "Managing Files",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cce414be245a34eb9295e781289c5830d54ef0de282f7c8cd527e5eb8b7255b3"
+ },
+ {
+  "url": "https://docs.x.ai/developers/files/public-urls.md",
+  "title": "Public URLs",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "cf3025db356b37296084926d394157f079e9daf3c54d96263021954f8b0d3f60"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/files/chat-with-files.md",
+  "title": "Chat with Files",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "9af1fbefe920c0a83a12bbc9f39748492eaddfc847d81e2a2168a1b6a6ec44bc"
+ },
+ {
+  "url": "https://docs.x.ai/developers/files/collections.md",
+  "title": "Collections",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "196efd8320b17d0039c6c9fcfa334aa9115d2767051a21210459ba1d24184afa"
+ },
+ {
+  "url": "https://docs.x.ai/developers/files/collections/api.md",
+  "title": "Using Collections via API",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2596e5f2d66e44419ae32b5930317b4bd7f3270e9f679148ec9ad0046354fd80"
+ },
+ {
+  "url": "https://docs.x.ai/developers/files/collections/metadata.md",
+  "title": "Metadata Fields",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8ce18cb92e5373c1a0bad1de0612f20cd7c13426fe1f1b569636caa98518568b"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/imagine/files.md",
+  "title": "Files API Integration",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d433ced7f43bac477e90374c5c391d9de7bfacdaa77728ba3c52304f9512054b"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/imagine/files/inputs.md",
+  "title": "Referencing Files as Input",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "6c8edebbc75a99e775b50b7f553afa7fe89ce481ea2db245c0a1389d0d484bf3"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/imagine/files/outputs.md",
+  "title": "Persisting Generated Output",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "30472c98ec34f2e073e6979f97ad0342fb49f0054ef34abc6da575e78c6c75eb"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/overview.md",
+  "title": "Overview",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7c71287c4a6170a9c4336339be6629830766d17794f1af737ab51d54b8cd9c61"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/function-calling.md",
+  "title": "Function Calling",
+  "topic_file": "function-calling.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3d88f366ec96b35745823044575721a64f3ddcbd32ae46484b061ef93c4ee559"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/web-search.md",
+  "title": "Web Search",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bbc5c386cc9d38ae5570ba077197012003b676bd0be8c10310b9862262e64baa"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/x-search.md",
+  "title": "X Search",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b4f7a34acb20f42a55720cb21b113b2a200da6f9d848f5d319c41b6d592efb72"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/code-execution.md",
+  "title": "Code Execution Tool",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "67e978e3254250c28f9aad25c147d235e610362fba924c26d42374cb4305396d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/image-generation.md",
+  "title": "Image Generation Tool",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "666a2bd271c62cf7dbf2f9510b54fcdb1bcf009310b951a13f6713993c11635b"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/collections-search.md",
+  "title": "Collections Search Tool",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c5be8d14e3f4b3404496ad6b99078612a5ddb7137205ead0bc029252dc26b7b1"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/remote-mcp.md",
+  "title": "Remote MCP Tools",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e57651f2f2ddc0630cefb8449e1f0c9efbd890b0cc4c9a81611af58c76cdd954"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/citations.md",
+  "title": "Citations",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "dad054e5a334312abe52bb22c8da5d267ea3bdb5eb79b61a43c4834079c10bb0"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/streaming-and-sync.md",
+  "title": "Streaming & Synchronous Requests",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4aa62ca607ffd0b3d9c02a7607861b5b44145904987a2306695c47fc45371a39"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/tool-usage-details.md",
+  "title": "Tool Usage Details",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "64b6d4d30925b6f09eeee1fc4c0daef1b02f4c2717b87f267386d93d8768052c"
+ },
+ {
+  "url": "https://docs.x.ai/developers/tools/advanced-usage.md",
+  "title": "Advanced Usage",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4a518e2093b93591ba476cd97c83ffe4520d6ad4e7ef9c2d320920675a95fc37"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rate-limits.md",
+  "title": "Rate Limits",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b96d5089ed63b65eb7cec4abe636efc81361850acda2b04b9a50d5a949d0ebf1"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/prompt-caching.md",
+  "title": "Prompt Caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3cc95775f5e7fcbeb208c501bfaad37d1def2edeee05faf9ed30b43045f2f95a"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/prompt-caching/how-it-works.md",
+  "title": "How It Works",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "666ed89791a85a29224954729e03990c78a8153f58c01de5c5c36f742a67d515"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits.md",
+  "title": "Maximizing Cache Hits",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ab1704dc07bce51f7bef993d5f629aa89316ef6edd9874150ab50cb69ba3429e"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/prompt-caching/multi-turn.md",
+  "title": "What Breaks Caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "b3f5c615e1f6a48514bd25f99badeaeb990d4730c877207a96fb17b2009fc6e0"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/prompt-caching/usage-and-pricing.md",
+  "title": "Usage & Pricing",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4987aa51781674b865ef99350030c4b329cfe845ae5aeb7813005557c37ae1af"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/prompt-caching/best-practices.md",
+  "title": "Best Practices & FAQ",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e6127ec3eaf80cd805c98af7ae9a52e77256729fc4149935018a414adb6fc927"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/context-compaction.md",
+  "title": "Context Compaction",
+  "topic_file": "latency-and-advanced.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2a2747204c37404dd416104e42ccfe2d40e6fbb40cd52a555c4d7a67631d0b33"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/priority-processing.md",
+  "title": "Priority Processing",
+  "topic_file": "latency-and-advanced.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ae2adc5f6d44811b74098b049d0bf50812cf6ba58ed4ce290263895768a6e5f1"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/batch-api.md",
+  "title": "Batch API",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a89019ebd120dc2aa97d07a07084da14e1cc2e4485a085b9ca5cbe90ee03dd78"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/deferred-chat-completions.md",
+  "title": "Deferred Chat Completions",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7517b7caf45f11a95c9ef71a7c3b4eac055e00fb00601c0841e24801de8efc60"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/async.md",
+  "title": "Asynchronous Requests",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "701693c88bae590097d3a06cfc336005795df28d41f43f73326d7bbed3dbb163"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/websocket-mode.md",
+  "title": "WebSocket Mode",
+  "topic_file": "latency-and-advanced.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "8c7544a046607ec617b4d6b688b47f74c4fd03d3ec87d16efcbfa01865cc4f9a"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/mtls.md",
+  "title": "mTLS Authentication",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "72a9b4fec230f4fc5779c17bec29cb2cf111af2408d5c983fd12be75b8de6ba8"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/regions.md",
+  "title": "Regional Endpoints",
+  "topic_file": "regions-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "20101cb7dd0ebed94363d078ee891365abd9889491dd586e24a7ca8356095134"
+ },
+ {
+  "url": "https://docs.x.ai/developers/cost-tracking.md",
+  "title": "Cost Tracking",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ddce26e43c468f7fe100e144905f9f9ef41332059a204d55c9386c07e2144763"
+ },
+ {
+  "url": "https://docs.x.ai/developers/debugging.md",
+  "title": "Debugging Errors",
+  "topic_file": "rate-limits-errors.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fcd30bb457b9e0634f60929ac57065820ad098cfaad25d35441a7ea785eee29c"
+ },
+ {
+  "url": "https://docs.x.ai/developers/community.md",
+  "title": "Community Integrations",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3d89c35ee0a23f0302ccb88ebfe883bb94eb547e893393fae6dcd4b175ba7d9f"
+ },
+ {
+  "url": "https://docs.x.ai/developers/community/google-cloud-vertex-ai.md",
+  "title": "Google Cloud Vertex AI",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a1dd86f74fd076e7f86146afcc4d5d35dc1051146112721368e2a289cb5c5124"
+ },
+ {
+  "url": "https://docs.x.ai/developers/community/microsoft-foundry.md",
+  "title": "Microsoft Foundry",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "654c89cdf349850ddffda15b47646a3222ceb10b59dbbb272e0c43433885308f"
+ },
+ {
+  "url": "https://docs.x.ai/developers/docs-mcp.md",
+  "title": "Docs MCP Server",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "09ae8549763e43c1e69d9fcab3ac42442cb832faa77aef2e009e796d38dff3ad"
+ },
+ {
+  "url": "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2.md",
+  "title": "grok-imagine-image-quality Retirement on November 2, 2026",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "eac34d56bf298ea1bd69889cf8b626b78995ee6332f9b5999ef99b9482c60edb"
+ },
+ {
+  "url": "https://docs.x.ai/developers/migration/may-15-retirement.md",
+  "title": "Grok Model Retirement on May 15, 2026",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "40de734d0c06bf8f722ea5c14cd41294caa3816a2b014f47832ca8821c3d634c"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/text/comparison.md",
+  "title": "Comparison with Chat Completions API",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f9438b3ff9b67d26efa9c8815cd6f89d7c9b9f375491aac6919183a451238ee0"
+ },
+ {
+  "url": "https://docs.x.ai/developers/model-capabilities/legacy/chat-completions.md",
+  "title": "Chat Completions",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "678d52d53ab3cb60bb82ee49bf77e61a654a7deff265a3f4477f3524922d8827"
+ },
+ {
+  "url": "https://docs.x.ai/developers/faq/security.md",
+  "title": "Security",
+  "topic_file": "regions-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "369c89edcb88480a5eb06ae3921ea664004521d60525c5bc694a9add916f6986"
+ },
+ {
+  "url": "https://docs.x.ai/developers/faq/general.md",
+  "title": "Frequently Asked Questions - General",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5fedb66a1fd3c7b34127569028657b17d5f3fbeab83b12de0a966c5b015f3db8"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference.md",
+  "title": "Overview",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "98171efdbd044b4c7d3ddfaff28ff77d5fc638aef387d41d42727c00438a95e2"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/responses.md",
+  "title": "Responses",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f27317408f077735121a186736baf949d3fd61c6a6acd6e05743367bb2576181"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/chat-completions.md",
+  "title": "Chat Completions",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "25ea64cb09ad7ed888b619764d247b2f120827b72f29cef47c61887e6030eb98"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/images.md",
+  "title": "Images",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5456c4f8e98b83864bb1c7c32d7eb6c8ab95bf61debaedf00be4b8423cf13cb0"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/videos.md",
+  "title": "Videos",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5f066bd36992f4405118a07bbbd16122baf2851b8e5298882d24a6c02cece52f"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/voice.md",
+  "title": "Voice",
+  "topic_file": "voice.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5bb608f1276a18057097007fd690e7752e0827c45804b8963d7c28337b00fd9d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/files.md",
+  "title": "Files REST API Overview",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "5bde7e18c55da7d9c93ba5e0a9b96676b6cc4e03c0c0cd00e9c2288fbe032a82"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/files/upload.md",
+  "title": "Upload",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "4207535507398b0c82a0d63e30b17cecd68231ed41f0c0e7b18ec9bb589b97b1"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/files/manage.md",
+  "title": "Manage",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "adf60a47d3edb7d2c2a993c95421d035daf2fb5e396c867327117adef3580b75"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/files/download.md",
+  "title": "Download",
+  "topic_file": "multimodal.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "aeeae01169666d8c234165674f11e1bce9a4759dd7a074b0fb06f05d056fccb5"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/batches.md",
+  "title": "Batches",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "618ba4781fcc02bd2e9d9d150212023116b4c63268543288425110e6f363a264"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/models.md",
+  "title": "Models",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "1a37d924618bfaddcff58bf60f8154435d770a8eded3e0ec6be7a0ddfb861d00"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/other.md",
+  "title": "Account",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "0f0bba077439988b05c9ea26a866b2b02cc882b5a845ffb201236054ed514d3d"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/inference/legacy.md",
+  "title": "Legacy & Deprecated",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "48fd2f33d750024abe93369551d387ddc2e322aa7577583b79d072d647b02ccf"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/collections.md",
+  "title": "Collections REST API Overview",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2e9669e9088ddaf9e8ae1472ebfc4e9993294bdeec7b8998c3ed109caf194c4f"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/collections/collection.md",
+  "title": "Collection Management",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "fe9a2f1626db7d66a6b5bc992dbc67ba85a24ec0c1f382a09c4ad696b3d7082c"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/collections/search.md",
+  "title": "Search in Collections",
+  "topic_file": "tools-search.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c8288ff3056933396b36ac0ef9124fbde974d8bc4fb54c831fbb1a9898933dc7"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/management.md",
+  "title": "Management REST API Overview",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d6f21fcd1d7a93e1052ffdb874bc38589719ecd30b019e4eb966dca1de14e5fb"
+ },
+ {
+  "url": "https://docs.x.ai/developers/management-api-guide.md",
+  "title": "Using Management API",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "82125bf85e4ed2241cd1f6cde56a44025af0f58b2befa3fba175611c27e8f4d3"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/management/auth.md",
+  "title": "Accounts and Authorization",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "bdae36d290923f3737ec68e95d529638075063d8a5fd72e63a9561ca72d60412"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/management/billing.md",
+  "title": "Billing Management",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f1bfa40f284a7120994ffbebb30fed9138bb00aff531a4df2c86e1d5ac521a83"
+ },
+ {
+  "url": "https://docs.x.ai/developers/rest-api-reference/management/audit.md",
+  "title": "Audit Logs",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "c6baea190f5c1bc307c748fbca9dec2f5cd56afb3c7f30af87c8d29aac0afd17"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.7.md",
+  "title": "Grok 4.7",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "014366d4ea9ed024ea8d658b3bff2c55e60e70102429b947a3fbbbfa01cfcf19"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.6.md",
+  "title": "Grok 4.6",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a3506fc64dcccdf9dfea46b2c9cf875eaaf4699710efc5751d6e357d80046084"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.5.md",
+  "title": "Grok 4.5",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "7369927f66a1eddfcef257187788d85253c732393cdaf4d3a2887d61332b6505"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.3.md",
+  "title": "Grok 4.3",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "d483b052a63b95c45625cb28e97986442d58ee3c458fffee1db45abcbf4bedb6"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning.md",
+  "title": "Grok 4.20",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "76d513e5d3b6ddf853f96acad05fc15c5535c42b5bedbf4900c82fda0a91bc13"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.20-0309-non-reasoning.md",
+  "title": "Grok 4.20 (Non-Reasoning)",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "a9de0a1e03b1cf0a393c014a65de43a6894f2b9eab93ec86f31b865592260700"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-4.20-multi-agent-0309.md",
+  "title": "Grok 4.20 Multi-Agent Beta",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3d0a92d4b8f7da3bc0bae9acbd60c6f70e2857f03ffb8ea265cb398cc33acfb2"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-build-0.1.md",
+  "title": "Grok Build 0.1",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "536935608b1e1aa700581579dcfcade0037d7ae0588c7c67843e735ed8154184"
+ },
+ {
+  "url": "https://docs.x.ai/developers/models/grok-imagine-image-2.0.md",
+  "title": "grok-imagine-image-2.0",
+  "topic_file": "models-and-pricing.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "3c31498b212d6f344abc86dfb4fa27295975bb9dc05b0756ea0b2a6792b0fcd8"
+ },
+ {
+  "url": "https://docs.x.ai/cookbook.md",
+  "title": "Cookbook",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "ca0de120faf68a646d3645fa0aa52cb9b30c9cc26b3bde3aa4dc57b56abebffb"
+ },
+ {
+  "url": "https://docs.x.ai/cookbook/examples/prompt-caching.md",
+  "title": "Prompt Caching",
+  "topic_file": "caching.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f531591cbe176d8e1a26bc0668ab3fbb4d3505c34646b941df403fe6d8f88510"
+ },
+ {
+  "url": "https://docs.x.ai/cookbook/examples/reasoning-effort-evals.md",
+  "title": "Reasoning Effort Evals",
+  "topic_file": "reasoning.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "f43951166d4716e67b20aa901a1a7752cf807e0dd9f245dfafc42d52a08268cb"
+ },
+ {
+  "url": "https://docs.x.ai/cookbook/examples/reviews-to-themes.md",
+  "title": "Reviews to Themes",
+  "topic_file": "batch.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "981d1e2dc000238e0e204d936f3e9b203fad99c7a20866ae3823cb6b075cdb00"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls.md",
+  "title": "Custom Moderation Controls",
+  "topic_file": "latency-and-advanced.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "59f1a2b3f6acb031cfc187ab2cf68146a284e5243f9f4b1201120f1b1d7e9d95"
+ },
+ {
+  "url": "https://docs.x.ai/api/mcp",
+  "title": "Docs MCP server (endpoint)",
+  "topic_file": "compatibility.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "2838062e845b2f996eb8f4634312810cebe68e44fb498691a64b664508cb90db",
+  "reason": "MCP endpoint (Streamable HTTP, JSON-RPC): plain GET -> HTTP 406 'Not Acceptable: Client must accept text/event-stream'; no page body to hash"
+ },
+ {
+  "url": "https://docs.x.ai/developers/advanced-api-usage/watermarking.md",
+  "title": "Output Watermarking",
+  "topic_file": "regions-and-data.md",
+  "fetched_at": "2026-11-17",
+  "sha256": "e6129c3fa83197a930e3a3d95889feb1292c4ca95d5db98059d6119be57b548f"
+ }
+]
